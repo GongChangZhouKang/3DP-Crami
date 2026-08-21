@@ -34,5 +34,10 @@
         "axhub"
       ]
     }
+  },
+  "versionCollaboration": {
+    "remote": {
+      "url": "https://github.com/GongChangZhouKang/3DP-Crami.git"
+    }
   }
 }
