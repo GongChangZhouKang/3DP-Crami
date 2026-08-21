@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>3DPlaza 可复用原型基座｜V8 双核心资产与分组导航实施版</title>
+  <style>
+    :root {
+      --primary: #135ae8;
+      --primary-hover: #3b7ff5;
+      --selected: #e8f0fd;
+      --text: #444;
+      --muted: #777;
+      --line: #e7e9ed;
+      --header: #f5f5f7;
+      --surface: #fff;
+      --stage-scale: .55;
+      --complex-stage-scale: .69;
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      color: #303542;
+      background: #eef1f5;
+      font: 14px/1.65 SourceHanSansSC, "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    .spec-shell { min-height: 100vh; display: grid; grid-template-columns: 244px minmax(0, 1fr); }
+    .spec-sidebar {
+      position: sticky; top: 0; height: 100vh; padding: 24px 18px;
+      color: #fff; background: #17213a; overflow-y: auto;
+    }
+    .spec-brand { padding: 0 8px 22px; border-bottom: 1px solid rgb(255 255 255 / 12%); }
+    .spec-brand strong { display: block; font-size: 18px; }
+    .spec-brand span { display: block; margin-top: 4px; color: #aebbd7; font-size: 12px; }
+    .spec-nav { display: grid; gap: 6px; margin-top: 18px; }
+    .spec-nav button {
+      min-height: 38px; padding: 0 12px; border: 0; border-radius: 4px;
+      color: #c9d3e8; background: transparent; text-align: left;
+    }
+    .spec-nav button:hover, .spec-nav button[aria-current="page"] { color: #fff; background: #2d63d7; }
+    main { min-width: 0; padding: 28px; }
+    .spec-page { max-width: 1540px; margin: 0 auto; }
+    h1 { margin: 0; font-size: 28px; line-height: 1.3; }
+    h2 { margin: 0 0 14px; font-size: 18px; }
+    h3 { margin: 0 0 8px; font-size: 15px; }
+    p { margin: 8px 0; }
+    .lead { max-width: 1080px; color: #5e6674; font-size: 15px; }
+    .status-line { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+    .tag { padding: 3px 9px; border-radius: 3px; color: #2854a6; background: #e9f1ff; font-size: 12px; }
+    .tag.warn { color: #9a5600; background: #fff0d1; }
+    .tag.stop { color: #a12a35; background: #ffe7ea; }
+    section {
+      margin-top: 18px; padding: 20px; border: 1px solid #e0e4e9;
+      border-radius: 5px; background: #fff;
+    }
+    .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; }
+    .metric { padding: 16px; border-left: 3px solid var(--primary); background: #f7f9fc; }
+    .metric strong { display: block; font-size: 26px; line-height: 1.1; }
+    .metric span { color: var(--muted); font-size: 12px; }
+    ul, ol { margin: 8px 0; padding-left: 22px; }
+    li + li { margin-top: 5px; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: #333; background: var(--header); white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    code { padding: 1px 5px; border-radius: 3px; background: #f0f2f5; font-family: Consolas, monospace; font-size: 12px; }
+    .callout { padding: 14px 16px; border-left: 3px solid var(--primary); background: #f3f7ff; }
+    .callout.warn { border-left-color: #d99000; background: #fff8e8; }
+    .source-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(300px, .55fr); gap: 16px; }
+    .source-shot { overflow: hidden; border: 1px solid #d9dee5; background: #f5f6f8; }
+    .source-shot header, .result-shot header {
+      display: flex; justify-content: space-between; padding: 7px 10px;
+      color: #606978; background: #f2f4f7; font-size: 12px;
+    }
+    .source-shot img, .result-shot img { display: block; width: 100%; height: auto; }
+    .facts { display: grid; gap: 8px; align-content: start; }
+    .fact { padding: 10px 12px; border: 1px solid var(--line); background: #fbfcfd; }
+    .fact strong { display: block; color: #2c3442; }
+    .fact span { color: var(--muted); font-size: 12px; }
+    .mock-frame {
+      position: relative; height: calc(1080px * var(--stage-scale));
+      overflow: hidden; border: 1px solid #cdd3dc; background: #dfe4ea;
+    }
+    .mock-screen {
+      position: absolute; top: 0; left: 0; width: 1920px; height: 1080px;
+      transform: scale(var(--stage-scale)); transform-origin: top left;
+      overflow: hidden; color: #666; background: #fff; font: 14px/1.4 SourceHanSansSC, "Microsoft YaHei", sans-serif;
+    }
+    .mock-screen button { border: 0; background: transparent; }
+    .m-top {
+      position: absolute; inset: 0 0 auto; height: 48px;
+      color: #fff; background: linear-gradient(343deg, #3b7ff5 0%, #135ae8 95%);
+    }
+    .m-logo { position: absolute; left: 20px; top: 7px; color: #fff; font-size: 24px; font-weight: 700; }
+    .m-tenant { position: absolute; left: 136px; top: 14px; }
+    .m-account { position: absolute; right: 22px; top: 9px; display: flex; gap: 18px; align-items: center; }
+    .m-sidebar {
+      position: absolute; left: 0; top: 48px; bottom: 0; width: 224px;
+      border-right: 1px solid #e7e9ed; background: #fff;
+    }
+    .m-nav-search { height: 44px; padding: 10px 24px; border-bottom: 1px solid #eee; color: #aaa; }
+    .m-nav-item { height: 40px; margin: 0 16px; padding: 10px 16px; border-radius: 4px; }
+    .m-nav-item.group { margin-top: 5px; color: #3e4a5b; font-weight: 600; }
+    .m-nav-item.active { color: var(--primary); background: var(--selected); }
+    .m-tabs {
+      position: absolute; left: 224px; right: 0; top: 48px; height: 40px;
+      border-bottom: 1px solid #dce3ed; background: #eaf1ff;
+    }
+    .m-tab { display: inline-flex; height: 30px; margin: 6px 0 0 24px; padding: 5px 12px; color: #777; }
+    .m-tab.active { color: var(--primary); background: #fff; border-radius: 4px 4px 0 0; }
+    .m-local {
+      position: absolute; left: 224px; top: 88px; bottom: 0; width: 282px;
+      border-right: 1px solid #e2e5e9; background: #fff;
+    }
+    .m-local-title { height: 48px; padding: 15px 18px; color: #333; font-weight: 600; }
+    .m-local-item { height: 40px; padding: 10px 44px; color: #777; }
+    .m-local-item.active { color: #333; background: #fafafa; }
+    .m-main { position: absolute; left: 506px; right: 0; top: 88px; bottom: 0; background: #fff; }
+    .m-toolbar { height: 40px; display: flex; align-items: center; justify-content: space-between; padding: 4px 12px; }
+    .m-actions { display: flex; gap: 8px; align-items: center; }
+    .m-input, .m-select { height: 32px; min-width: 160px; padding: 7px 12px; border: 1px solid #e1e1e1; border-radius: 4px; color: #aaa; background: #fff; }
+    .m-select { min-width: 120px; }
+    .m-primary { height: 32px; padding: 0 16px; border-radius: 4px !important; color: #fff; background: var(--primary) !important; }
+    .m-icon-btn { width: 32px; height: 32px; color: #8993a0; }
+    .m-grid { position: absolute; left: 10px; right: 10px; top: 40px; bottom: 58px; overflow: hidden; }
+    .m-grid-head, .m-grid-row { display: grid; min-width: 1360px; grid-template-columns: 42px 56px 78px 160px 118px 152px 96px 128px 128px 142px 142px 90px 54px; align-items: center; }
+    .m-grid-head { height: 40px; color: #333; background: #f5f5f7; font-weight: 600; }
+    .m-grid-row { height: 40px; border-bottom: 1px solid #f0f1f3; }
+    .m-grid-row:nth-child(odd) { background: #fafafa; }
+    .m-grid-head span, .m-grid-row span { min-width: 0; padding: 0 8px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+    .m-grid-row .link { color: var(--primary); }
+    .m-delay { display: inline-block; width: 40px; padding: 2px 5px !important; color: #fff; background: #f5222d; border-radius: 3px; text-align: center; font-size: 12px; }
+    .m-state { display: inline-block; width: 48px; padding: 2px 5px !important; color: #fff; background: #36c995; border-radius: 3px; text-align: center; font-size: 12px; }
+    .m-progress { display: inline-block; width: 92px; height: 8px; padding: 0 !important; border-radius: 4px; background: #edf2fa; vertical-align: middle; }
+    .m-progress::after { content: ""; display: block; width: 72%; height: 8px; border-radius: 4px; background: #1f6ee8; }
+    .m-pagination { position: absolute; right: 18px; bottom: 14px; color: #777; }
+    .m-page { display: inline-grid; place-items: center; width: 32px; height: 32px; margin: 0 3px; border: 1px solid #e1e1e1; border-radius: 4px; }
+    .m-page.active { color: #fff; border-color: var(--primary); background: var(--primary); }
+    .tree-local { width: 282px; padding: 12px 10px; }
+    .tree-local .m-local-title { padding: 10px 8px; }
+    .tree-node { height: 36px; padding: 9px 12px; border-radius: 4px; }
+    .tree-node.child { padding-left: 34px; }
+    .tree-node.active { color: var(--primary); background: var(--selected); }
+    .tree-main { left: 506px; }
+    .row-menu {
+      position: absolute; right: 36px; top: 212px; width: 170px; padding: 7px 0;
+      border: 1px solid #e1e1e1; border-radius: 4px; background: #fff;
+      box-shadow: 0 8px 24px rgb(31 42 68 / 12%); z-index: 5;
+    }
+    .row-menu div { height: 34px; padding: 8px 16px; }
+    .object-main { position: absolute; left: 224px; right: 0; top: 88px; bottom: 0; background: #fff; }
+    .object-id { height: 58px; display: flex; justify-content: space-between; align-items: center; padding: 8px 18px; }
+    .object-id strong { color: #333; font-size: 18px; }
+    .object-tabs { height: 40px; display: flex; gap: 28px; align-items: end; padding: 0 20px; border-bottom: 1px solid #eceef1; }
+    .object-tabs span { height: 40px; padding-top: 11px; }
+    .object-tabs .active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+    .object-tools { height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 8px 20px; }
+    .bom-grid { top: 154px; left: 20px; right: 20px; }
+    .bom-grid .m-grid-head, .bom-grid .m-grid-row { min-width: 1640px; grid-template-columns: 420px 110px 90px 110px 110px 90px 120px 110px 120px 160px; }
+    .dialog-stage { background: rgb(22 30 46 / 38%); }
+    .editor-dialog {
+      position: absolute; left: 320px; top: 54px; width: 1280px; height: 936px;
+      overflow: hidden; border-radius: 4px; background: #fff; box-shadow: 0 18px 50px rgb(0 0 0 / 20%);
+    }
+    .editor-head { height: 48px; padding: 11px 30px; color: #fff; background: var(--primary); font-size: 18px; }
+    .editor-tree { position: absolute; left: 0; top: 48px; bottom: 64px; width: 320px; padding: 18px 16px; border-right: 1px solid #e1e1e1; }
+    .editor-tree .m-input { width: 100%; }
+    .folder { height: 40px; padding: 10px 18px; color: #777; }
+    .editor-form { position: absolute; left: 320px; right: 0; top: 48px; bottom: 64px; overflow: hidden; padding: 34px 30px; }
+    .form-section-title { margin: 0 0 22px; padding-left: 10px; border-left: 3px solid #f6a500; color: #333; font-size: 18px; font-weight: 600; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 24px; }
+    .field label { display: block; margin-bottom: 6px; color: #333; }
+    .field label b { color: #f5222d; }
+    .field .m-input, .field .m-select { width: 100%; height: 40px; }
+    .form-divider { margin: 28px 0; border-top: 1px dashed #e5e5e5; }
+    .editor-footer { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; display: flex; justify-content: flex-end; align-items: center; gap: 10px; padding: 0 24px; border-top: 1px solid #e6e6e6; }
+    .editor-footer button { height: 40px; padding: 0 20px; border: 1px solid #e1e1e1; border-radius: 4px; background: #fff; }
+    .editor-footer .m-primary { border-color: var(--primary); }
+    .comparison-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .result-shot { overflow: hidden; border: 1px solid #d9dee5; background: #f5f6f8; }
+    .route-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+    .route-card { padding: 14px; border: 1px solid var(--line); background: #fafbfc; }
+    .route-card strong { display: block; margin-bottom: 5px; color: #2e3744; }
+    .pending-list { display: grid; gap: 10px; }
+    .pending-item { padding: 13px 14px; border: 1px solid #e7d6b5; background: #fff9ec; }
+    .complex-frame {
+      position: relative; width: 100%; height: calc(1163px * var(--complex-stage-scale));
+      overflow: hidden; border: 1px solid #cdd3dc; background: #dfe4ea;
+    }
+    .complex-screen {
+      --cx-content-top: 144px;
+      position: absolute; top: 0; left: 0; width: 2048px; height: 1163px;
+      transform: scale(var(--complex-stage-scale)); transform-origin: top left;
+      overflow: hidden; color: #626a75; background: #fff;
+      font: 14px/1.4 SourceHanSansSC, "Microsoft YaHei", sans-serif;
+    }
+    .complex-screen button, .complex-screen input { font: inherit; }
+    .complex-screen button { cursor: pointer; }
+    .cx-header {
+      position: absolute; z-index: 5; inset: 0 0 auto; height: 50px;
+      color: #fff; background: linear-gradient(90deg, #135ae8, #3b7ff5);
+    }
+    .cx-logo { position: absolute; left: 20px; top: 9px; font-size: 22px; font-weight: 700; }
+    .cx-tenant { position: absolute; left: 136px; top: 15px; }
+    .cx-account { position: absolute; right: 22px; top: 10px; display: flex; gap: 18px; align-items: center; }
+    .cx-global-sidebar {
+      position: absolute; left: 0; top: 50px; bottom: 0; width: 224px;
+      border-right: 1px solid #e7e9ed; background: #fff;
+    }
+    .cx-nav-search { height: 44px; padding: 11px 22px; border-bottom: 1px solid #eee; color: #9aa2ad; }
+    .cx-nav-group, .cx-nav-item { height: 40px; margin: 0 16px; padding: 10px 14px; border-radius: 4px; }
+    .cx-nav-group { margin-top: 6px; color: #3d4755; font-weight: 600; }
+    .cx-nav-item { padding-left: 32px; }
+    .cx-nav-item.active { color: var(--primary); background: var(--selected); }
+    .cx-workbench-tabs {
+      position: absolute; z-index: 4; left: 224px; right: 0; top: 50px; height: 38px;
+      border-bottom: 1px solid #dbe3f1; background: #eaf1ff;
+    }
+    .cx-workbench-tabs span { display: inline-flex; height: 31px; margin: 6px 0 0 24px; padding: 6px 12px; }
+    .cx-workbench-tabs .active { color: var(--primary); background: #fff; border-radius: 4px 4px 0 0; }
+    .cx-page-tabs {
+      position: absolute; left: 224px; right: 0; top: 88px; height: 56px;
+      display: flex; align-items: end; gap: 24px; padding: 0 32px; border-bottom: 1px solid #eceef1; background: #fff;
+    }
+    .cx-page-tabs span { height: 44px; padding-top: 13px; color: #777; }
+    .cx-page-tabs .active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+    .cx-node-panel {
+      position: absolute; left: 224px; top: var(--cx-content-top); bottom: 0; width: 280px;
+      padding: 16px 18px; border-right: 1px solid #e1e1e1; background: #fff;
+    }
+    .cx-node-title { height: 40px; display: flex; align-items: center; justify-content: space-between; color: #333; font-size: 16px; font-weight: 600; }
+    .cx-node-title strong { padding-left: 9px; border-left: 3px solid #ff8a00; }
+    .cx-input { height: 32px; display: flex; align-items: center; padding: 0 10px; border: 1px solid #e1e1e1; border-radius: 4px; color: #a0a6af; background: #fff; }
+    .cx-node-search { width: 100%; margin: 4px 0 10px; }
+    .cx-tree-node { width: 100%; height: 38px; display: flex; align-items: center; gap: 7px; padding: 0 8px; border: 0; border-radius: 4px; color: inherit; background: transparent; text-align: left; }
+    .cx-tree-node.child { padding-left: 30px; }
+    .cx-tree-node.active { color: var(--primary); background: var(--selected); }
+    .cx-main {
+      position: absolute; left: 504px; right: 0; top: var(--cx-content-top); bottom: 0;
+      min-width: 0; display: flex; flex-direction: column; background: #fff;
+    }
+    .cx-content-tabs { flex: 0 0 42px; height: 42px; display: flex; gap: 28px; padding: 0 24px; border-bottom: 1px solid #eceef1; }
+    .cx-content-tabs span { height: 42px; padding-top: 11px; }
+    .cx-content-tabs .active { color: var(--primary); border-bottom: 2px solid var(--primary); font-weight: 600; }
+    .cx-query { flex: 0 0 238px; height: 238px; padding: 18px 28px 12px; border-bottom: 1px solid #eceef1; }
+    .cx-query-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 16px; }
+    .cx-field label { display: block; margin-bottom: 6px; color: #444; }
+    .cx-query-actions { height: 42px; display: flex; justify-content: flex-end; align-items: end; gap: 10px; }
+    .cx-query-actions .cx-icon-button { width: auto; padding: 0 8px; border-color: transparent; }
+    .cx-primary, .cx-secondary, .cx-icon-button {
+      height: 32px; border-radius: 4px; border: 1px solid #e1e1e1; background: #fff;
+    }
+    .cx-primary { padding: 0 18px; color: #fff; border-color: var(--primary); background: var(--primary); }
+    .cx-secondary { padding: 0 16px; color: #666; }
+    .cx-icon-button { width: 32px; color: #78818d; }
+    .cx-list-heading { flex: 0 0 54px; height: 54px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 24px; }
+    .cx-heading-copy { min-width: 0; display: flex; align-items: center; gap: 12px; }
+    .cx-heading-copy strong { flex: 0 0 auto; padding-left: 9px; border-left: 3px solid #ff8a00; color: #333; font-size: 16px; }
+    .cx-breadcrumb { overflow: hidden; color: var(--primary); text-overflow: ellipsis; white-space: nowrap; }
+    .cx-list-actions { display: flex; align-items: center; gap: 8px; }
+    .cx-list-actions .cx-input { width: 240px; }
+    .cx-config-float { position: absolute; z-index: 18; top: 50%; right: 0; width: 44px; height: 44px; display: grid; place-items: center; padding-left: 3px; overflow: hidden; transform: translateY(-50%); border: 1px solid #b8d0fb; border-right: 0; border-radius: 22px 0 0 22px; color: var(--primary); background: linear-gradient(135deg, #fff 12%, #edf4ff 100%); box-shadow: -4px 4px 14px rgb(31 61 117 / 14%); font-size: 0; }
+    .cx-config-float::first-letter { font-size: 18px; }
+    .cx-config-float[hidden] { display: none; }
+    .cx-table-wrap { min-height: 0; flex: 1; overflow: hidden; border-top: 1px solid #eceef1; }
+    .cx-table { width: 100%; min-width: 1380px; border-collapse: collapse; table-layout: fixed; }
+    .cx-table th, .cx-table td { height: 40px; padding: 0 12px; border-bottom: 1px solid #eff0f2; text-align: left; white-space: nowrap; }
+    .cx-table th { color: #3f4752; background: #f5f5f7; }
+    .cx-table tr:nth-child(even) td { background: #fafafa; }
+    .cx-status { color: #22a06b; }
+    .cx-pagination { flex: 0 0 52px; height: 52px; display: flex; justify-content: flex-end; align-items: center; gap: 8px; padding: 0 18px; border-top: 1px solid #eceef1; font-size: 12px; }
+    .cx-pagination b { width: 32px; height: 32px; display: grid; place-items: center; color: #fff; border-radius: 4px; background: var(--primary); }
+    .cx-config-drawer {
+      position: absolute; z-index: 20; right: 0; top: 50px; bottom: 0; width: 360px;
+      display: flex; flex-direction: column; border-left: 1px solid #dfe3e8; background: #fff;
+      box-shadow: -8px 0 24px rgb(31 42 68 / 12%); transform: translateX(100%); transition: transform 180ms ease;
+    }
+    .cx-config-drawer.open { transform: translateX(0); }
+    .cx-config-head { flex: 0 0 54px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; border-bottom: 1px solid #eceef1; }
+    .cx-config-head strong { color: #333; font-size: 16px; }
+    .cx-config-head button { width: 32px; height: 32px; border: 0; background: transparent; }
+    .cx-config-body { min-height: 0; flex: 1; padding: 16px 18px; overflow-y: auto; }
+    .cx-config-group { margin-bottom: 18px; }
+    .cx-config-group h4 { margin: 0 0 9px; color: #333; font-size: 14px; }
+    .cx-config-row { min-height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid #f0f1f3; }
+    .cx-config-row input[type="checkbox"] { width: 34px; height: 18px; accent-color: var(--primary); }
+    .cx-config-text { width: 100%; height: 32px; margin: 5px 0 8px; padding: 0 10px; border: 1px solid #e1e1e1; border-radius: 4px; }
+    .cx-config-foot { flex: 0 0 58px; display: flex; justify-content: flex-end; gap: 8px; padding: 13px 18px; border-top: 1px solid #eceef1; }
+    .complex-screen[data-page-tabs-visible="false"] .cx-page-tabs span,
+    .complex-screen[data-node-visible="false"] .cx-node-panel,
+    .complex-screen[data-content-tabs-visible="false"] .cx-content-tabs,
+    .complex-screen[data-query-visible="false"] .cx-query,
+    .complex-screen[data-list-heading-visible="false"] .cx-heading-copy,
+    .complex-screen[data-breadcrumb-visible="false"] .cx-breadcrumb,
+    .complex-screen[data-node-search-visible="false"] .cx-node-search { display: none; }
+    .complex-screen[data-node-visible="false"] .cx-main { left: 224px; }
+    .config-rule-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+    .config-rule { padding: 14px; border: 1px solid var(--line); background: #fafbfc; }
+    .config-rule strong { display: block; margin-bottom: 4px; color: #2f3742; }
+    .config-rule span { color: var(--muted); font-size: 12px; }
+    @media (max-width: 1500px) { :root { --stage-scale: .49; --complex-stage-scale: .55; } }
+    @media (max-width: 1260px) {
+      :root { --stage-scale: .41; }
+      .spec-shell { grid-template-columns: 210px minmax(0,1fr); }
+      main { padding: 20px; }
+      .source-grid, .comparison-grid { grid-template-columns: 1fr; }
+      .summary-grid, .route-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .config-rule-grid { grid-template-columns: 1fr; }
+    }
+    body.capture { background: #fff; }
+    body.capture .spec-sidebar, body.capture .page-copy, body.capture .source-review, body.capture .comparison-review { display: none !important; }
+    body.capture .spec-shell { display: block; }
+    body.capture main { width: 1920px; height: 1080px; padding: 0; overflow: hidden; }
+    body.capture .spec-page { width: 1920px; max-width: none; margin: 0; }
+    body.capture section { margin: 0; padding: 0; border: 0; }
+    body.capture .mock-frame { width: 1920px; height: 1080px; border: 0; }
+    body.capture .mock-screen { transform: none; }
+    body.capture.complex-capture { overflow: hidden; }
+    body.capture.complex-capture main,
+    body.capture.complex-capture .spec-page { width: 2048px; height: 1163px; }
+    body.capture.complex-capture .spec-page[data-spec-page="configurable-layout"] > section:not(.layout-visual-stage) { display: none; }
+    body.capture.complex-capture .layout-visual-stage > h2,
+    body.capture.complex-capture .layout-visual-stage > p { display: none; }
+    body.capture.complex-capture .complex-frame { width: 2048px; height: 1163px; border: 0; }
+    body.capture.complex-capture .complex-screen { transform: none; }
+  </style>
+</head>
+<body>
+  <div class="spec-shell">
+    <aside class="spec-sidebar">
+      <div class="spec-brand"><strong>3DPlaza 原型基座</strong><span>V8 双核心资产与分组导航实施版 · 2026-08-17</span></div>
+      <nav class="spec-nav" aria-label="主规格页面">
+        <button type="button" data-page-target="integration" aria-current="page">V8 双资产分组融合</button>
+        <button type="button" data-page-target="overview">V6 基座现状</button>
+        <button type="button" data-page-target="list">01 通用列表</button>
+        <button type="button" data-page-target="tree-table">02 树表工作区</button>
+        <button type="button" data-page-target="configurable-layout">05 通用布局组合</button>
+        <button type="button" data-page-target="object-viewer">03 对象查看器</button>
+        <button type="button" data-page-target="editor-dialog">04 新建/编辑弹窗</button>
+        <button type="button" data-page-target="routing">页面拆分与菜单</button>
+        <button type="button" data-page-target="prd-evidence">PRD 证据补充</button>
+        <button type="button" data-page-target="design-reverse">规范反向修订</button>
+        <button type="button" data-page-target="confirm">实施与验收</button>
+      </nav>
+    </aside>
+
+    <main>
+      <article class="spec-page" data-spec-page="integration">
+        <div class="page-copy">
+          <h1>V8：只保留 DESIGN 与原型基座两个核心资产</h1>
+          <div class="status-line">
+            <span class="tag">用户已确认</span>
+            <span class="tag">已实施并验收</span>
+            <span class="tag">两个核心资产</span>
+            <span class="tag">分导航 · 分菜单</span>
+          </div>
+          <p class="lead">用户明确只保留两个核心资产：<code>src/themes/3dplaza-plm/DESIGN.md</code> 负责裁决设计规则，<code>src/prototypes/3dplaza-prototype-foundation</code> 负责可运行页面、组件示例和规范入口。原“3DPLAZA 单页设计系统展厅”的有效内容不再压缩到单一参考页，而是按“页面示例、设计基础、组件规范、规范治理”四个导航分组及各自菜单呈现。</p>
+        </div>
+
+        <section>
+          <h2>产品决策与范围</h2>
+          <div class="summary-grid">
+            <div class="metric"><strong>2</strong><span>长期核心资产</span></div>
+            <div class="metric"><strong>5</strong><span>可运行页面布局</span></div>
+            <div class="metric"><strong>9</strong><span>设计系统菜单页</span></div>
+            <div class="metric"><strong>0</strong><span>独立展厅入口</span></div>
+          </div>
+          <ul>
+            <li><strong>资产一：</strong><code>src/themes/3dplaza-plm/DESIGN.md</code>，继续作为颜色、字体、尺寸、密度、状态、交互、布局和生成约束的唯一设计事实源。</li>
+            <li><strong>资产二：</strong><code>src/prototypes/3dplaza-prototype-foundation</code>，作为唯一可运行参考入口，承载页面布局、组件状态、规范导航和截图说明。</li>
+            <li><strong>退役入口：</strong><code>src/prototypes/3dplaza-ui-showroom</code> 已在覆盖矩阵、消费者核查和融合运行验收通过后移除；内容可通过版本控制恢复。</li>
+            <li><strong>导航呈现：</strong>基座新增“设计基础”“组件规范”“规范治理”三个一级分组，与现有“页面示例”并列；每项有效内容成为独立二级菜单、独立工作台页签和可分享 <code>&amp;page=</code>。</li>
+            <li><strong>页面直接展现：</strong>应用壳、导航、工作台页签、局部树/状态栏、工具栏、表格、表单、对象查看器、大弹窗、空状态和右键菜单，均由五个现有页面示例承担；缺少的代表状态优先补进对应页面，不新建组件展台。</li>
+            <li><strong>菜单直接展现：</strong>色彩、字体、布局密度、基础组件、数据组件、状态反馈、复合/PLM 组件按主题菜单拆开，不再用一张连续长页或一个笼统的“设计参考”页承载。</li>
+            <li><strong>截图说明补足：</strong>无法通过运行页面证明的 Focus/Disabled/Error 边界、动效、历史差异和来源优先级，放入对应菜单页的截图与短说明，不额外造业务页面。</li>
+            <li><strong>不迁移内容：</strong>原展厅的单页长滚动结构、五类历史场景模式、独立品牌顶栏和第二套 Router 应用壳不进入运行基座；“页面与场景”章节由五个当前页面示例取代。</li>
+            <li><strong>本轮不做：</strong>不改变 109 条业务菜单资料，不补造截图中的权限业务，不创建新的主题、视觉 Token 或第三套组件。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>融合后的分组导航与菜单</h2>
+          <div class="table-wrap"><table><thead><tr><th>一级导航</th><th>二级菜单 / pageId</th><th>迁移来源</th><th>职责</th></tr></thead><tbody>
+            <tr><td>页面示例</td><td>通用列表 <code>list</code><br>树表工作区 <code>tree-table</code><br>通用布局组合 <code>configurable-layout</code><br>对象查看器 <code>object-viewer</code><br>新建/编辑弹窗 <code>editor-dialog</code></td><td>当前基座五页＋原展厅“页面与场景”的有效规则</td><td>直接证明业务原型骨架、交互路径和组合方式</td></tr>
+            <tr><td>设计基础</td><td>色彩与主题 <code>design-color</code><br>字体与数字 <code>design-typography</code><br>布局与密度 <code>design-layout</code></td><td>原展厅 01~03</td><td>按菜单读取 DESIGN token、正式值、使用边界和代表页面落点</td></tr>
+            <tr><td>组件规范</td><td>操作与表单 <code>components-form</code><br>导航与数据 <code>components-data</code><br>状态与反馈 <code>components-feedback</code><br>复合与 PLM 组件 <code>components-composite</code></td><td>原展厅 04~08</td><td>展示关键状态、使用边界、可运行示例以及对应页面示例</td></tr>
+            <tr><td>规范治理</td><td>组件映射 <code>component-mapping</code><br>来源与使用边界 <code>design-sources</code></td><td>原展厅 10＋跨层映射文档＋主题来源台账</td><td>呈现 Make → DESIGN → Vue 候选映射、证据优先级和截图说明</td></tr>
+            <tr><td>主题事实源</td><td><code>src/themes/3dplaza-plm/DESIGN.md</code></td><td>已确认规范</td><td>以上页面只展示和定位，不复制出另一套可独立裁决的规则</td></tr>
+          </tbody></table></div>
+          <div class="callout"><strong>菜单行为：</strong>首页说明与上述 14 个参考 page 共 15 个 page 均进入 Make 页面目录；点击左侧参考菜单打开或激活同名工作台页签，并同步外层 <code>&amp;page=</code>。设计系统分组只存在于基座，不要求后续真实业务原型复制。</div>
+        </section>
+
+        <section>
+          <h2>本轮截图的使用边界</h2>
+          <div class="source-grid">
+            <div class="source-shot"><header><span>用户附件</span><span>10-permission-policy-reference.png</span></header><img src="./reconstruction/sources/10-permission-policy-reference.png" alt="3DPLAZA 管理后台数据权限参数页面参考截图"></div>
+            <div class="facts">
+              <div class="fact"><strong>可直接由页面布局证明</strong><span>全局顶栏、左侧多级导航、工作台页签、连续白色内容区、顶部操作区、参数开关与说明正文的层级关系。</span></div>
+              <div class="fact"><strong>只作截图说明</strong><span>数据权限业务文案、开关含义、租户和账号信息不进入基座示例，不据此补造权限业务。</span></div>
+              <div class="fact"><strong>不反推新 Token</strong><span>截图缩放比例与设备像素比未知，尺寸和颜色仍以已确认的 <code>DESIGN.md</code> 与现网测量为准。</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>实施边界</h2>
+          <ol>
+            <li>先建立“展厅章节 → 基座导航 / 菜单 page / 页面示例 / 截图说明 / 退役”覆盖矩阵；只迁移仍对当前 V2.2.2 规则有效的内容。</li>
+            <li>五个现有页面继续使用框架的全局顶栏、左侧导航和工作台页签；通过页面本身补齐代表性组件与状态，不嵌入 <code>FullShowroomPage</code>。</li>
+            <li>新增 9 个独立规范 page，共用一个规范页骨架与数据模型；不同菜单只提供各自内容，禁止复制九套页面壳和九套 token。</li>
+            <li>规范 page 优先复用当前 `Dp*` 示例和基座组件；没有必要为内容迁移把整个 Make 项目改写或再造组件库。</li>
+            <li>组件映射页读取或同步展示 <code>10-make-design-vue-component-map.md</code> 的稳定内容，候选 Vue 组件继续保留“待核实”，不升级为生产事实。</li>
+            <li><code>mountFoundation</code> 成为唯一原型挂载入口；<code>mountShowroom</code> 及 <code>VueShowroomBridge</code> 在确认没有其他消费者后移除。</li>
+            <li>构建同步脚本只向主题预览和原型框架输出共享资产，不再向独立展厅目录复制文件。</li>
+            <li><code>DESIGN.md</code> 继续作为视觉事实源；基座页面和规范菜单页不得各自保存另一套尺寸、颜色或组件规则。</li>
+            <li>原展厅主规格中的有效决策合并进本主规格的重要决策记录；独立主规格随独立入口一并退役。</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>验收标准</h2>
+          <ol>
+            <li>Make 只显示“3DPlaza 可复用原型基座”入口，不再显示“3DPLAZA 单页设计系统展厅”。</li>
+            <li>左侧导航固定出现“页面示例、设计基础、组件规范、规范治理”四个基座分组；9 个规范菜单和 5 个页面示例均可直接定位。</li>
+            <li>首页说明与 14 个参考 page 共 15 个 <code>&amp;page=</code>，与 Make 页面目录和工作台页签双向同步；14 个参考 page 进入左侧菜单，刷新与关闭页签后仍保持合理焦点和当前页面。</li>
+            <li>每个规范菜单都能把规则定位到当前 DESIGN、一个运行页面或一条稳定截图说明；不得出现“有规范但无来源/无落点”的孤立条目。</li>
+            <li>原展厅的基础控件与常用状态在对应业务页面中可观察；旧 10 章节长页、五场景模式和第二套应用壳不再加载。</li>
+            <li>从任一规范菜单返回页面示例时，框架导航、页签和已有页面状态保持正常；109 条业务菜单资料与交互不回归。</li>
+            <li>1280×800、1440×900、1920×1080 无页面级横向溢出；宽表只在自身容器滚动。</li>
+            <li>Vue typecheck、embed build、资源同步、根项目 typecheck/build、主题与框架 READY 检查全部通过，控制台无 error。</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>确认与实施结果</h2>
+          <div class="callout"><strong>用户已确认并完成实施。</strong> 当前以“DESIGN＋基座”作为两个核心资产；基座包含 1 个首页说明、4 个导航分组、5 个页面示例和 9 个规范菜单。独立展厅入口及不再使用的长页挂载代码已退役。</div>
+        </section>
+      </article>
+
+      <article class="spec-page" data-spec-page="overview" hidden>
+        <div class="page-copy">
+          <h1>V6：增加“通用布局组合”示例</h1>
+          <div class="status-line">
+            <span class="tag">已确认、已实现、已验收</span>
+            <span class="tag">新增第 5 个页面示例</span>
+            <span class="tag">默认展示最复杂布局</span>
+            <span class="tag">业务无关的结构示意</span>
+          </div>
+          <p class="lead">面向需求分析与原型规划角色，新增一个可即时开关布局区域、修改区域名称并预览组合效果的页面示例。它不表达截图中的组织机构业务，也不替代现有“通用列表”或“树表工作区”；它专门回答“这个需求要哪些页面区域、不要哪些区域”。</p>
+        </div>
+
+        <section>
+          <h2>产品需求与实施边界</h2>
+          <div class="summary-grid">
+            <div class="metric"><strong>5</strong><span>基座页面示例总数</span></div>
+            <div class="metric"><strong>14</strong><span>区域、查询模式与标题栏可配置项</span></div>
+            <div class="metric"><strong>1</strong><span>节点路径联动关系</span></div>
+            <div class="metric"><strong>0</strong><span>截图业务语义复用</span></div>
+          </div>
+          <ul>
+            <li><strong>目标用户：</strong>需求、产品与原型规划角色。</li>
+            <li><strong>核心任务：</strong>通过开关与名称配置，快速判断页面是否需要页面级标签、节点面板、内容标签、查询区、列表标题、节点路径，以及查询、筛选、刷新、导出、设置、全屏等标题栏控件。</li>
+            <li><strong>默认状态：</strong>全部区域开启，呈现最复杂的桌面工作台布局；“恢复复杂模式”可随时回到默认值。</li>
+            <li><strong>内容来源：</strong>结构取自用户截图，字段与数据全部改为业务无关示例；图标使用现有 Ant Design 图标。</li>
+            <li><strong>本轮不做：</strong>不引入配置持久化、模板保存、业务字段编排、权限、后端数据和对其他原型的自动生成。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>设计方向</h2>
+          <div class="table-wrap"><table><thead><tr><th>设计变量</th><th>V6 决策</th><th>理由</th></tr></thead><tbody>
+            <tr><td>设计基底</td><td><code>src/themes/3dplaza-design-system/DESIGN.md</code>＋用户截图骨架</td><td>继承项目默认 Token，并保留截图的连续白色高密度工作区</td></tr>
+            <tr><td>页面入口</td><td>“页面示例”下新增“通用布局组合”</td><td>与四类既有固定样例并列，避免改坏既有树表页</td></tr>
+            <tr><td>配置入口</td><td>首次进入默认打开 360px 右侧抽屉；完成或关闭后收为页面右侧边缘浮动入口</td><td>不占用页面级标签栏，不随列表标题栏配置变化</td></tr>
+            <tr><td>信息层级</td><td>外层页签 → 页面级标签 → 左节点/右内容 → 内容标签 → 查询 → 列表</td><td>保持复杂页面从全局到局部的作用域顺序</td></tr>
+            <tr><td>数据表达</td><td>“示例对象 / 示例编号 / 示例状态”等中性数据</td><td>强调布局而非截图业务</td></tr>
+            <tr><td>响应式</td><td>查询条件按 1920 / 1440 / 1280 预览宽度自适应为 4 / 3 / 2 列；1280 时标题栏上下分层，表格保持横向滚动</td><td>减少固定空白并保证紧凑桌面工作台在窄宽度下仍可读</td></tr>
+          </tbody></table></div>
+        </section>
+
+        <section>
+          <h2>验收重点</h2>
+          <ol>
+            <li>默认进入时完整显示所有可选区域，布局顺序与截图一致。</li>
+            <li>关闭任一区域后，其下方内容自动补位；布局配置完成后收为右侧浮动入口，不在页面标签栏保留按钮。</li>
+            <li>关闭节点面板时，主内容扩展到页内全宽；节点搜索与节点路径联动同步失效。</li>
+            <li>修改“节点区域名称”和“列表标题”后，预览立即更新；不刷新页面也不写入业务数据。</li>
+            <li>节点选择变化时，列表路径显示同步更新；关闭路径后仍允许节点筛选列表。</li>
+            <li>列表标题栏的查询、筛选、刷新、导出、设置、全屏可独立开关；筛选控制查询区，全屏支持 Esc 退出。</li>
+            <li>查询条件采用紧凑自适应网格；收起后保留一行常用条件与“展开”入口，关闭后列表区域立即补位。</li>
+          </ol>
+        </section>
+      </article>
+
+      <article class="spec-page" data-spec-page="list" hidden>
+        <div class="page-copy"><h1>01 通用列表</h1><p class="lead">代表页面采用现网“我的任务”。结构不是标题＋筛选卡片＋表格，而是全局菜单、页内任务状态导航、紧凑工具栏、宽表和固定分页的连续工作区。</p></div>
+        <section class="source-review">
+          <div class="source-grid">
+            <div class="source-shot"><header><span>现网实采：我的任务</span><span>1920×1080</span></header><img src="./reconstruction/sources/07-generic-list-live.png" alt="现网我的任务通用列表"></div>
+            <div class="facts">
+              <div class="fact"><strong>三栏关系</strong><span>224px 全局导航＋约 282px 状态导航＋剩余宽表</span></div>
+              <div class="fact"><strong>工具栏</strong><span>当前队列、下拉、搜索、筛选图标、新建和图标动作同一行</span></div>
+              <div class="fact"><strong>数据密度</strong><span>40px 行；斑马纹；状态标签、进度条与数字并存</span></div>
+              <div class="fact"><strong>底部</strong><span>记录范围、页码、每页条数和跳页固定在工作区右下</span></div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="mock-frame">
+            <div class="mock-screen" data-reconstruction-id="page-list-root">
+              <div class="m-top" data-reconstruction-id="list-global-header"><div class="m-logo">3DPlaza</div><div class="m-tenant">租户一</div><div class="m-account"><span>⌕</span><span>🔔 99+</span><span>?</span><span>◎</span><b>admin⌄</b></div></div>
+              <aside class="m-sidebar" data-reconstruction-id="list-global-sidebar">
+                <div class="m-nav-search">⌕　导航搜索</div>
+                <div class="m-nav-item group">▦　页面布局　⌄</div><div class="m-nav-item">▦　页面样例</div>
+                <div class="m-nav-item group">◈　个人工作区　⌄</div>
+                <div class="m-nav-item">⚙　我的检出</div><div class="m-nav-item">▦　我的项目</div>
+                <div class="m-nav-item active">▦　我的任务</div><div class="m-nav-item">✦　我的问题</div>
+                <div class="m-nav-item">♟　我的风险</div><div class="m-nav-item">▣　我的流程</div>
+                <div class="m-nav-item">▦　我的消息</div><div class="m-nav-item">✦　我的原始需求</div>
+                <div class="m-nav-item">✦　我的产品需求</div><div class="m-nav-item">★　我的收藏</div>
+                <div class="m-nav-item">▣　最近访问</div><div class="m-nav-item">▤　工作汇报</div>
+                <div class="m-nav-item">▣　通用查询</div><div class="m-nav-item">✦　统计门户</div>
+              </aside>
+              <nav class="m-tabs" data-reconstruction-id="list-workbench-tabs"><span class="m-tab">首页</span><span class="m-tab active">我的任务　↻　×</span></nav>
+              <aside class="m-local" data-reconstruction-id="list-local-navigation">
+                <div class="m-local-title">▏我的任务</div>
+                <div class="m-local-item active">▤　待办任务（22）</div><div class="m-local-item">待下发（7）</div>
+                <div class="m-local-item">待分解（0）</div><div class="m-local-item">待启动（0）</div>
+                <div class="m-local-item">待提报（14）</div><div class="m-local-item">审核中（1）</div>
+                <div class="m-local-item">♙　待审核任务（0）</div><div class="m-local-item">▣　下发的任务（6）</div>
+                <div class="m-local-item">▣　管理的任务（1）</div><div class="m-local-item">▣　关注的任务（52）</div>
+                <div class="m-local-item">☷　已结束的任务</div>
+              </aside>
+              <div class="m-main" data-reconstruction-id="list-content">
+                <div class="m-toolbar" data-reconstruction-id="list-toolbar"><div class="m-actions"><b>▏待办任务</b><div class="m-select">请选择　⌄</div></div><div class="m-actions"><div class="m-input">请输入任务名称、任务编号　⌕</div><button class="m-icon-btn">▰</button><button class="m-primary">新 建</button><button class="m-icon-btn">↻</button><button class="m-icon-btn">⬇</button><button class="m-icon-btn">⚙</button><button class="m-icon-btn">▣</button></div></div>
+                <div class="m-grid" data-reconstruction-id="list-table">
+                  <div class="m-grid-head"><span>□</span><span>序号</span><span>进展状态</span><span>任务名称</span><span>任务类型</span><span>所属项目</span><span>任务状态</span><span>计划开始日期</span><span>计划结束日期</span><span>计划进度（%）</span><span>实际进度（%）</span><span>计划偏差</span><span>操作</span></div>
+                  <div class="m-grid-row"><span>□</span><span>1</span><span class="m-delay">延期</span><span class="link">需求任务模板</span><span>需求任务</span><span></span><span class="m-state">新建</span><span>2026-08-11</span><span>2026-08-24</span><span><i class="m-progress"></i> 10%</span><span><i class="m-progress"></i> 0%</span><span>10%</span><span>···</span></div>
+                  <div class="m-grid-row"><span>□</span><span>2</span><span class="m-delay">延期</span><span class="link">结构变更任务</span><span>变更任务</span><span></span><span class="m-state">新建</span><span>2026-08-10</span><span>2026-08-14</span><span><i class="m-progress"></i> 40%</span><span><i class="m-progress"></i> 0%</span><span>40%</span><span>···</span></div>
+                  <div class="m-grid-row"><span>□</span><span>3</span><span class="m-delay">延期</span><span class="link">工时定额任务</span><span>工时定额任务</span><span></span><span class="m-state">新建</span><span>2026-08-10</span><span>2026-08-11</span><span><i class="m-progress"></i> 0%</span><span><i class="m-progress"></i> 100%</span><span></span><span>···</span></div>
+                  <div class="m-grid-row"><span>□</span><span>4</span><span class="m-delay">延期</span><span class="link">项目任务 A</span><span>项目任务</span><span class="link">产品规划项目</span><span class="m-state">执行中</span><span>2026-07-01</span><span>2026-07-01</span><span><i class="m-progress"></i> 0%</span><span><i class="m-progress"></i> 100%</span><span></span><span>···</span></div>
+                  <div class="m-grid-row"><span>□</span><span>5</span><span class="m-delay">延期</span><span class="link">项目任务 B</span><span>项目任务</span><span class="link">产品规划项目</span><span class="m-state">执行中</span><span>2026-07-01</span><span>2026-07-01</span><span><i class="m-progress"></i> 0%</span><span><i class="m-progress"></i> 100%</span><span></span><span>···</span></div>
+                  <div class="m-grid-row"><span>□</span><span>6</span><span class="m-delay">延期</span><span class="link">临时任务 C</span><span>临时任务</span><span></span><span class="m-state">执行中</span><span>2026-08-07</span><span>2026-08-14</span><span><i class="m-progress"></i> 50%</span><span><i class="m-progress"></i> 23%</span><span>27%</span><span>···</span></div>
+                  <div class="m-grid-row"><span>□</span><span>7</span><span class="m-delay">延期</span><span class="link">材料定额任务</span><span>材料定额任务</span><span class="link">示例项目</span><span class="m-state">执行中</span><span>2026-08-03</span><span>2026-08-03</span><span><i class="m-progress"></i> 0%</span><span><i class="m-progress"></i> 100%</span><span></span><span>···</span></div>
+                </div>
+                <div class="m-pagination">第 1~20 条 / 共 22 条　<span class="m-page">‹</span><span class="m-page active">1</span><span class="m-page">2</span><span class="m-page">›</span>　20 条/页　跳至　<span class="m-page"></span>　页</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section><h2>空表状态</h2><div class="table-wrap"><table><thead><tr><th>触发方式</th><th>界面规则</th><th>分页规则</th></tr></thead><tbody><tr><td>选择数量为 0 的状态，如“待分解”；或搜索无匹配结果</td><td>保留 40px 表头与宽表横向滚动，在表头以下、分页以上的数据视口居中显示 40px <code>DpEmptyState</code> 和“暂无数据”</td><td>显示第 0~0 条 / 共 0 条；上一页、下一页禁用</td></tr></tbody></table></div></section>
+        <section class="comparison-review"><h2>成果快速对比</h2><div class="comparison-grid"><div class="source-shot"><header><span>现网</span><span>07-generic-list-live.png</span></header><img src="./reconstruction/sources/07-generic-list-live.png" alt=""></div><div class="result-shot"><header><span>运行实现</span><span>runtime-list-1920.png</span></header><img src="./reconstruction/visual-check/runtime-list-1920.png" alt="通用列表运行实现"></div></div></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="tree-table" hidden>
+        <div class="page-copy"><h1>02 树表工作区</h1><p class="lead">代表页面采用“产品工作区”。严格保留全局菜单、页签、页内对象树、顶部紧凑工具栏、宽表、横向滚动和右侧行操作菜单。</p></div>
+        <section class="source-review"><div class="source-grid"><div class="source-shot"><header><span>用户源图：产品工作区</span><span>2550×1435</span></header><img src="./reconstruction/sources/01-product-workspace.png" alt="产品工作区源图"></div><div class="facts"><div class="fact"><strong>结构</strong><span>224px 全局菜单＋约 282px 对象树＋表格工作区</span></div><div class="fact"><strong>标题层级</strong><span>无 24px 独立大标题；当前树节点就是表格上下文</span></div><div class="fact"><strong>表格</strong><span>对象类型、缩略图、编号、名称、图文档、版本、检出/流程状态等宽列</span></div><div class="fact"><strong>操作</strong><span>行省略号菜单贴近触发点；仅保留已观察命令</span></div></div></div></section>
+        <section><div class="mock-frame"><div class="mock-screen" data-reconstruction-id="page-tree-root">
+          <div class="m-top" data-reconstruction-id="tree-global-header"><div class="m-logo">3DPlaza</div><div class="m-tenant">租户一</div><div class="m-account"><span>⌕</span><span>🔔 99+</span><span>?</span><span>◎</span><b>admin⌄</b></div></div>
+          <aside class="m-sidebar"><div class="m-nav-search">⌕　导航搜索</div><div class="m-nav-item group">◈　个人工作区</div><div class="m-nav-item group">▱　产品数据管理　⌃</div><div class="m-nav-item active">▦　产品工作区</div><div class="m-nav-item">▥　知识库</div><div class="m-nav-item">▦　分类应用</div><div class="m-nav-item">✦　原始需求库</div><div class="m-nav-item">✦　产品需求库</div><div class="m-nav-item">▤　变更申请</div><div class="m-nav-item">▤　变更通知</div><div class="m-nav-item group">▱　项目管理　⌄</div><div class="m-nav-item group">▱　工艺管理　⌄</div></aside>
+          <nav class="m-tabs"><span class="m-tab">首页</span><span class="m-tab active">产品工作区　↻　×</span></nav>
+          <aside class="m-local tree-local" data-reconstruction-id="tree-local-tree"><div class="m-local-title">▏产品工作区　＋</div><div class="m-input">⌕　搜索节点</div><div class="tree-node">▾　产品工作区</div><div class="tree-node child">◇　产品样例</div><div class="tree-node child">◇　产品 01</div><div class="tree-node child">◇　产品 A</div><div class="tree-node child active">◇　设计验证区</div><div class="tree-node child">◇　工艺过程件</div><div class="tree-node child">◇　标准件</div></aside>
+          <div class="m-main tree-main"><div class="m-toolbar"><div class="m-actions"><b>▏设计验证区</b></div><div class="m-actions"><div class="m-input">请输入名称、编号　⌕</div><button class="m-icon-btn">▰</button><button class="m-primary">新 建</button><button class="m-icon-btn">更多⌄</button><button class="m-icon-btn">↻</button><button class="m-icon-btn">⚙</button><button class="m-icon-btn">▣</button></div></div><div class="m-grid" data-reconstruction-id="tree-table"><div class="m-grid-head" style="grid-template-columns:42px 56px 150px 100px 190px 260px 110px 110px 110px 120px 80px"><span>□</span><span>序号</span><span>对象类型</span><span>缩略图</span><span>编号</span><span>名称</span><span>图文档</span><span>版本</span><span>检出状态</span><span>流程状态</span><span>操作</span></div>
+            <div class="m-grid-row" style="grid-template-columns:42px 56px 150px 100px 190px 260px 110px 110px 110px 120px 80px"><span>□</span><span>1</span><span class="link">⚙ 新增件</span><span>▧</span><span>PRD-240018</span><span class="link">动力模块支架</span><span>▣</span><span>A.001</span><span>检出</span><span>新建</span><span>···</span></div>
+            <div class="m-grid-row" style="grid-template-columns:42px 56px 150px 100px 190px 260px 110px 110px 110px 120px 80px"><span>□</span><span>2</span><span class="link">▧ 普通文档</span><span>▧</span><span>DOC-240106</span><span class="link">材料定额导入模板</span><span>▣</span><span>A</span><span>检入</span><span>新建</span><span>···</span></div>
+            <div class="m-grid-row" style="grid-template-columns:42px 56px 150px 100px 190px 260px 110px 110px 110px 120px 80px"><span>□</span><span>3</span><span class="link">▤ 变更通知</span><span>—</span><span>CN-240032</span><span class="link">结构变更通知</span><span>—</span><span>A</span><span>—</span><span>流程中</span><span>···</span></div>
+            <div class="m-grid-row" style="grid-template-columns:42px 56px 150px 100px 190px 260px 110px 110px 110px 120px 80px"><span>□</span><span>4</span><span class="link">⚙ 产品</span><span>▧</span><span>PRD-240005</span><span class="link">动力模块总成</span><span>▣</span><span>A.001</span><span>检出</span><span>新建</span><span>···</span></div>
+          </div><div class="row-menu" data-reconstruction-id="tree-row-menu"><div>编辑</div><div>编辑文件</div><div>检出</div><div>检入</div><div>下载</div><div>发起流程</div><div>对象授权</div><div>收藏</div></div><div class="m-pagination">第 1~20 条 / 共 22 条　<span class="m-page active">1</span>　20 条/页</div></div>
+        </div></div></section>
+        <section class="comparison-review"><h2>成果快速对比</h2><div class="comparison-grid"><div class="source-shot"><header><span>现网</span><span>01-product-workspace.png</span></header><img src="./reconstruction/sources/01-product-workspace.png" alt=""></div><div class="result-shot"><header><span>运行实现</span><span>runtime-tree-table-1920.png</span></header><img src="./reconstruction/visual-check/runtime-tree-table-1920.png" alt="树表工作区运行实现"></div></div></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="configurable-layout" hidden>
+        <div class="page-copy">
+          <h1>05 通用布局组合</h1>
+          <p class="lead">以截图中的最复杂桌面工作台为结构样例，提供业务无关的即时配置预览。默认全部开启并直接展开布局配置；完成后从页面右侧浮动入口再次进入，可开关区域、修改名称并验证节点路径联动。</p>
+          <div class="status-line"><span class="tag">Vue 实现已同步</span><span class="tag">Chrome 运行态已验收</span><span class="tag">1920 / 1440 / 1280 自适应</span></div>
+        </div>
+
+        <section class="source-review">
+          <h2>源图与标注输入</h2>
+          <div class="comparison-grid">
+            <div class="source-shot"><header><span>用户源图：复杂布局</span><span>2048×1163</span></header><img src="./reconstruction/sources/08-configurable-complex-layout.png" alt="复杂布局源图"></div>
+            <div class="source-shot"><header><span>用户标注：5 类配置内容</span><span>2464×1399</span></header><img src="./reconstruction/sources/09-configurable-layout-annotated.png" alt="复杂布局配置标注图"></div>
+          </div>
+          <div class="config-rule-grid" style="margin-top:14px;">
+            <div class="config-rule"><strong>页面级标签栏</strong><span>对应标注 1；位于工作台页签下方，控制一组页面内顶层标签。</span></div>
+            <div class="config-rule"><strong>节点面板</strong><span>对应标注 2；包含面板标题、可选搜索框和节点树，关闭后主内容横向补位。</span></div>
+            <div class="config-rule"><strong>内容标签栏</strong><span>对应标注 3；原“列表页标签”调整为更通用的内容视图切换。</span></div>
+            <div class="config-rule"><strong>查询区</strong><span>对应标注 4；控制整块查询表单是否展示，不单独配置字段业务。</span></div>
+            <div class="config-rule"><strong>列表标题</strong><span>从标注 4 中独立出来，可修改名称，使“查询区”和“列表身份”职责分离。</span></div>
+            <div class="config-rule"><strong>节点路径联动</strong><span>对应标注 5；显示当前节点路径，节点切换后即时同步。</span></div>
+            <div class="config-rule"><strong>列表标题栏控件</strong><span>补充查询、筛选、刷新、导出、设置、全屏 6 个独立开关；布局配置完成后保留右侧浮动入口。</span></div>
+          </div>
+        </section>
+
+        <section>
+          <h2>配置依赖与行为</h2>
+          <div class="table-wrap"><table><thead><tr><th>配置组</th><th>配置项</th><th>默认值</th><th>关闭/修改后的布局行为</th><th>依赖</th></tr></thead><tbody>
+            <tr><td>页面结构</td><td>展示页面级标签栏</td><td>开启</td><td>关闭后隐藏标签项；页面右侧布局配置浮动入口继续保留</td><td>无</td></tr>
+            <tr><td rowspan="4">节点面板</td><td>展示节点面板</td><td>开启</td><td>关闭后主内容扩展到页内全宽</td><td>无</td></tr>
+            <tr><td>节点区域名称</td><td>对象导航</td><td>即时更新左栏标题</td><td>仅节点面板开启时有效</td></tr>
+            <tr><td>节点查询功能</td><td>开启</td><td>关闭后同时移除标题栏查询按钮与输入框</td><td>仅节点面板开启时有效</td></tr>
+            <tr><td>节点查询框常驻</td><td>开启</td><td>关闭后输入框默认隐藏，点击节点标题栏查询按钮展开或收起</td><td>节点查询功能开启</td></tr>
+            <tr><td>内容视图</td><td>展示内容标签栏</td><td>开启</td><td>关闭后查询区或列表标题上移 42px</td><td>无</td></tr>
+            <tr><td rowspan="2">查询</td><td>展示查询区</td><td>开启</td><td>关闭后列表标题与表格整体上移；收起后保留一行常用条件及展开入口</td><td>无</td></tr>
+            <tr><td>查询条件布局</td><td>自适应</td><td>宽桌面 4 列、1440 预览 3 列、1280 预览 2 列；操作区自动跨行，不预留固定空白</td><td>查询区开启</td></tr>
+            <tr><td rowspan="2">列表身份</td><td>展示列表标题／列表标题名称</td><td>开启／对象列表</td><td>标题关闭时保留右侧工具栏；名称修改即时生效</td><td>无</td></tr>
+            <tr><td>展示节点路径联动</td><td>开启</td><td>关闭仅隐藏路径，不影响节点筛选；节点变化时路径同步更新</td><td>节点面板开启</td></tr>
+            <tr><td rowspan="6">列表标题栏控件</td><td>查询</td><td>开启</td><td>控制名称/编号快速查询框，输入即时过滤示例列表</td><td>无</td></tr>
+            <tr><td>筛选</td><td>开启</td><td>控制筛选图标；点击在完整查询区与单行查询条件之间切换</td><td>无</td></tr>
+            <tr><td>刷新</td><td>开启</td><td>控制刷新图标并给出本地原型反馈</td><td>无</td></tr>
+            <tr><td>导出</td><td>开启</td><td>控制导出图标；原型仅反馈，不生成文件</td><td>无</td></tr>
+            <tr><td>设置</td><td>开启</td><td>控制列表设置图标并给出本地原型反馈</td><td>无</td></tr>
+            <tr><td>全屏</td><td>开启</td><td>控制全屏图标；进入后可用 Esc 退出</td><td>无</td></tr>
+          </tbody></table></div>
+        </section>
+
+        <section class="layout-visual-stage">
+          <h2>可交互 HTML 视觉稿</h2>
+          <p class="lead">视觉稿默认呈现最复杂组合并展开布局配置。点击“完成”后抽屉收为右侧浮动入口，可再次打开并验证开关、补位和名称更新；点击左侧任一节点可验证路径联动。</p>
+          <div class="complex-frame">
+            <div class="complex-screen" data-layout-preview data-page-tabs-visible="true" data-node-visible="true" data-node-search-visible="true" data-content-tabs-visible="true" data-query-visible="true" data-list-heading-visible="true" data-breadcrumb-visible="true">
+              <header class="cx-header" data-reconstruction-id="config-layout-header"><div class="cx-logo" data-reconstruction-id="config-layout-brand">3DPlaza</div><div class="cx-tenant">平台部　⌄</div><div class="cx-account" data-reconstruction-id="config-layout-icons"><span>⌕</span><span>♧</span><span>?</span><span>◎</span><b>admin</b></div></header>
+              <aside class="cx-global-sidebar" data-reconstruction-id="config-layout-sidebar"><div class="cx-nav-search">⌕　导航搜索</div><div class="cx-nav-group">▱　页面示例　⌃</div><div class="cx-nav-item active">▦　通用布局组合</div><div class="cx-nav-item">▦　通用列表</div><div class="cx-nav-item">▦　树表工作区</div><div class="cx-nav-group">▱　个人工作区　⌄</div><div class="cx-nav-group">▱　产品数据管理　⌄</div><div class="cx-nav-group">▱　项目管理　⌄</div><div class="cx-nav-group">▱　工艺管理　⌄</div></aside>
+              <nav class="cx-workbench-tabs" data-reconstruction-id="config-layout-workbench-tabs"><span>首页</span><span class="active">通用布局组合　↻　×</span></nav>
+              <nav class="cx-page-tabs" data-reconstruction-id="config-layout-page-tabs"><span class="active">标签一</span><span>标签二</span><span>标签三</span><span>标签四</span></nav>
+              <aside class="cx-node-panel" data-reconstruction-id="config-layout-node-panel"><div class="cx-node-title" data-reconstruction-id="config-layout-node-title"><strong data-preview-text="node-title">对象导航</strong><button type="button" class="cx-icon-button" data-node-search-trigger aria-label="展开或收起节点查询">⌕</button></div><div class="cx-input cx-node-search" data-reconstruction-id="config-layout-node-search">请输入名称　　⌕</div><div data-reconstruction-id="config-layout-node-tree"><button class="cx-tree-node active" type="button" data-preview-node="全部对象">▾　◉ 全部对象</button><button class="cx-tree-node child" type="button" data-preview-node="全部对象 / 示例分组 A">◉ 示例分组 A</button><button class="cx-tree-node child" type="button" data-preview-node="全部对象 / 示例分组 B">◉ 示例分组 B</button><button class="cx-tree-node child" type="button" data-preview-node="全部对象 / 示例分组 C">◉ 示例分组 C</button><button class="cx-tree-node child" type="button" data-preview-node="全部对象 / 示例分组 D">◉ 示例分组 D</button></div></aside>
+              <div class="cx-main">
+                <nav class="cx-content-tabs" data-reconstruction-id="config-layout-content-tabs"><span class="active">视图一</span><span>视图二</span><span>视图三</span><span>视图四</span></nav>
+                <section class="cx-query" data-reconstruction-id="config-layout-query-panel"><div class="cx-query-grid"><div class="cx-field"><label>对象类型</label><div class="cx-input">请选择　⌄</div></div><div class="cx-field"><label>来源</label><div class="cx-input">请选择　⌄</div></div><div class="cx-field"><label>优先级</label><div class="cx-input">请选择　⌄</div></div><div class="cx-field"><label>创建人</label><div class="cx-input">请输入</div></div><div class="cx-field"><label>更新时间</label><div class="cx-input">开始日期　 →　 结束日期</div></div><div class="cx-field"><label>状态</label><div class="cx-input">请选择　⌄</div></div><div class="cx-field"><label>关键字</label><div class="cx-input">请输入　　　　　　　　　0/200</div></div><div class="cx-field"><label>编号</label><div class="cx-input">请输入　　　　　　　　　0/200</div></div></div><div class="cx-query-actions" data-reconstruction-id="config-layout-query-actions"><button type="button" class="cx-primary">查 询</button><button type="button" class="cx-secondary">重 置</button><button type="button" class="cx-icon-button">收起⌃</button></div></section>
+                <header class="cx-list-heading"><div class="cx-heading-copy"><strong data-preview-text="list-title" data-reconstruction-id="config-layout-list-heading">对象列表</strong><span class="cx-breadcrumb" data-preview-breadcrumb data-reconstruction-id="config-layout-linked-breadcrumb">全部对象</span></div><div class="cx-list-actions" data-reconstruction-id="config-layout-list-toolbar"><div class="cx-input" data-toolbar-control="toolbar-query">查询名称或编号　⌕</div><button type="button" class="cx-icon-button" aria-label="筛选" data-toolbar-control="toolbar-filter">▰</button><button type="button" class="cx-icon-button" aria-label="刷新" data-toolbar-control="toolbar-refresh">↻</button><button type="button" class="cx-icon-button" aria-label="导出" data-toolbar-control="toolbar-export">⇩</button><button type="button" class="cx-icon-button" aria-label="设置" data-toolbar-control="toolbar-settings">⚙</button><button type="button" class="cx-icon-button" aria-label="全屏" data-toolbar-control="toolbar-fullscreen">⛶</button></div></header>
+                <div class="cx-table-wrap" data-reconstruction-id="config-layout-table"><table class="cx-table"><thead><tr><th style="width:42px;">□</th><th>名称</th><th>编号</th><th>所属范围</th><th>长名称</th><th>类型</th><th>状态</th><th style="width:70px;">操作</th></tr></thead><tbody><tr><td>□</td><td>◉ 示例对象 A</td><td>OBJ-001</td><td>全部对象</td><td>全部对象／示例对象 A</td><td>类型一</td><td class="cx-status">● 正常</td><td>···</td></tr><tr><td>□</td><td>◉ 示例对象 B</td><td>OBJ-002</td><td>全部对象</td><td>全部对象／示例对象 B</td><td>类型一</td><td class="cx-status">● 正常</td><td>···</td></tr><tr><td>□</td><td>◉ 示例对象 C</td><td>OBJ-003</td><td>示例分组 A</td><td>全部对象／示例分组 A／示例对象 C</td><td>类型二</td><td class="cx-status">● 正常</td><td>···</td></tr><tr><td>□</td><td>◉ 示例对象 D</td><td>OBJ-004</td><td>示例分组 B</td><td>全部对象／示例分组 B／示例对象 D</td><td>类型二</td><td class="cx-status">● 正常</td><td>···</td></tr><tr><td>□</td><td>◉ 示例对象 E</td><td>OBJ-005</td><td>示例分组 C</td><td>全部对象／示例分组 C／示例对象 E</td><td>类型三</td><td class="cx-status">● 正常</td><td>···</td></tr></tbody></table></div>
+                <footer class="cx-pagination" data-reconstruction-id="config-layout-pagination">第 1~5 条 / 共 5 条　<span>‹</span><b>1</b><span>›</span>　20 条/页⌄</footer>
+              </div>
+              <aside class="cx-config-drawer" data-config-drawer aria-label="布局配置"><header class="cx-config-head"><strong>布局配置</strong><button type="button" data-config-close aria-label="关闭布局配置">×</button></header><div class="cx-config-body"><div class="cx-config-group"><h4>页面结构</h4><label class="cx-config-row"><span>页面级标签栏</span><input type="checkbox" checked data-config-toggle="page-tabs"></label></div><div class="cx-config-group"><h4>节点面板</h4><label class="cx-config-row"><span>展示节点面板</span><input type="checkbox" checked data-config-toggle="node"></label><label>节点区域名称<input class="cx-config-text" type="text" value="对象导航" data-config-text="node-title"></label><label class="cx-config-row"><span>节点查询功能</span><input type="checkbox" checked data-config-toggle="node-search"></label><label class="cx-config-row"><span>节点查询框常驻</span><input type="checkbox" checked data-config-toggle="node-search-persistent"></label></div><div class="cx-config-group"><h4>主内容</h4><label class="cx-config-row"><span>内容标签栏</span><input type="checkbox" checked data-config-toggle="content-tabs"></label><label class="cx-config-row"><span>查询区</span><input type="checkbox" checked data-config-toggle="query"></label><label class="cx-config-row"><span>列表标题</span><input type="checkbox" checked data-config-toggle="list-heading"></label><label>列表标题名称<input class="cx-config-text" type="text" value="对象列表" data-config-text="list-title"></label><label class="cx-config-row"><span>节点路径联动</span><input type="checkbox" checked data-config-toggle="breadcrumb"></label></div><div class="cx-config-group"><h4>列表标题栏控件</h4><label class="cx-config-row"><span>查询</span><input type="checkbox" checked data-config-toggle="toolbar-query"></label><label class="cx-config-row"><span>筛选</span><input type="checkbox" checked data-config-toggle="toolbar-filter"></label><label class="cx-config-row"><span>刷新</span><input type="checkbox" checked data-config-toggle="toolbar-refresh"></label><label class="cx-config-row"><span>导出</span><input type="checkbox" checked data-config-toggle="toolbar-export"></label><label class="cx-config-row"><span>设置</span><input type="checkbox" checked data-config-toggle="toolbar-settings"></label><label class="cx-config-row"><span>全屏</span><input type="checkbox" checked data-config-toggle="toolbar-fullscreen"></label></div></div><footer class="cx-config-foot"><button type="button" class="cx-secondary" data-config-reset>恢复复杂模式</button><button type="button" class="cx-primary" data-config-close>完成</button></footer></aside>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>素材与表示方式</h2>
+          <p class="callout">本页不把任何业务 UI 截成位图。文本、输入框、按钮、标签、树、查询表单和表格全部使用 HTML/CSS；Logo 与界面图标使用现有 SVG／Ant Design Filled 图标。两张用户截图只在规格评审中作为视觉依据。</p>
+          <div class="table-wrap"><table><thead><tr><th>元素组</th><th>源图区域</th><th>最终表示</th><th>运行时素材</th></tr></thead><tbody><tr><td>全局壳层</td><td>顶栏、全局导航、工作台页签</td><td>HTML/CSS</td><td>复用基座组件</td></tr><tr><td>可配置布局</td><td>页面级标签、节点面板、内容标签、查询区、列表区</td><td>HTML/CSS</td><td>新增组合页组件</td></tr><tr><td>品牌与图标</td><td>Logo、搜索、树节点、按钮图标</td><td>SVG</td><td>现有 BrandMark 与 Ant Design 图标</td></tr><tr><td>参考截图</td><td>完整源图及红点标注图</td><td>仅规格内位图</td><td>运行原型不引用</td></tr></tbody></table></div>
+        </section>
+
+        <section class="comparison-review"><h2>成果快速对比</h2><div class="comparison-grid"><div class="source-shot"><header><span>原图</span><span>08-configurable-complex-layout.png</span></header><img src="./reconstruction/sources/08-configurable-complex-layout.png" alt="复杂布局原图"></div><div class="result-shot"><header><span>批注调整后运行实现</span><span>runtime-configurable-layout-comments.jpg</span></header><img src="./reconstruction/visual-check/runtime-configurable-layout-comments.jpg" alt="通用布局组合批注调整后运行实现"></div></div><div class="result-shot" style="margin-top:14px;"><header><span>右侧布局配置抽屉</span><span>runtime-configurable-layout-comments-drawer.jpg</span></header><img src="./reconstruction/visual-check/runtime-configurable-layout-comments-drawer.jpg" alt="通用布局组合批注调整后的布局配置抽屉"></div></section>
+
+        <section><h2>V6 实施与验收结果</h2><div class="callout"><strong>已按确认方案及后续裁定完成。</strong> 第 5 个 Make page“通用布局组合”已注册；360px 右侧配置抽屉、区域显隐与补位、名称配置、节点路径联动、复杂模式恢复、6 个标题栏控件配置和查询条件响应式布局均已实现。布局配置首次进入默认展开，完成后收为右侧浮动入口；节点查询支持点击唤起与常驻两种模式；查询条件收起后保留一行并可再次展开。</div></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="object-viewer" hidden>
+        <div class="page-copy"><h1>03 对象查看器</h1><p class="lead">代表页面合并对象详情与结构视图的稳定骨架：对象身份行、领域页签、对象级操作、连续内容区和 BOM/属性表。它不是独立设计语言，也不使用场景色卡片。</p></div>
+        <section class="source-review"><div class="source-grid"><div class="source-shot"><header><span>用户源图：对象结构</span><span>2550×1435</span></header><img src="./reconstruction/sources/03-object-bom.png" alt="对象结构源图"></div><div class="facts"><div class="fact"><strong>对象身份</strong><span>编号、名称、版本、检入/检出状态和右侧动作同一行</span></div><div class="fact"><strong>领域页签</strong><span>详情、结构、文档、相关对象、可视化、基线、历史、引用、流程、权限、日志</span></div><div class="fact"><strong>对象内容</strong><span>结构域使用工具条＋BOM 宽表；详情域使用连续属性表</span></div><div class="fact"><strong>边界</strong><span>本期只抽象查看与领域切换，不补造完整编辑命令</span></div></div></div></section>
+        <section><h2>PRD 补充的承载规则</h2><div class="table-wrap"><table><thead><tr><th>规则</th><th>实际实现</th><th>状态</th></tr></thead><tbody><tr><td>系统内页签为完整对象查看的主要承载方式</td><td>对象身份、领域页签与内容保持在同一系统页签内</td><td>已实现</td></tr><tr><td>同类型对象允许多开，页签标题包含编号、名称和版本</td><td>不同对象可多开；重复打开同一对象时激活既有页签</td><td>已实现并验证</td></tr><tr><td>右侧嵌入快速预览</td><td>对象查看器本期不实现独立快速预览 page，也不强制右侧业务上下文面板；V6 布局配置抽屉仅服务原型规划</td><td>范围外</td></tr><tr><td>新浏览器窗口与全屏</td><td>全屏为本地状态并支持 ESC 退出；新窗口入口只反馈说明，不创建真实会话</td><td>已实现本地边界</td></tr><tr><td>默认领域页签</td><td>代表页固定进入“结构”，并可切换“详情”；配置优先级保留为后续扩展规则</td><td>按本期范围实现</td></tr><tr><td>查看器内继续打开对象</td><td>BOM 子对象进入新的系统页签；不嵌套第二个查看器</td><td>已实现并验证</td></tr></tbody></table></div></section>
+        <section><div class="mock-frame"><div class="mock-screen" data-reconstruction-id="page-object-root"><div class="m-top"><div class="m-logo">3DPlaza</div><div class="m-tenant">租户一</div><div class="m-account"><span>⌕</span><span>🔔 99+</span><span>?</span><span>◎</span><b>admin⌄</b></div></div><aside class="m-sidebar"><div class="m-nav-search">⌕　导航搜索</div><div class="m-nav-item group">◈　个人工作区</div><div class="m-nav-item group">▱　产品数据管理　⌄</div><div class="m-nav-item group">▱　项目管理　⌄</div><div class="m-nav-item group">▱　工艺管理　⌄</div></aside><nav class="m-tabs"><span class="m-tab">首页</span><span class="m-tab">产品工作区</span><span class="m-tab active">[PRD-240005] 动力模块总成-A.001　↻　×</span></nav>
+          <div class="object-main"><div class="object-id" data-reconstruction-id="object-identity"><div><strong>⚙　[PRD-240005] 动力模块总成-A.001.1(Design)</strong>　<span class="m-state">检入</span></div><div class="m-actions"><button class="m-primary">编 辑</button><button class="m-select">消耗式构建</button><button class="m-select">刷 新</button><button class="m-select">更多⌄</button></div></div><nav class="object-tabs" data-reconstruction-id="object-domain-tabs"><span>详情</span><span class="active">结构</span><span>文档</span><span>相关对象</span><span>可视化</span><span>基线</span><span>历史</span><span>引用</span><span>问题</span><span>流程</span><span>权限</span><span>日志</span></nav><div class="object-tools"><div class="m-actions"><button class="m-icon-btn">制造目标工艺流程</button><button class="m-icon-btn">工艺合并应用</button><button class="m-icon-btn">替换件管理</button><button class="m-icon-btn">保存基线</button></div><div class="m-actions"><div class="m-input">请输入编号、名称　⌕</div><button class="m-primary">进入编辑模式⌄</button><button class="m-icon-btn">⚙</button><button class="m-icon-btn">▣</button></div></div><div class="m-grid bom-grid" data-reconstruction-id="object-bom-table"><div class="m-grid-head"><span>BOM 行</span><span>检出状态</span><span>图文档</span><span>位号</span><span>位置号</span><span>数量</span><span>流程状态</span><span>生命周期</span><span>使用状态</span><span>来源</span></div><div class="m-grid-row"><span>⊟　动力模块总成/PRD-240005/A.001</span><span>检出</span><span>▧</span><span>—</span><span>—</span><span>1</span><span>新建</span><span>试制</span><span>启用</span><span>—</span></div><div class="m-grid-row"><span>　↳ 支架组件/PRT-240011/A.001</span><span>检入</span><span>▧</span><span>—</span><span>10</span><span>1</span><span>已发布</span><span>试制</span><span>启用</span><span>自制件</span></div><div class="m-grid-row"><span>　↳ 连接板/PRT-240012/A.001</span><span>检入</span><span>▧</span><span>—</span><span>20</span><span>2</span><span>新建</span><span>试制</span><span>启用</span><span>自制件</span></div></div></div>
+        </div></div></section>
+        <section class="comparison-review"><h2>成果快速对比</h2><div class="comparison-grid"><div class="source-shot"><header><span>现网</span><span>03-object-bom.png</span></header><img src="./reconstruction/sources/03-object-bom.png" alt=""></div><div class="result-shot"><header><span>运行实现</span><span>runtime-object-viewer-1920.png</span></header><img src="./reconstruction/visual-check/runtime-object-viewer-1920.png" alt="对象查看器运行实现"></div></div></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="editor-dialog" hidden>
+        <div class="page-copy"><h1>04 新建/编辑弹窗</h1><p class="lead">代表页面采用“新建零组件”。大弹窗使用蓝色标题栏、左侧分类树、右侧双列表单、分组标题和固定底部操作；不改造成普通整页卡片表单。</p></div>
+        <section class="source-review"><div class="source-grid"><div class="source-shot"><header><span>用户源图：新建零组件</span><span>1284×978</span></header><img src="./reconstruction/sources/02-create-part.png" alt="新建零组件源图"></div><div class="facts"><div class="fact"><strong>承载方式</strong><span>1280px 级大弹窗；高度接近视口；内容区内部滚动</span></div><div class="fact"><strong>布局</strong><span>约 320px 分类树＋两列表单；底部操作栏固定</span></div><div class="fact"><strong>样式</strong><span>48px 主蓝标题栏、4px 圆角、40px 表单控件、橙色 3px 分组标识</span></div><div class="fact"><strong>状态</strong><span>必填校验、弹窗滚动、取消/确定、关闭后焦点恢复</span></div></div></div></section>
+        <section><div class="mock-frame"><div class="mock-screen dialog-stage" data-reconstruction-id="page-editor-root"><div class="editor-dialog" data-reconstruction-id="editor-dialog"><div class="editor-head">新建零组件　　　　　　　　　　　　　　　　↗　×</div><aside class="editor-tree"><div class="m-input">请输入查询　　　　　　　　　⌕</div><h3 style="margin:18px 0 8px;">⌄　分类库</h3><div class="folder">▸　📁 通用零组件</div><div class="folder">▸　📁 工艺过程件</div><div class="folder">▸　📁 图文档</div><div class="folder">▸　📁 工装</div><div class="folder">▸　📁 毛坯件</div><div class="folder">▸　📁 标准件</div><div class="folder">▸　📁 其他分类</div></aside><form class="editor-form"><div class="form-section-title">基本属性</div><div class="form-grid"><div class="field"><label><b>*</b> 类型</label><div class="m-select">工艺过程件　⌄</div></div><div class="field"><label><b>*</b> 编号</label><div class="m-input">请选择/请输入　　　　　　　　　···</div></div><div class="field"><label><b>*</b> 名称</label><div class="m-input">请输入　　　　　　　　　　　　　　　　　0/200</div></div><div class="field"><label>视图类型</label><div class="m-select">Design　⌄</div></div><div class="field"><label><b>*</b> 位置</label><div class="m-select">产品工作区 &gt; 设计验证区　⌄</div></div><div class="field"><label>来源</label><div class="m-select">请选择　⌄</div></div><div class="field"><label>基本单位</label><div class="m-select">请选择　⌄</div></div><div class="field"><label>是否成品</label><div class="m-select">请选择　⌄</div></div><div class="field"><label>首用产品代号</label><div class="m-input">请输入　　　　　　　　　　　　　　　　　0/100</div></div><div class="field"><label>通用化</label><div class="m-select">请选择　⌄</div></div></div><div class="form-divider"></div><div class="form-section-title">扩展属性</div><div class="form-grid"><div class="field"><label>材质</label><div class="m-input">请输入　　　　　　　　　　　　　　　　　0/100</div></div><div class="field"><label>材料类型</label><div class="m-input">请输入　　　　　　　　　　　　　　　　　0/100</div></div><div class="field"><label>图号</label><div class="m-input">请输入</div></div><div class="field"><label>重量</label><div class="m-input">请输入</div></div></div></form><footer class="editor-footer"><button>取 消</button><button class="m-primary">确 定</button></footer></div></div></div></section>
+        <section class="comparison-review"><h2>成果快速对比</h2><div class="comparison-grid"><div class="source-shot"><header><span>现网</span><span>02-create-part.png</span></header><img src="./reconstruction/sources/02-create-part.png" alt=""></div><div class="result-shot"><header><span>运行实现</span><span>runtime-editor-dialog-1920.png</span></header><img src="./reconstruction/visual-check/runtime-editor-dialog-1920.png" alt="新建编辑弹窗运行实现"></div></div></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="routing" hidden>
+        <div class="page-copy"><h1>页面示例、Make page 与业务菜单</h1><p class="lead">五个 page 同时出现在 Make 页面目录和框架内“页面示例”二级导航中。示例页入口与真实业务菜单彻底分责：前者切页，后者只展示菜单信息架构与交互形态。</p></div>
+        <section><div class="route-grid"><div class="route-card"><strong>通用列表</strong><code>&amp;page=list</code><p>代表入口：我的任务</p></div><div class="route-card"><strong>树表工作区</strong><code>&amp;page=tree-table</code><p>代表入口：产品工作区</p></div><div class="route-card"><strong>通用布局组合</strong><code>&amp;page=configurable-layout</code><p>代表入口：复杂页面布局规划</p></div><div class="route-card"><strong>对象查看器</strong><code>&amp;page=object-viewer</code><p>代表入口：对象结构/详情</p></div><div class="route-card"><strong>新建/编辑弹窗</strong><code>&amp;page=editor-dialog</code><p>代表入口：新建零组件</p></div></div></section>
+        <section><h2>实施组织</h2><div class="table-wrap"><table><thead><tr><th>层级</th><th>位置</th><th>职责</th></tr></thead><tbody><tr><td>Make 入口</td><td><code>src/prototypes/3dplaza-prototype-foundation/index.tsx</code></td><td>声明五页 page 元数据并挂载 Vue 基座资源</td></tr><tr><td>桥接</td><td><code>src/common/VueFoundationBridge.tsx</code></td><td>优先读取 iframe hash、兼容外层 query page；向 Make 上报页面目录和当前 page</td></tr><tr><td>框架壳</td><td><code>apps/vue-showroom/src/foundation/FoundationApp.vue</code></td><td>只负责顶栏、全局导航、工作台页签、页面宿主和普通演示状态</td></tr><tr><td>页面宿主</td><td><code>FoundationPageHost.vue</code></td><td>维护 pageId 到独立 Vue 页面组件的显式注册关系</td></tr><tr><td>子页面</td><td><code>foundation/pages/*.vue</code></td><td>五页分别维护自身内容与页面内交互，不复制全局壳</td></tr><tr><td>数据</td><td>页面内合成数据</td><td>保留字段结构与密度，不复制真实人员、对象和水印</td></tr></tbody></table></div></section>
+        <section><h2>导航图标规则</h2><ul><li>左侧一级分组与二级/三级菜单统一使用 Ant Design Filled 图标，禁止继续混用 Outlined 线性图标。</li><li>图标按菜单语义选取面性图标；没有稳定语义时使用统一的面性兜底图标。</li><li>个人工作区现有彩色图片图标改为面性组件图标，保证整列视觉语言一致。</li><li>顶栏搜索、通知、帮助、语言、页签工具及页面内容区动作图标不属于“导航菜单”，本轮保持不变。</li></ul></section>
+        <section><h2>页面示例导航</h2><ul><li>一级分组固定命名为“页面示例”，默认展开。</li><li>二级菜单由当前 page 注册表生成，必须完整覆盖全部 page，名称与 Make 页面目录一致。</li><li>点击 page 菜单打开或激活对应工作台页签，并同步外层 <code>&amp;page=</code>。</li><li>原本写入菜单 JSON 的本地“页面样例”记录不再参与运行时导航，避免与 page 注册表重复。</li></ul></section>
+        <section><h2>109 条业务菜单处理</h2><ul><li>工作簿与现有 JSON 继续作为当前菜单信息架构资料，不删除。</li><li>运行态继续加载、搜索、展开和选中真实业务菜单，供后续原型参考导航密度与层级。</li><li>点击业务菜单只更新导航选中态，不打开、关闭或切换示例页，不新增工作台页签。</li><li>未来业务原型只有在自身主规格明确将某个菜单绑定为真实 page 入口时，才允许恢复该菜单的页面跳转。</li></ul></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="prd-evidence" hidden>
+        <div class="page-copy"><h1>PRD 证据补充与裁决边界</h1><p class="lead">五份 PRD 已解析进知识库。本规格只吸收与五页直接相关、且不会改变现网视觉事实的框架和查看器规则；首页看板与集团化不进入本期范围。</p></div>
+        <section><h2>来源清单</h2><div class="table-wrap"><table><thead><tr><th>来源</th><th>飞书 revision</th><th>对本期的用途</th></tr></thead><tbody><tr><td>运行时主框架迭代开发需求文档</td><td>17145 / V1.1</td><td>左侧导航、系统页签、管理后台入口和账号菜单规则</td></tr><tr><td>主框架优化需求规格说明书</td><td>2088 / 未标注</td><td>左侧导航三级结构、当前路径展开、底部折叠和工作台权限</td></tr><tr><td>通用对象查看器交互需求规格说明书</td><td>4145 / 2025-07-15 初稿</td><td>完整查看、嵌入预览、新窗口、全屏和默认领域页签规则</td></tr><tr><td>统计看板需求规格说明书</td><td>9357 / 未标注</td><td>完成知识库解析；本期四页不建设首页或统计看板</td></tr><tr><td>集团化特性功能需求规格说明书</td><td>63314 / 未标注</td><td>完成知识库解析；无现网证据时不增加组织身份切换</td></tr></tbody></table></div></section>
+        <section><h2>主框架吸收规则</h2><div class="pending-list"><div class="pending-item"><strong>左侧导航</strong><p>现网页面已经采用左侧导航，因此以此为当前方向；最多三级、默认展开当前选中路径、底部折叠。早期应用罗盘与角色区域只保留为历史方案。</p></div><div class="pending-item"><strong>系统页签</strong><p>支持打开、激活、去重、刷新、关闭和溢出定位；最后一个活动页签不关闭。原型全部使用本地状态，不恢复真实业务会话。</p></div><div class="pending-item"><strong>管理后台</strong><p>管理员通过右上角账号区域进入管理后台，后台同一区域提供返回业务前台。原型使用合成身份，不实现真实鉴权与退出副作用。</p></div><div class="pending-item"><strong>侧栏与页签状态</strong><p>侧栏折叠不丢失当前菜单和已打开页签；跨页面分享只保存普通导航状态，不保存租户、用户或对象敏感信息。</p></div></div></section>
+        <section><h2>证据优先级</h2><div class="callout"><strong>当前测试环境与本轮截图 ＞ 当前验证记录 ＞ 历史 PRD ＞ 旧 DESIGN.md。</strong> PRD 负责解释为什么和应当怎样交互，不单独证明当前已经实现；视觉尺寸、密度、布局和当前入口始终由现网裁决。</div></section>
+        <section><h2>明确不进入本期</h2><ul><li>首页、对象统计看板和独立统计门户不新增为页面示例。</li><li>集团化组织身份、三员模式、跨组织权限和组织管理页不加入当前壳层。</li><li>文件中转站、收藏、最近访问和浏览器关闭后的页签恢复不在五页原型中展开。</li><li>没有现网证据的对象查看器命令只作为规则注记，不补造业务菜单。</li></ul></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="design-reverse" hidden>
+        <div class="page-copy"><h1>设计规范反向修订</h1><p class="lead"><code>src/themes/3dplaza-plm/DESIGN.md</code> 已升级为 V2.2.2，并已同步 theme、tokens、CSS 与展厅说明。旧 V2.1 场景页仅作为回归展示保留，不再裁决新基座。</p></div>
+        <section><div class="table-wrap"><table><thead><tr><th>原规范问题</th><th>反向修订</th><th>证据</th></tr></thead><tbody><tr><td>五类场景色被提升为全局规则</td><td>删除场景色 token；只保留现网可观察的主蓝、中性色与状态色</td><td>六张源图＋test01 页面</td></tr><tr><td>八类标准模板写成基座事实</td><td>改为五个已确认布局；未抽象页面不进入规范</td><td>用户本轮明确要求</td></tr><tr><td>24px 页面内边距与 1440px 内容容器</td><td>业务页占满工作台剩余区域；间距按工具栏、树和表格局部测量</td><td>现网页面从 x=224/y≈88 直接开始</td></tr><tr><td>24px 页面标题和卡片化层级</td><td>页面上下文嵌入局部导航或对象身份行；普通列表不增加大标题卡片</td><td>我的任务、产品工作区、对象结构截图</td></tr><tr><td>通用右侧上下文面板 420px</td><td>删除全局强制；右侧布局配置抽屉是原型规划工具，不作为业务页面通用上下文面板</td><td>五个页面与 V6 配置抽屉运行态</td></tr><tr><td>默认正文统一 14px</td><td>壳层辅助文字允许 12px；菜单、控件和数据表主要内容为 14px</td><td>test01 computed style</td></tr><tr><td>表头 36px</td><td>本期统一按 40px 表头与 40px 数据行还原</td><td>我的任务虚拟表实测</td></tr></tbody></table></div></section>
+        <section><h2>V2.2.2 空状态补充</h2><div class="table-wrap"><table><thead><tr><th>场景</th><th>反向修订</th><th>证据</th></tr></thead><tbody><tr><td>卡片空态</td><td>64px 轻量灰色图形、14px 文案、8px 图文间距，从内容区顶部向下 64px 后水平居中</td><td>用户 2026-08-17 提供的卡片暂无数据截图</td></tr><tr><td>表格空态</td><td>40px 同源图形在数据视口居中；保留表头、横向滚动和分页，0 条时禁用翻页</td><td>用户 2026-08-17 补充的表格暂无数据截图</td></tr></tbody></table></div></section>
+        <section><h2>实施后的规范关键词</h2><div class="callout"><strong>现网忠实、连续白色工作区、三栏或两栏工作台、紧凑工具栏、40px 宽表、统一空状态、局部状态导航、对象领域页签、大型编辑弹窗、最小装饰。</strong></div></section>
+      </article>
+
+      <article class="spec-page" data-spec-page="confirm" hidden>
+        <div class="page-copy"><h1>实施与验收</h1><p class="lead">V5 框架能力与 V6“通用布局组合”保持不变；用户确认的 V8 双核心资产与分组导航已完成实施，设计规范内容、组件映射和截图说明均已进入同一基座。</p></div>
+        <section><div class="pending-list"><div class="pending-item"><strong>1. 页面示例</strong><p>基座一级分组“页面布局”改为“页面示例”，二级菜单由基座 page 注册表生成并覆盖全部样例 page。</p></div><div class="pending-item"><strong>2. 跳转边界</strong><p>基座中只有页面示例二级菜单、Make 页面目录和工作台页签可以切换 page；其他业务菜单点击不跳转。</p></div><div class="pending-item"><strong>3. 菜单示意</strong><p>109 条业务菜单继续支持搜索、展开、选中和收藏等导航示意，但不映射基座示例页面。</p></div><div class="pending-item"><strong>4. 实际落地</strong><p>同步“1030 需求看板和需求统计”；其首页与统计门户按真实业务菜单归属绑定 page，不复制基座页面示例分组。</p></div><div class="pending-item"><strong>5. 继承边界</strong><p>实际原型继承页面框架、Filled 图标、Make page 和非 page 菜单不跳转能力，业务信息架构由实际模块决定。</p></div></div></section>
+        <section><h2>V5 验收结果</h2><ol><li>Make 页面目录与基座内部“页面示例”均完整列出四个基座 page，并支持外层 <code>&amp;page=</code> 双向同步。</li><li>点击基座业务菜单只更新选中状态，URL、当前 page 和工作台页签均不变化；点击页面示例菜单可正常切换基座 page。</li><li>109 条业务菜单继续支持搜索、展开、选中等导航示意；旧的单一“页面样例”记录仅从运行态过滤，不改写来源清单。</li><li>实际落地实例“1030 需求看板和需求统计”继承 Filled 图标与 page 能力，并按首页、个人工作区 / 统计门户的真实归属组织。</li><li>Vue 与根项目 TypeScript 检查、导航数据校验、嵌入构建和双原型 READY 验收均通过；Chrome 运行态控制台无错误。</li></ol></section>
+        <section><h2>V6 验收结果</h2><ol><li>Make 页面目录和框架内“页面示例”均新增“通用布局组合”，外层 <code>&amp;page=configurable-layout</code> 可直接定位。</li><li>8 个页面区域/查询模式配置、2 个区域名称和 6 个列表标题栏控件配置均已进入 360px 右侧“布局配置”抽屉；恢复复杂模式可一次重置。</li><li>关闭节点面板、查询区、标题栏控件后，主内容自动补位；节点面板关闭时节点查询和节点路径联动自动禁用。</li><li>节点查询可配置为常驻，或由节点标题栏查询按钮临时展开；节点选择可同步过滤示例列表并更新面包屑。</li><li>查询区收起后保留一行常用条件及展开入口；筛选按钮同步切换完整/单行状态；全屏支持 Esc 退出。</li><li>查询条件在运行态宽桌面、1440、1280 预览下分别为 4、3、2 列，1280 下标题栏分层，表格维持横向滚动。</li></ol></section>
+        <section><h2>V8 验收结果</h2><ol><li>长期核心资产收敛为 <code>src/themes/3dplaza-plm/DESIGN.md</code> 与 <code>src/prototypes/3dplaza-prototype-foundation</code>；规范裁决与运行示例职责保持分离。</li><li>基座注册表共 15 个 page：1 个不可关闭的首页说明、5 个页面示例与 9 个规范菜单；14 个参考 page 按“页面示例、设计基础、组件规范、规范治理”四组进入左侧导航，全部 page 同步进入 Make 页面目录、工作台页签和外层 <code>&amp;page=</code>。</li><li>首页明确 DESIGN 与基座的职责、统一使用顺序、冲突裁决、任务入口和“不整体 Vue 化”的边界；原通用列表继续作为独立页面示例保留。</li><li>原展厅 10 个章节已通过覆盖矩阵迁入色彩、字体、布局、表单、数据、反馈、复合模式、组件映射和设计来源；无法直接用布局表达的权限参数页保留为截图说明。</li><li>“组件映射”直接解析同一份跨层映射资源，当前呈现 26 项“Make 原型组件 → DESIGN 规则 → Vue 生产候选”，未复制第二份维护数据。</li><li>独立 <code>3dplaza-ui-showroom</code>、<code>mountShowroom</code> 与 <code>VueShowroomBridge</code> 已在消费者核查后移除；<code>mountFoundation</code> 是唯一原型挂载入口。</li><li>Vue 类型检查、嵌入构建、资产同步与基座/主题 READY 检查通过；Chrome 在 1920、1440、1280 三档宽度下无页面级横滚和控制台错误，宽映射表仅在自身容器内横向滚动。</li></ol></section>
+        <section><h2>重要决策记录</h2><div class="table-wrap"><table><thead><tr><th>日期</th><th>决策</th><th>影响</th></tr></thead><tbody><tr><td>2026-08-17</td><td>用户要求首页改为说明，明确两个核心资产作用和使用方式</td><td>新增不可关闭的 <code>home</code> page；通用列表仍保留为页面示例，品牌标识统一返回说明首页</td></tr><tr><td>2026-08-17</td><td>用户明确只保留 DESIGN 与可复用原型基座两个核心资产；展厅核心内容在基座内分导航、分菜单呈现</td><td>V8 以四个导航分组承载五个页面示例与九个规范菜单，取代 V7 单一“设计参考”页方案</td></tr><tr><td>2026-08-17</td><td>用户计划将单页设计系统展厅合并进可复用原型基座；能通过页面布局展现的直接展现，其余用截图说明</td><td>形成 V7 历史草案；其单一参考页方案已由 V8 分组导航方案取代</td></tr><tr><td>2026-08-12</td><td>用户确认按 V6 新增“通用布局组合”</td><td>第五个 page 提供右侧布局配置抽屉、查询条件自适应布局与六项标题栏控件配置</td></tr><tr><td>2026-08-12</td><td>基座被明确为后续原型页面的框架与样式示例</td><td>基座页面示例只说明样例；实际原型继承框架能力，并按真实业务菜单归属 page</td></tr><tr><td>2026-08-12</td><td>页面布局改为页面示例，二级菜单覆盖全部基座 page</td><td>基座页面入口直接来自 page 注册表，不再使用单一“页面样例”菜单</td></tr><tr><td>2026-08-12</td><td>真实业务菜单只作导航示意</td><td>点击不切页、不新增页签，只更新导航状态</td></tr><tr><td>2026-08-12</td><td>用户确认导航菜单图标统一改为面性图标</td><td>左侧分组及菜单项采用 Ant Design Filled；不扩大到顶栏和页面操作图标</td></tr><tr><td>2026-08-12</td><td>用户确认框架与子页面按 Make page 拆分</td><td>五页向 Make 注册，外层 URL 使用 <code>&amp;page=</code>，内部其余演示状态继续使用 hash</td></tr><tr><td>2026-08-11</td><td>基座与实际差异较大，需要反向修订规范</td><td>现网页面升级为最高视觉事实源</td></tr><tr><td>2026-08-11</td><td>原型基座拆分 page</td><td>从单页动态宿主改为多个 hash 页面</td></tr><tr><td>2026-08-11</td><td>补充五份历史 PRD</td><td>主框架和查看器规则进入规格；看板与集团化仅进入知识库，不扩大本期范围</td></tr></tbody></table></div></section>
+      </article>
+    </main>
+  </div>
+  <script>
+    const navItems = Array.from(document.querySelectorAll("[data-page-target]"));
+    const pages = Array.from(document.querySelectorAll("[data-spec-page]"));
+    function showPage(pageId) {
+      pages.forEach(function (page) { page.hidden = page.dataset.specPage !== pageId; });
+      navItems.forEach(function (item) {
+        if (item.dataset.pageTarget === pageId) item.setAttribute("aria-current", "page");
+        else item.removeAttribute("aria-current");
+      });
+      if (!document.body.classList.contains("capture")) window.scrollTo({ top: 0, behavior: "instant" });
+    }
+    navItems.forEach(function (item) { item.addEventListener("click", function () { showPage(item.dataset.pageTarget); }); });
+    document.querySelectorAll("[data-layout-preview]").forEach(function (preview) {
+      const drawer = preview.querySelector("[data-config-drawer]");
+      const openButton = document.createElement("button");
+      openButton.type = "button";
+      openButton.className = "cx-config-float";
+      openButton.dataset.configOpen = "";
+      openButton.setAttribute("aria-expanded", "false");
+      openButton.textContent = "⚙ 布局配置";
+      openButton.hidden = true;
+      preview.appendChild(openButton);
+      drawer.classList.add("open");
+      const toggles = Object.fromEntries(Array.from(preview.querySelectorAll("[data-config-toggle]")).map(function (input) { return [input.dataset.configToggle, input]; }));
+      const textInputs = Object.fromEntries(Array.from(preview.querySelectorAll("[data-config-text]")).map(function (input) { return [input.dataset.configText, input]; }));
+      let nodeSearchOpen = false;
+      const applyLayout = function () {
+        const nodeVisible = toggles.node.checked;
+        const nodeSearchEnabled = nodeVisible && toggles["node-search"].checked;
+        preview.dataset.pageTabsVisible = String(toggles["page-tabs"].checked);
+        preview.dataset.nodeVisible = String(nodeVisible);
+        preview.dataset.nodeSearchVisible = String(nodeSearchEnabled && (toggles["node-search-persistent"].checked || nodeSearchOpen));
+        preview.dataset.contentTabsVisible = String(toggles["content-tabs"].checked);
+        preview.dataset.queryVisible = String(toggles.query.checked);
+        preview.dataset.listHeadingVisible = String(toggles["list-heading"].checked);
+        preview.dataset.breadcrumbVisible = String(nodeVisible && toggles.breadcrumb.checked);
+        ["toolbar-query", "toolbar-filter", "toolbar-refresh", "toolbar-export", "toolbar-settings", "toolbar-fullscreen"].forEach(function (key) {
+          preview.querySelectorAll('[data-toolbar-control="' + key + '"]').forEach(function (control) { control.hidden = !toggles[key].checked; });
+        });
+        toggles["node-search"].disabled = !nodeVisible;
+        toggles["node-search-persistent"].disabled = !nodeSearchEnabled;
+        toggles.breadcrumb.disabled = !nodeVisible;
+        textInputs["node-title"].disabled = !nodeVisible;
+      };
+      openButton.addEventListener("click", function () { drawer.classList.add("open"); openButton.hidden = true; openButton.setAttribute("aria-expanded", "true"); });
+      preview.querySelectorAll("[data-config-close]").forEach(function (button) { button.addEventListener("click", function () { drawer.classList.remove("open"); openButton.hidden = false; openButton.setAttribute("aria-expanded", "false"); }); });
+      preview.querySelector("[data-node-search-trigger]").addEventListener("click", function () { if (toggles["node-search-persistent"].checked) return; nodeSearchOpen = !nodeSearchOpen; applyLayout(); });
+      Object.values(toggles).forEach(function (input) { input.addEventListener("change", applyLayout); });
+      Object.entries(textInputs).forEach(function (entry) { entry[1].addEventListener("input", function () { preview.querySelectorAll('[data-preview-text="' + entry[0] + '"]').forEach(function (target) { target.textContent = entry[1].value || (entry[0] === "node-title" ? "未命名节点区" : "未命名列表"); }); }); });
+      preview.querySelectorAll("[data-preview-node]").forEach(function (node) { node.addEventListener("click", function () { preview.querySelectorAll("[data-preview-node]").forEach(function (item) { item.classList.toggle("active", item === node); }); preview.querySelector("[data-preview-breadcrumb]").textContent = node.dataset.previewNode; }); });
+      preview.querySelector("[data-config-reset]").addEventListener("click", function () {
+        Object.values(toggles).forEach(function (input) { input.checked = true; });
+        nodeSearchOpen = false;
+        textInputs["node-title"].value = "对象导航";
+        textInputs["list-title"].value = "对象列表";
+        preview.querySelector('[data-preview-text="node-title"]').textContent = "对象导航";
+        preview.querySelector('[data-preview-text="list-title"]').textContent = "对象列表";
+        preview.querySelector("[data-preview-breadcrumb]").textContent = "全部对象";
+        applyLayout();
+      });
+      applyLayout();
+    });
+    const capturePage = new URLSearchParams(window.location.search).get("capture");
+    if (capturePage && ["list","tree-table","configurable-layout","object-viewer","editor-dialog"].includes(capturePage)) {
+      document.body.classList.add("capture");
+      if (capturePage === "configurable-layout") document.body.classList.add("complex-capture");
+      showPage(capturePage);
+    }
+  </script>
+</body>
+</html>

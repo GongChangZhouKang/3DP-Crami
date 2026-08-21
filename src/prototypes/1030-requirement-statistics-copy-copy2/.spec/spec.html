@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1030 需求看板和需求统计｜当前主规格</title>
+  <style>
+    :root {
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #222832;
+      background: #f5f7fb;
+      --brand: #2563eb;
+      --brand-ink: #1d4ed8;
+      --brand-soft: #eff6ff;
+      --brand-border: #bfdbfe;
+      --border: #dfe4ee;
+      --muted: #667085;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --warning-border: #fde68a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+    }
+
+    main {
+      width: min(1040px, 100%);
+      margin: 0 auto;
+      padding: 44px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 8px 28px rgb(30 45 75 / 7%);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      line-height: 1.3;
+    }
+
+    h2 {
+      margin: 42px 0 18px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid #e7eaf0;
+      font-size: 21px;
+      line-height: 1.5;
+    }
+
+    h3 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+
+    p,
+    li {
+      font-size: 15px;
+      line-height: 1.85;
+    }
+
+    p { margin: 14px 0; }
+
+    ul,
+    ol {
+      margin: 10px 0 18px;
+      padding-left: 24px;
+    }
+
+    .lead {
+      margin-top: 18px;
+      color: #475467;
+      font-size: 16px;
+    }
+
+    .status-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+    }
+
+    .tag {
+      padding: 5px 10px;
+      border: 1px solid var(--brand-border);
+      border-radius: 999px;
+      color: var(--brand-ink);
+      background: var(--brand-soft);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .definition,
+    .callout {
+      margin: 18px 0;
+      padding: 14px 16px;
+      border-left: 3px solid var(--brand);
+      color: #475467;
+      background: var(--brand-soft);
+    }
+
+    .callout.warning {
+      border: 1px solid var(--warning-border);
+      border-left: 3px solid #f59e0b;
+      color: #78350f;
+      background: var(--warning-soft);
+    }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      margin-top: 14px;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      min-width: 130px;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      font-size: 14px;
+      line-height: 1.65;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th { background: #f6f8fb; }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: #eef1f6;
+    }
+
+    .muted { color: var(--muted); }
+
+    @media (max-width: 720px) {
+      body { padding: 8px 8px 40px; }
+      main { padding: 26px 18px; }
+      h1 { font-size: 26px; }
+      .table-wrap { overflow: visible; }
+      table,
+      tbody,
+      tr,
+      td {
+        display: block;
+        width: 100%;
+      }
+      thead { display: none; }
+      tbody { display: grid; gap: 12px; }
+      tr {
+        overflow: hidden;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+      td {
+        display: grid;
+        grid-template-columns: minmax(96px, 34%) minmax(0, 1fr);
+        gap: 10px;
+        min-width: 0;
+        border: 0;
+        border-bottom: 1px solid #e7eaf0;
+      }
+      td:last-child { border-bottom: 0; }
+      td::before {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+        content: attr(data-label);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>1030 需求看板和需求统计</h1>
+      <p class="lead">当前主规格只维护首页需求看板、统计门户需求统计和配置同步三个原子需求。页面设计与基础交互以当前运行原型为准，本规格补充原型无法独立表达的范围、配置和状态口径。</p>
+      <div class="status-line">
+        <span class="tag">三个原子需求</span>
+        <span class="tag">当前有效方案</span>
+        <span class="tag">产品需求状态口径已确认</span>
+        <span class="tag">二次分类映射待确认</span>
+      </div>
+    </header>
+
+    <section id="purpose">
+      <h2>1. 目标与事实基线</h2>
+      <p class="definition">在现有 3DPlaza 首页和统计门户中补齐需求相关内容，并使两类需求对象的状态、子对象及查询条件能够通过配置持续演进，避免后续配置变化再次修改页面。</p>
+      <ul>
+        <li>产品需求状态及场景以《需求管理业务场景》和本轮用户确认结论为准。</li>
+        <li>首页卡片、统计页面的内容、布局和交互以当前运行原型为准。</li>
+        <li>主规格、原型标注和 PRD 必须使用同一范围与同一状态命名。</li>
+      </ul>
+    </section>
+
+    <section id="requirements">
+      <h2>2. 三项原子需求</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>编号</th><th>需求</th><th>最终范围</th><th>复用与边界</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="编号">FR-001</td>
+              <td data-label="需求">首页新增需求看板</td>
+              <td data-label="最终范围">在原有首页看板卡片基础上增加“我的原始需求”和“我的产品需求”两张卡片；展示内容和交互以原型为准。需求按更新时间倒序排列，单次加载 20 条作为性能参考。</td>
+              <td data-label="复用与边界">卡片显隐沿用首页现有设置能力，原型中的设置仅作示意；生命周期配置调整后，卡片需求状态自动联动；卡片关联不在本次范围。</td>
+            </tr>
+            <tr>
+              <td data-label="编号">FR-002</td>
+              <td data-label="需求">统计门户新增需求统计</td>
+              <td data-label="最终范围">在现有统计门户中增加需求统计；查询条件、数据卡片和图表内容以原型为准。需求类型选项随需求对象选择联动。</td>
+              <td data-label="复用与边界">选择“全部需求”时需求类型不可选；选择单一需求对象后只展示其已启用子对象。钻取数据明细仍跳转至既有数据列表标签，统一样式和图表交互逻辑不变。</td>
+            </tr>
+            <tr>
+              <td data-label="编号">FR-003</td>
+              <td data-label="需求">看板与统计配置同步</td>
+              <td data-label="最终范围">两类核心基础业务对象的生命周期配置同步到首页和统计门户；查询、筛选条件随基础业务对象的子对象增减而变化。</td>
+              <td data-label="复用与边界">内置基本属性变化不要求自动同步；系统需提供需求统计查询条件配置能力，具体入口、存储模型和 API Schema 由研发设计。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="status-naming">
+      <h2>3. 产品需求状态与页面命名</h2>
+      <ul>
+        <li>产品需求的状态集合为：<strong>新建、已受理、已实现</strong>。</li>
+        <li>配置来源仍属于产品需求生命周期机制，但用户可见属性名、筛选字段名和列表列名统一显示为<strong>需求状态</strong>。</li>
+        <li>原始需求和产品需求的用户可见字段均使用“需求状态”。</li>
+        <li>产品需求的“流程状态”如在页面中出现，继续作为独立维度，不与“需求状态”合并。</li>
+        <li>首页“我的产品需求”中的“待受理 / 已受理”是基于需求状态形成的二次分类，不是产品需求自身的状态值。</li>
+      </ul>
+      <div class="callout warning"><strong>唯一开放问题：</strong>“待受理 / 已受理”与需求状态集合之间的配置入口、配置模型和具体映射关系尚未确认。本规格不固化当前原型中的示例映射；映射确认前，不以具体分组数据范围作为验收条件。</div>
+    </section>
+
+    <section id="configuration">
+      <h2>4. 配置同步边界</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>配置来源</th><th>同步目标</th><th>要求</th><th>本次边界</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="配置来源">原始需求、产品需求的生命周期配置</td>
+              <td data-label="同步目标">首页卡片、统计门户</td>
+              <td data-label="要求">状态新增、停用、删除、改名或排序调整后自动反映，不因配置变化再次开发页面。</td>
+              <td data-label="本次边界">只定义产品能力，不规定后台入口和接口结构。</td>
+            </tr>
+            <tr>
+              <td data-label="配置来源">基础业务对象的子对象配置</td>
+              <td data-label="同步目标">首页看板和需求统计的查询、筛选条件</td>
+              <td data-label="要求">子对象新增、停用或删除后，对应查询和筛选范围自动变化。</td>
+              <td data-label="本次边界">页面示例选项不固化为不可配置枚举。</td>
+            </tr>
+            <tr>
+              <td data-label="配置来源">需求统计查询条件配置</td>
+              <td data-label="同步目标">统计门户查询区</td>
+              <td data-label="要求">支持按基础业务对象配置启用的查询字段。</td>
+              <td data-label="本次边界">内置基本属性变化不要求自动同步；配置入口、存储模型和 API Schema 由研发设计。</td>
+            </tr>
+            <tr>
+              <td data-label="配置来源">产品需求二次分类配置</td>
+              <td data-label="同步目标">首页“我的产品需求”卡片</td>
+              <td data-label="要求">支持建立“分类项—需求状态集合”的配置关系。</td>
+              <td data-label="本次边界">本轮不预设具体映射内容。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="out-of-scope">
+      <h2>5. 本次不做</h2>
+      <ul>
+        <li>不重新定义首页看板、统计门户、数据列表和图表的公共交互。</li>
+        <li>不建设新的卡片关联能力。</li>
+        <li>不把原型中的示例数量、字段值、颜色或状态映射固化为正式配置。</li>
+        <li>不在本轮确定查询条件配置的后台入口、存储模型或 API Schema。</li>
+        <li>不在本轮确定“待受理 / 已受理”与需求状态的具体映射。</li>
+        <li>不修改运行原型、README、测试用例或业务实现。</li>
+      </ul>
+    </section>
+
+    <section id="acceptance">
+      <h2>6. 验收标准</h2>
+      <ol>
+        <li>首页在现有卡片体系中出现“我的原始需求”和“我的产品需求”两张卡片，内容和交互与原型一致；需求按更新时间倒序排列，单次加载 20 条作为性能参考。</li>
+        <li>两张需求卡片的显隐沿用首页现有设置能力，且本次没有新增卡片关联需求。</li>
+        <li>统计门户出现需求统计，查询条件、数据卡片和图表内容与原型一致；需求类型随需求对象选择及其子对象配置联动。</li>
+        <li>统计钻取仍进入既有数据列表标签，统一样式和图表交互不因本需求改变。</li>
+        <li>产品需求的用户可见属性、筛选字段和列表列名统一为“需求状态”，状态集合为新建、已受理、已实现。</li>
+        <li>产品需求的流程状态与需求状态保持两个独立维度；“待受理 / 已受理”只作为首页二次分类展示。</li>
+        <li>两类需求对象的状态配置变化后，首页和统计门户能够同步反映。</li>
+        <li>基础业务对象子对象变化后，相关查询和筛选范围能够同步变化；需求统计查询字段可通过配置能力调整。</li>
+      </ol>
+      <p class="muted">二次分类的具体数据归属待映射关系确认后补充验收，不在当前验收清单中预设。</p>
+    </section>
+
+    <section id="implementation-boundary">
+      <h2>7. 本轮实施边界</h2>
+      <p>本轮仅同步主规格、原型标注和 PRD，使三份材料形成一致的当前事实基线；运行原型继续作为页面设计与交互基准，不做代码或视觉调整。</p>
+    </section>
+  </main>
+</body>
+</html>

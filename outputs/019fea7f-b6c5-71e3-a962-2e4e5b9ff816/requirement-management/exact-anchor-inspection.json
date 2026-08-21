@@ -1,0 +1,6297 @@
+{
+  "hashes": {
+    "atomic": "E8E3C80FE0E52765D8BBCF65B550C6E327A402C0A9F36C5B914997FD229ECD7B",
+    "baseline": "750BEE3C729EFE373C7DEB4BBA00894DC19C4584CA1D05DBFB38ECD0784EACD8"
+  },
+  "sheets": {
+    "atomic": [
+      {
+        "name": "README",
+        "rows": 19
+      },
+      {
+        "name": "模块清单",
+        "rows": 6
+      },
+      {
+        "name": "原子功能",
+        "rows": 325
+      },
+      {
+        "name": "映射待确认",
+        "rows": 158
+      },
+      {
+        "name": "细分功能索引",
+        "rows": 374
+      },
+      {
+        "name": "原子细分映射",
+        "rows": 409
+      },
+      {
+        "name": "非功能要求",
+        "rows": 77
+      },
+      {
+        "name": "字段字典",
+        "rows": 14
+      }
+    ],
+    "baseline": [
+      {
+        "name": "PLM产品包（模块大类、功能模块）",
+        "rows": 138
+      },
+      {
+        "name": "PLM功能基线",
+        "rows": 2848
+      },
+      {
+        "name": "2026年新增部分",
+        "rows": 316
+      }
+    ]
+  },
+  "headers": {
+    "atomic": [
+      "原子ID",
+      "模块ID",
+      "业务域",
+      "一级模块",
+      "二级模块",
+      "三级模块",
+      "对象类型",
+      "可复用能力族",
+      "原子功能",
+      "需求语义",
+      "前置条件",
+      "关键规则",
+      "异常/校验",
+      "输出/后置",
+      "依赖原子ID",
+      "历史优先级",
+      "原子来源类型",
+      "来源文档",
+      "来源版本",
+      "来源位置",
+      "来源链接/文件",
+      "建议归属模块ID",
+      "建议归属模块名称",
+      "映射状态",
+      "需人工确认",
+      "建议处理",
+      "映射说明",
+      "确认结果",
+      "确认后细分功能ID",
+      "确认后细分功能名称",
+      "确认备注",
+      "现状验证",
+      "执行状态"
+    ],
+    "detail": [
+      "细分功能ID",
+      "模块ID",
+      "来源类型",
+      "业务域",
+      "模块（2级）",
+      "细分功能（3级）",
+      "细分功能（4级）",
+      "细分功能（5级）",
+      "功能描述",
+      "当前状态",
+      "来源文件",
+      "来源工作表",
+      "来源行号",
+      "映射原子数",
+      "备注"
+    ],
+    "relation": [
+      "映射ID",
+      "原子ID",
+      "细分功能ID",
+      "原子模块ID",
+      "细分功能模块ID",
+      "映射状态",
+      "置信度",
+      "映射说明",
+      "细分功能当前状态",
+      "映射来源",
+      "更新时间"
+    ],
+    "baseline": [
+      "序号",
+      "模块（2级）-AI可读",
+      "细分功能（3级）-AI可读",
+      "细分功能（4级）-AI可读",
+      "细分功能（5级）-AI可读",
+      "模块（2级）",
+      "细分功能（3级）",
+      null,
+      null,
+      "细分模块介绍",
+      "状态",
+      "优先级",
+      "所在版本",
+      "需求来源",
+      "备注",
+      "更新人",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "supplement": [
+      "序号",
+      "模块（2级）",
+      "细分功能（3级）",
+      null,
+      null,
+      "细分模块介绍",
+      "状态",
+      "备注",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "requirementAtoms": {
+    "count": 151,
+    "uniqueSourceLinkGroups": 136,
+    "groups": [
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求列表 > 原始需求列表：全部、我创建的、我负责的",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#doxcnNBhCUzTLatQ6UZVmGhIKng",
+        "anchor": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+        "atoms": [
+          {
+            "sheetRow": 175,
+            "id": "AF-REQ-000001",
+            "name": "原始需求",
+            "requirement": "原始需求列表"
+          },
+          {
+            "sheetRow": 176,
+            "id": "AF-REQ-000002",
+            "name": "原始需求",
+            "requirement": "原始需求列表"
+          },
+          {
+            "sheetRow": 177,
+            "id": "AF-REQ-000003",
+            "name": "原始需求",
+            "requirement": "原始需求列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求列表 > 列表筛选：基于状态筛选",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Rt4NdcZKzoaTmdxXujHck39in5g",
+        "anchor": "Rt4NdcZKzoaTmdxXujHck39in5g",
+        "atoms": [
+          {
+            "sheetRow": 178,
+            "id": "AF-REQ-000004",
+            "name": "原始需求",
+            "requirement": "原始需求列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求新建",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#QvaDdFxogocRnTxLW4Oct2Ddnec",
+        "anchor": "QvaDdFxogocRnTxLW4Oct2Ddnec",
+        "atoms": [
+          {
+            "sheetRow": 179,
+            "id": "AF-REQ-000005",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求批量新建",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#XCOndjwFGoF44qx7RtJcjgO9nee",
+        "anchor": "XCOndjwFGoF44qx7RtJcjgO9nee",
+        "atoms": [
+          {
+            "sheetRow": 180,
+            "id": "AF-REQ-000006",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求编辑",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#XAI3dHltuoFWAPxkxOKcnrdUnRC",
+        "anchor": "XAI3dHltuoFWAPxkxOKcnrdUnRC",
+        "atoms": [
+          {
+            "sheetRow": 181,
+            "id": "AF-REQ-000007",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求删除",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#QviZdSc0wooiKTx8hy4czQdInPf",
+        "anchor": "QviZdSc0wooiKTx8hy4czQdInPf",
+        "atoms": [
+          {
+            "sheetRow": 182,
+            "id": "AF-REQ-000008",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求导入导出",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KNkTddljmokuamxNhZZcaBC9nSf",
+        "anchor": "KNkTddljmokuamxNhZZcaBC9nSf",
+        "atoms": [
+          {
+            "sheetRow": 183,
+            "id": "AF-REQ-000009",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          },
+          {
+            "sheetRow": 184,
+            "id": "AF-REQ-000010",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求提交、撤回、评审、关闭",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BCs5dCIR9ol4JVxqHQhcU0YNnId",
+        "anchor": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+        "atoms": [
+          {
+            "sheetRow": 185,
+            "id": "AF-REQ-000011",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          },
+          {
+            "sheetRow": 186,
+            "id": "AF-REQ-000012",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          },
+          {
+            "sheetRow": 187,
+            "id": "AF-REQ-000013",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          },
+          {
+            "sheetRow": 188,
+            "id": "AF-REQ-000014",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求转产品需求",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#UU3OdeZsuoXEzFxGGP8cnVQEn2E",
+        "anchor": "UU3OdeZsuoXEzFxGGP8cnVQEn2E",
+        "atoms": [
+          {
+            "sheetRow": 189,
+            "id": "AF-REQ-000015",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求对象授权",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#UOYMdwn8hoevh7xwiO6csxm1ngc",
+        "anchor": "UOYMdwn8hoevh7xwiO6csxm1ngc",
+        "atoms": [
+          {
+            "sheetRow": 190,
+            "id": "AF-REQ-000016",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求所有权转移",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#VZqfd2Qfgo7YApxujbgc0zNzntc",
+        "anchor": "VZqfd2Qfgo7YApxujbgc0zNzntc",
+        "atoms": [
+          {
+            "sheetRow": 191,
+            "id": "AF-REQ-000017",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求对象查看器",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#IG7wdg9l8oU4n5xGIipcu87pnBf",
+        "anchor": "IG7wdg9l8oU4n5xGIipcu87pnBf",
+        "atoms": [
+          {
+            "sheetRow": 192,
+            "id": "AF-REQ-000018",
+            "name": "原始需求",
+            "requirement": "原始需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-详情",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SRuadky74ofH6kxUYlTcwOplnTd",
+        "anchor": "SRuadky74ofH6kxUYlTcwOplnTd",
+        "atoms": [
+          {
+            "sheetRow": 193,
+            "id": "AF-REQ-000019",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-文档",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Vl8pdDVdcoZ2Ebx6zMAcVSKunOW",
+        "anchor": "Vl8pdDVdcoZ2Ebx6zMAcVSKunOW",
+        "atoms": [
+          {
+            "sheetRow": 194,
+            "id": "AF-REQ-000020",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-附件",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#CkpsdudJTokK7bx1fuYcTs63nSP",
+        "anchor": "CkpsdudJTokK7bx1fuYcTs63nSP",
+        "atoms": [
+          {
+            "sheetRow": 195,
+            "id": "AF-REQ-000021",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-关联需求",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#RJ8IdD2YuoO6QPxKeFxcNRtFnag",
+        "anchor": "RJ8IdD2YuoO6QPxKeFxcNRtFnag",
+        "atoms": [
+          {
+            "sheetRow": 196,
+            "id": "AF-REQ-000022",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-相关对象",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#AGU5dZjwBoSr1mxiUihcUbrrnr1",
+        "anchor": "AGU5dZjwBoSr1mxiUihcUbrrnr1",
+        "atoms": [
+          {
+            "sheetRow": 197,
+            "id": "AF-REQ-000023",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-历史，版本管理",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YzFsd4NCRo6Bnkx78CScLtdenpe",
+        "anchor": "YzFsd4NCRo6Bnkx78CScLtdenpe",
+        "atoms": [
+          {
+            "sheetRow": 198,
+            "id": "AF-REQ-000024",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-权限",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PCz3dGFQIoXebrxX7eGcw9ysnVh",
+        "anchor": "PCz3dGFQIoXebrxX7eGcw9ysnVh",
+        "atoms": [
+          {
+            "sheetRow": 199,
+            "id": "AF-REQ-000025",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-日志",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#JoP2dlEH9oFSxjxianwceXBWnRd",
+        "anchor": "JoP2dlEH9oFSxjxianwceXBWnRd",
+        "atoms": [
+          {
+            "sheetRow": 200,
+            "id": "AF-REQ-000026",
+            "name": "原始需求",
+            "requirement": "原始需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 工作台卡片 > 原始需求工作台卡片",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#doxcndnpM8BqscYujjOzgvzlbnn",
+        "anchor": "doxcndnpM8BqscYujjOzgvzlbnn",
+        "atoms": [
+          {
+            "sheetRow": 201,
+            "id": "AF-REQ-000027",
+            "name": "原始需求",
+            "requirement": "工作台卡片"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 查询添加 > 原始需求查询添加弹窗",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WbAmdMzy1oInhJxzFPacDVS9nlc",
+        "anchor": "WbAmdMzy1oInhJxzFPacDVS9nlc",
+        "atoms": [
+          {
+            "sheetRow": 202,
+            "id": "AF-REQ-000028",
+            "name": "原始需求",
+            "requirement": "查询添加"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组新建、编辑、删除",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#HwOSdh9svoueLgxtauScer4hnZc",
+        "anchor": "HwOSdh9svoueLgxtauScer4hnZc",
+        "atoms": [
+          {
+            "sheetRow": 203,
+            "id": "AF-REQ-000029",
+            "name": "产品需求",
+            "requirement": "产品需求分组"
+          },
+          {
+            "sheetRow": 204,
+            "id": "AF-REQ-000030",
+            "name": "产品需求",
+            "requirement": "产品需求分组"
+          },
+          {
+            "sheetRow": 205,
+            "id": "AF-REQ-000031",
+            "name": "产品需求",
+            "requirement": "产品需求分组"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组对象查看器",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WgaJdsQqCojOSpxo7RachGfrnwg",
+        "anchor": "WgaJdsQqCojOSpxo7RachGfrnwg",
+        "atoms": [
+          {
+            "sheetRow": 206,
+            "id": "AF-REQ-000032",
+            "name": "产品需求",
+            "requirement": "产品需求分组"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 拖动排序",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#N2KDdveNCoE44oxCSVJc42qanSe",
+        "anchor": "N2KDdveNCoE44oxCSVJc42qanSe",
+        "atoms": [
+          {
+            "sheetRow": 207,
+            "id": "AF-REQ-000033",
+            "name": "产品需求",
+            "requirement": "产品需求分组"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组管理员、团队配置",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#MVkIdnhQyoqmXxxL6Lqc8h1NnNd",
+        "anchor": "MVkIdnhQyoqmXxxL6Lqc8h1NnNd",
+        "atoms": [
+          {
+            "sheetRow": 208,
+            "id": "AF-REQ-000034",
+            "name": "产品需求",
+            "requirement": "产品需求分组"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求文件夹 > 需求文件夹新建、编辑、删除",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#CpYXdxC0moRpL5xqys0cRHNjnNc",
+        "anchor": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+        "atoms": [
+          {
+            "sheetRow": 209,
+            "id": "AF-REQ-000035",
+            "name": "产品需求",
+            "requirement": "产品需求文件夹"
+          },
+          {
+            "sheetRow": 210,
+            "id": "AF-REQ-000036",
+            "name": "产品需求",
+            "requirement": "产品需求文件夹"
+          },
+          {
+            "sheetRow": 211,
+            "id": "AF-REQ-000037",
+            "name": "产品需求",
+            "requirement": "产品需求文件夹"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求文件夹 > 需求文件夹对象查看器",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#NjMGdzsy3o58izxMtwIcTBnEnJh",
+        "anchor": "NjMGdzsy3o58izxMtwIcTBnEnJh",
+        "atoms": [
+          {
+            "sheetRow": 212,
+            "id": "AF-REQ-000038",
+            "name": "产品需求",
+            "requirement": "产品需求文件夹"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求列表 > 基于产品需求结构层级关系设置，搭建需求层级结构",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KrAsdAiDEoBMwtxbGe7cRrFOnyd",
+        "anchor": "KrAsdAiDEoBMwtxbGe7cRrFOnyd",
+        "atoms": [
+          {
+            "sheetRow": 213,
+            "id": "AF-REQ-000039",
+            "name": "产品需求",
+            "requirement": "产品需求列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求列表 > 基于业务定制扩展子模型作为tab页签展示",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WHPIdkgzxoYIqIxphYhcKxn7n9e",
+        "anchor": "WHPIdkgzxoYIqIxphYhcKxn7n9e",
+        "atoms": [
+          {
+            "sheetRow": 214,
+            "id": "AF-REQ-000040",
+            "name": "产品需求",
+            "requirement": "产品需求列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求列表 > 拖动排序",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#LQjLdAXh7o4RtmxrUZacsL6ynKd",
+        "anchor": "LQjLdAXh7o4RtmxrUZacsL6ynKd",
+        "atoms": [
+          {
+            "sheetRow": 215,
+            "id": "AF-REQ-000041",
+            "name": "产品需求",
+            "requirement": "产品需求列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求新建",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DdZSd7Zb1oKk0HxgatQcxD3nnRf",
+        "anchor": "DdZSd7Zb1oKk0HxgatQcxD3nnRf",
+        "atoms": [
+          {
+            "sheetRow": 216,
+            "id": "AF-REQ-000042",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求批量新建",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#XVhTdS7DQomtdax1wJ5cbtMtnLh",
+        "anchor": "XVhTdS7DQomtdax1wJ5cbtMtnLh",
+        "atoms": [
+          {
+            "sheetRow": 217,
+            "id": "AF-REQ-000043",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求列表 > 页面操作 > 导入",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OPj9dcmpxoEqh9xWt8HcvWHmnYf",
+        "anchor": "OPj9dcmpxoEqh9xWt8HcvWHmnYf",
+        "atoms": [
+          {
+            "sheetRow": 218,
+            "id": "AF-REQ-000044",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求列表 > 页面操作 > 导出",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#ZT0ndDGtho8toHxbaxNcR8Qonnh",
+        "anchor": "ZT0ndDGtho8toHxbaxNcR8Qonnh",
+        "atoms": [
+          {
+            "sheetRow": 219,
+            "id": "AF-REQ-000045",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#LHlDdXp7EobTaLxdCfrcNSkBn5f",
+        "anchor": "LHlDdXp7EobTaLxdCfrcNSkBn5f",
+        "atoms": [
+          {
+            "sheetRow": 220,
+            "id": "AF-REQ-000046",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#ReLBdZOSYoc6TYxlywNcz6Q3nMd",
+        "anchor": "ReLBdZOSYoc6TYxlywNcz6Q3nMd",
+        "atoms": [
+          {
+            "sheetRow": 221,
+            "id": "AF-REQ-000047",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求编辑",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PKSndNVDgoaZeQxbCVQcH8zXnwb",
+        "anchor": "PKSndNVDgoaZeQxbCVQcH8zXnwb",
+        "atoms": [
+          {
+            "sheetRow": 222,
+            "id": "AF-REQ-000048",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求检入、检出、撤销检出",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#XjOodyAfQoS3X7xqdvzcNGKjnQe",
+        "anchor": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+        "atoms": [
+          {
+            "sheetRow": 223,
+            "id": "AF-REQ-000049",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          },
+          {
+            "sheetRow": 224,
+            "id": "AF-REQ-000050",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          },
+          {
+            "sheetRow": 225,
+            "id": "AF-REQ-000051",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求修订",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#LJ01d8zbDoZoxXxVWZLcBMfMnbf",
+        "anchor": "LJ01d8zbDoZoxXxVWZLcBMfMnbf",
+        "atoms": [
+          {
+            "sheetRow": 226,
+            "id": "AF-REQ-000052",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求发起流程",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#EBzIdM7a8o46qZxhYg2cUEdvnRc",
+        "anchor": "EBzIdM7a8o46qZxhYg2cUEdvnRc",
+        "atoms": [
+          {
+            "sheetRow": 227,
+            "id": "AF-REQ-000053",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求新建下级、添加下级、修改上级",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Giiid2PLHobOtYxwJYycTaQEnqh",
+        "anchor": "Giiid2PLHobOtYxwJYycTaQEnqh",
+        "atoms": [
+          {
+            "sheetRow": 228,
+            "id": "AF-REQ-000054",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          },
+          {
+            "sheetRow": 229,
+            "id": "AF-REQ-000055",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          },
+          {
+            "sheetRow": 230,
+            "id": "AF-REQ-000056",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求另存为",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#NGHbdkHwCoQoC6xgJu1cfvlHnVc",
+        "anchor": "NGHbdkHwCoQoC6xgJu1cfvlHnVc",
+        "atoms": [
+          {
+            "sheetRow": 231,
+            "id": "AF-REQ-000057",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求移动",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Sagvdr4OToFRCAxs7qBcMepxnff",
+        "anchor": "Sagvdr4OToFRCAxs7qBcMepxnff",
+        "atoms": [
+          {
+            "sheetRow": 232,
+            "id": "AF-REQ-000058",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求对象授权",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Sdt4dN07FoYgkpxzkpGcCKgunbh",
+        "anchor": "Sdt4dN07FoYgkpxzkpGcCKgunbh",
+        "atoms": [
+          {
+            "sheetRow": 233,
+            "id": "AF-REQ-000059",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求所有权转移",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BqGCdMKlSoqIB6xzdhrcGhHcn8G",
+        "anchor": "BqGCdMKlSoqIB6xzdhrcGhHcn8G",
+        "atoms": [
+          {
+            "sheetRow": 234,
+            "id": "AF-REQ-000060",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求派生",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Pmh9dAInso5yLuxtgK3cnBWTnSh",
+        "anchor": "Pmh9dAInso5yLuxtgK3cnBWTnSh",
+        "atoms": [
+          {
+            "sheetRow": 235,
+            "id": "AF-REQ-000061",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求关注",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BoY6db8fNo5rRnxQIhCcaHeinog",
+        "anchor": "BoY6db8fNo5rRnxQIhCcaHeinog",
+        "atoms": [
+          {
+            "sheetRow": 236,
+            "id": "AF-REQ-000062",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求评论",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#A8CBdNTVjoXSJ1x4Qc6cKbs9nMg",
+        "anchor": "A8CBdNTVjoXSJ1x4Qc6cKbs9nMg",
+        "atoms": [
+          {
+            "sheetRow": 237,
+            "id": "AF-REQ-000063",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求归档",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#H6nrdaaJComJzrxDosOcY3Cxnsf",
+        "anchor": "H6nrdaaJComJzrxDosOcY3Cxnsf",
+        "atoms": [
+          {
+            "sheetRow": 238,
+            "id": "AF-REQ-000064",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求删除",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#U8RjdNHZEoZSYixMYxfcKm3un2d",
+        "anchor": "U8RjdNHZEoZSYixMYxfcKm3un2d",
+        "atoms": [
+          {
+            "sheetRow": 239,
+            "id": "AF-REQ-000065",
+            "name": "产品需求",
+            "requirement": "产品需求操作"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-详情",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#TiUmd95xEo9YugxnwWfcUD0vn1e",
+        "anchor": "TiUmd95xEo9YugxnwWfcUD0vn1e",
+        "atoms": [
+          {
+            "sheetRow": 240,
+            "id": "AF-REQ-000066",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-结构，列表模式",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#F2PQdDBo2oVfIzxnvDFcmwgfnvg",
+        "anchor": "F2PQdDBo2oVfIzxnvDFcmwgfnvg",
+        "atoms": [
+          {
+            "sheetRow": 241,
+            "id": "AF-REQ-000067",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-结构，内容模式",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#RhxadKH6sog3P7xVFUZcSWGHnCh",
+        "anchor": "RhxadKH6sog3P7xVFUZcSWGHnCh",
+        "atoms": [
+          {
+            "sheetRow": 242,
+            "id": "AF-REQ-000068",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-结构，拖动排序",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#RBRLdOQ5woMdfRxAonVcBxopnNg",
+        "anchor": "RBRLdOQ5woMdfRxAonVcBxopnNg",
+        "atoms": [
+          {
+            "sheetRow": 243,
+            "id": "AF-REQ-000069",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-参数",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PvZ9dO8A1o0MnXxWh3UcSedVnZc",
+        "anchor": "PvZ9dO8A1o0MnXxWh3UcSedVnZc",
+        "atoms": [
+          {
+            "sheetRow": 244,
+            "id": "AF-REQ-000070",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-文档",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Ua0FdIrU9oElHxxWc3ccBKvWnah",
+        "anchor": "Ua0FdIrU9oElHxxWc3ccBKvWnah",
+        "atoms": [
+          {
+            "sheetRow": 245,
+            "id": "AF-REQ-000071",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-附件",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#QJvNdyV2FoE4AfxMOVUcW4ERnLf",
+        "anchor": "QJvNdyV2FoE4AfxMOVUcW4ERnLf",
+        "atoms": [
+          {
+            "sheetRow": 246,
+            "id": "AF-REQ-000072",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-关联需求",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#EFGDdMrv4oZ8RdxeW1dcixv3nBg",
+        "anchor": "EFGDdMrv4oZ8RdxeW1dcixv3nBg",
+        "atoms": [
+          {
+            "sheetRow": 247,
+            "id": "AF-REQ-000073",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-相关对象",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#UfAdd1n6qoWvemxXUNzckkNpnwh",
+        "anchor": "UfAdd1n6qoWvemxXUNzckkNpnwh",
+        "atoms": [
+          {
+            "sheetRow": 248,
+            "id": "AF-REQ-000074",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-测试",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#IzI4dPHuWo2hsEx6RlccZ80snVe",
+        "anchor": "IzI4dPHuWo2hsEx6RlccZ80snVe",
+        "atoms": [
+          {
+            "sheetRow": 249,
+            "id": "AF-REQ-000075",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-变更",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#CjYodYzXao2K2MxBdmncrF4nnyf",
+        "anchor": "CjYodYzXao2K2MxBdmncrF4nnyf",
+        "atoms": [
+          {
+            "sheetRow": 250,
+            "id": "AF-REQ-000076",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-历史",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#N9nAdrtUOoHTJ7x1ACHcAluSnrL",
+        "anchor": "N9nAdrtUOoHTJ7x1ACHcAluSnrL",
+        "atoms": [
+          {
+            "sheetRow": 251,
+            "id": "AF-REQ-000077",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-追溯",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#IjsUd5w6Ro3CKNx1iBec1LMhnTb",
+        "anchor": "IjsUd5w6Ro3CKNx1iBec1LMhnTb",
+        "atoms": [
+          {
+            "sheetRow": 252,
+            "id": "AF-REQ-000078",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-流程",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#D78tdCq90oylTRxebHJcLfZJnud",
+        "anchor": "D78tdCq90oylTRxebHJcLfZJnud",
+        "atoms": [
+          {
+            "sheetRow": 253,
+            "id": "AF-REQ-000079",
+            "name": "产品需求",
+            "requirement": "产品需求对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 工作台卡片 > 产品需求工作台卡片",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Czt7dpCihoyyMVxqzthcOkg3n3P",
+        "anchor": "Czt7dpCihoyyMVxqzthcOkg3n3P",
+        "atoms": [
+          {
+            "sheetRow": 254,
+            "id": "AF-REQ-000080",
+            "name": "产品需求",
+            "requirement": "工作台卡片"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 查询添加 > 产品需求查询添加弹窗",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#ICsodFyVkoewf8xe6gIcJCcJnmc",
+        "anchor": "ICsodFyVkoewf8xe6gIcJCcJnmc",
+        "atoms": [
+          {
+            "sheetRow": 255,
+            "id": "AF-REQ-000081",
+            "name": "产品需求",
+            "requirement": "查询添加"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 关联对象 > 关联对象对象查看器 > 关联需求页签",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#AraOdykI2ozhEsxJap1cOTddnHb",
+        "anchor": "AraOdykI2ozhEsxJap1cOTddnHb",
+        "atoms": [
+          {
+            "sheetRow": 256,
+            "id": "AF-REQ-000082",
+            "name": "关联对象",
+            "requirement": "关联对象对象查看器"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 全选 > 选择需求或注释中的所有文本。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Iw5XdFTcPoExN7xfRJcc8G9KnEh",
+        "anchor": "Iw5XdFTcPoExN7xfRJcc8G9KnEh",
+        "atoms": [
+          {
+            "sheetRow": 257,
+            "id": "AF-REQ-000083",
+            "name": "富文本描述",
+            "requirement": "全选"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 剪切 > 剪切选定文本。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SxAddChz8ovQXWxqsi1c6Szcn3e",
+        "anchor": "SxAddChz8ovQXWxqsi1c6Szcn3e",
+        "atoms": [
+          {
+            "sheetRow": 258,
+            "id": "AF-REQ-000084",
+            "name": "富文本描述",
+            "requirement": "剪切"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 复制 > 复制选定文本。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#O33UdmsZkoyyA5xGZazcLpkhnpe",
+        "anchor": "O33UdmsZkoyyA5xGZazcLpkhnpe",
+        "atoms": [
+          {
+            "sheetRow": 259,
+            "id": "AF-REQ-000085",
+            "name": "富文本描述",
+            "requirement": "复制"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 撤消 > 撤消上一步操作。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KkhwdSdrtoPj0Cx5DhKcjGyzngc",
+        "anchor": "KkhwdSdrtoPj0Cx5DhKcjGyzngc",
+        "atoms": [
+          {
+            "sheetRow": 260,
+            "id": "AF-REQ-000086",
+            "name": "富文本描述",
+            "requirement": "撤消"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 重做 > 重做未完成的操作。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#TuDRdGH3ko9sKQxwc0acU3WOnUg",
+        "anchor": "TuDRdGH3ko9sKQxwc0acU3WOnUg",
+        "atoms": [
+          {
+            "sheetRow": 261,
+            "id": "AF-REQ-000087",
+            "name": "富文本描述",
+            "requirement": "重做"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 字体 > 为选定文本设置字体。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WQDidOFtPoIPKXxTFiwchl27n4b",
+        "anchor": "WQDidOFtPoIPKXxTFiwchl27n4b",
+        "atoms": [
+          {
+            "sheetRow": 262,
+            "id": "AF-REQ-000088",
+            "name": "富文本描述",
+            "requirement": "字体"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 字号 > 为选定文本设置字体字号。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#UsgvdXmhio4yCyxV5XPcIx7VnNb",
+        "anchor": "UsgvdXmhio4yCyxV5XPcIx7VnNb",
+        "atoms": [
+          {
+            "sheetRow": 263,
+            "id": "AF-REQ-000089",
+            "name": "富文本描述",
+            "requirement": "字号"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 粗体 > 使选定文本加粗。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#QmN6d4kJzoMZvhxFNh3cj98fnIb",
+        "anchor": "QmN6d4kJzoMZvhxFNh3cj98fnIb",
+        "atoms": [
+          {
+            "sheetRow": 264,
+            "id": "AF-REQ-000090",
+            "name": "富文本描述",
+            "requirement": "粗体"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 斜体 > 使将选定文本斜体。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#HyOfdQvFKouDMhx2A8QcjjjNnKb",
+        "anchor": "HyOfdQvFKouDMhx2A8QcjjjNnKb",
+        "atoms": [
+          {
+            "sheetRow": 265,
+            "id": "AF-REQ-000091",
+            "name": "富文本描述",
+            "requirement": "斜体"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 下划线 > 为所选文本添加下划线或创建新的带下划线的文本。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#HiT2dc3pBo9UohxeVUycdgJXnzc",
+        "anchor": "HiT2dc3pBo9UohxeVUycdgJXnzc",
+        "atoms": [
+          {
+            "sheetRow": 266,
+            "id": "AF-REQ-000092",
+            "name": "富文本描述",
+            "requirement": "下划线"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 删除线 > 为选定文本添加删除线。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#IqZ3d7y4PoHlpexUfWgch7TxnWf",
+        "anchor": "IqZ3d7y4PoHlpexUfWgch7TxnWf",
+        "atoms": [
+          {
+            "sheetRow": 267,
+            "id": "AF-REQ-000093",
+            "name": "富文本描述",
+            "requirement": "删除线"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 段落格式 > 允许将段落层级（正文、一级标题、二级标题、...）分配到选定文本。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#UN8sd71y3oq3zGxZdyscVvbdnqc",
+        "anchor": "UN8sd71y3oq3zGxZdyscVvbdnqc",
+        "atoms": [
+          {
+            "sheetRow": 268,
+            "id": "AF-REQ-000094",
+            "name": "富文本描述",
+            "requirement": "段落格式"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 文本颜色 > 允许您选择选定文本的颜色。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#HWbHdJYP1o3g6MxjFuScZoTdncg",
+        "anchor": "HWbHdJYP1o3g6MxjFuScZoTdncg",
+        "atoms": [
+          {
+            "sheetRow": 269,
+            "id": "AF-REQ-000095",
+            "name": "富文本描述",
+            "requirement": "文本颜色"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 背景颜色 > 允许您为选定的文本选择背景颜色。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BbZwddVEgoccklxMuLhcsiLMnwc",
+        "anchor": "BbZwddVEgoccklxMuLhcsiLMnwc",
+        "atoms": [
+          {
+            "sheetRow": 270,
+            "id": "AF-REQ-000096",
+            "name": "富文本描述",
+            "requirement": "背景颜色"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 移除格式 > 可用于快速移除通过内嵌文本元素或 CSS 样式（如颜色、背景颜色等）应用的任何文本格式。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#P4JRdPFHyo5Zi1xzfLMcivCCnRe",
+        "anchor": "P4JRdPFHyo5Zi1xzfLMcivCCnRe",
+        "atoms": [
+          {
+            "sheetRow": 271,
+            "id": "AF-REQ-000097",
+            "name": "富文本描述",
+            "requirement": "移除格式"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 编号列表 > 插入编号列表或者将选定文本转化为编号列表。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#L8qddOYI4oNqOvxjyP4cj25ZnCd",
+        "anchor": "L8qddOYI4oNqOvxjyP4cj25ZnCd",
+        "atoms": [
+          {
+            "sheetRow": 272,
+            "id": "AF-REQ-000098",
+            "name": "富文本描述",
+            "requirement": "编号列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 项目符号列表 > 插入项目符号列表或者将选定文本转化为醒目符号列表。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#AJ8hdvnGnoC8DyxEAJTcgdmQnKg",
+        "anchor": "AJ8hdvnGnoC8DyxEAJTcgdmQnKg",
+        "atoms": [
+          {
+            "sheetRow": 273,
+            "id": "AF-REQ-000099",
+            "name": "富文本描述",
+            "requirement": "项目符号列表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 图像 > 允许选择要在光标处插入的图像。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YG5gdi0mxoMpUixo4IAczOhynMP",
+        "anchor": "YG5gdi0mxoMpUixo4IAczOhynMP",
+        "atoms": [
+          {
+            "sheetRow": 274,
+            "id": "AF-REQ-000100",
+            "name": "富文本描述",
+            "requirement": "图像"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 增加缩进 > 增加文本的缩进。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PzM7dRifYoOS0Vx4QYacITP7nfh",
+        "anchor": "PzM7dRifYoOS0Vx4QYacITP7nfh",
+        "atoms": [
+          {
+            "sheetRow": 275,
+            "id": "AF-REQ-000101",
+            "name": "富文本描述",
+            "requirement": "增加缩进"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 减少缩进 > 减少文本的缩进。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I8gudcbfboKLfxxTSq5cc1Kzn2f",
+        "anchor": "I8gudcbfboKLfxxTSq5cc1Kzn2f",
+        "atoms": [
+          {
+            "sheetRow": 276,
+            "id": "AF-REQ-000102",
+            "name": "富文本描述",
+            "requirement": "减少缩进"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 左对齐 > 将文本靠左对齐",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#QYSwdOYTfotdCOxg1gecvK9Ynph",
+        "anchor": "QYSwdOYTfotdCOxg1gecvK9Ynph",
+        "atoms": [
+          {
+            "sheetRow": 277,
+            "id": "AF-REQ-000103",
+            "name": "富文本描述",
+            "requirement": "左对齐"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 居中 > 将文本中心对齐。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#CrK5dPTkrob66bxjqRCcqNGNnJI",
+        "anchor": "CrK5dPTkrob66bxjqRCcqNGNnJI",
+        "atoms": [
+          {
+            "sheetRow": 278,
+            "id": "AF-REQ-000104",
+            "name": "富文本描述",
+            "requirement": "居中"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 右对齐 > 将文本靠右对齐。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#N70LdchqcovkD0xVMhyc87spnzb",
+        "anchor": "N70LdchqcovkD0xVMhyc87spnzb",
+        "atoms": [
+          {
+            "sheetRow": 279,
+            "id": "AF-REQ-000105",
+            "name": "富文本描述",
+            "requirement": "右对齐"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 链接 > 从选定文本或光标处创建超链接，可以在创建超链接时指定显示文本、URL，自动设置为在新窗口中打开链接.",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#GjODdi31jowP8CxFbQVcF8Cwnte",
+        "anchor": "GjODdi31jowP8CxFbQVcF8Cwnte",
+        "atoms": [
+          {
+            "sheetRow": 280,
+            "id": "AF-REQ-000106",
+            "name": "富文本描述",
+            "requirement": "链接"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 取消链接 > 移除选定文本的超链接。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#NDRYdIOucodhAgxjGW6cCd57nr7",
+        "anchor": "NDRYdIOucodhAgxjGW6cCd57nr7",
+        "atoms": [
+          {
+            "sheetRow": 281,
+            "id": "AF-REQ-000107",
+            "name": "富文本描述",
+            "requirement": "取消链接"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 下标 > 创建下标文本或将所选文本转换为下标文本。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Cwpjdd6GNoDHgPxFGzRcJWClnPh",
+        "anchor": "Cwpjdd6GNoDHgPxFGzRcJWClnPh",
+        "atoms": [
+          {
+            "sheetRow": 282,
+            "id": "AF-REQ-000108",
+            "name": "富文本描述",
+            "requirement": "下标"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 上标 > 为键入的文本添加上标格式或将所选文本转换为上标。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Io9hdUNxeojy7QxqPkMcSSWznAd",
+        "anchor": "Io9hdUNxeojy7QxqPkMcSSWznAd",
+        "atoms": [
+          {
+            "sheetRow": 283,
+            "id": "AF-REQ-000109",
+            "name": "富文本描述",
+            "requirement": "上标"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 表 > 在光标处插入表格。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#D4vjdlDebobDlHxpemhcPQCSnNe",
+        "anchor": "D4vjdlDebobDlHxpemhcPQCSnNe",
+        "atoms": [
+          {
+            "sheetRow": 284,
+            "id": "AF-REQ-000110",
+            "name": "富文本描述",
+            "requirement": "表"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 格式刷 > 可用于从编辑器的一个位置轻松复制文本格式并将其应用到另一个位置。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DtcgdKTN5oVsWCxoKb0cmcwTngd",
+        "anchor": "DtcgdKTN5oVsWCxoKb0cmcwTngd",
+        "atoms": [
+          {
+            "sheetRow": 285,
+            "id": "AF-REQ-000111",
+            "name": "富文本描述",
+            "requirement": "格式刷"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 插入特殊字符 > 插入特殊字符。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#HVAEdsqjQoRRFjxKK8tc2LLKnKf",
+        "anchor": "HVAEdsqjQoRRFjxKK8tc2LLKnKf",
+        "atoms": [
+          {
+            "sheetRow": 286,
+            "id": "AF-REQ-000112",
+            "name": "富文本描述",
+            "requirement": "插入特殊字符"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 数学 > 插入数学方程式。",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Vi0XdP6dGoQY8VxL0FmcdSo3nOf",
+        "anchor": "Vi0XdP6dGoQY8VxL0FmcdSo3nOf",
+        "atoms": [
+          {
+            "sheetRow": 287,
+            "id": "AF-REQ-000113",
+            "name": "富文本描述",
+            "requirement": "数学"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 业务定制 > 需求子模型扩展",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#EAwFdaDPIoHLyHxFYbGcu7BVn5f",
+        "anchor": "EAwFdaDPIoHLyHxFYbGcu7BVn5f",
+        "atoms": [
+          {
+            "sheetRow": 288,
+            "id": "AF-REQ-000114",
+            "name": "需求配置",
+            "requirement": "业务定制"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 业务定制 > 需求模型属性扩展、视图配置、对象查看器页签配置",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#H8DMdSaHPoRDDgxODfUckl3snOg",
+        "anchor": "H8DMdSaHPoRDDgxODfUckl3snOg",
+        "atoms": [
+          {
+            "sheetRow": 289,
+            "id": "AF-REQ-000115",
+            "name": "需求配置",
+            "requirement": "业务定制"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求结构 > 需求上下级层级结构配置",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BsmxdstefoNk6JxlOh1cWi8vn2f",
+        "anchor": "BsmxdstefoNk6JxlOh1cWi8vn2f",
+        "atoms": [
+          {
+            "sheetRow": 290,
+            "id": "AF-REQ-000116",
+            "name": "需求配置",
+            "requirement": "需求结构"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求结构 > 需求支持自身类型构建上下级",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#E41wduax1oACCIxvyqAcqYrxnuc",
+        "anchor": "E41wduax1oACCIxvyqAcqYrxnuc",
+        "atoms": [
+          {
+            "sheetRow": 291,
+            "id": "AF-REQ-000117",
+            "name": "需求配置",
+            "requirement": "需求结构"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求相关插件 > 流程审批人插件：需求负责人",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#EMKhdxmT5oA3a2xDblycZ846nIg",
+        "anchor": "EMKhdxmT5oA3a2xDblycZ846nIg",
+        "atoms": [
+          {
+            "sheetRow": 292,
+            "id": "AF-REQ-000118",
+            "name": "需求配置",
+            "requirement": "需求相关插件"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求相关插件 > 流程事件插件：结构化需求状态修改",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OucZdnztoojTsZxLarncKO72nvb",
+        "anchor": "OucZdnztoojTsZxLarncKO72nvb",
+        "atoms": [
+          {
+            "sheetRow": 293,
+            "id": "AF-REQ-000119",
+            "name": "需求配置",
+            "requirement": "需求相关插件"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求相关插件 > 数据权限插件：需求负责人",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#UyT8deXvJoRfYpxVGr1cWq4znbg",
+        "anchor": "UyT8deXvJoRfYpxVGr1cWq4znbg",
+        "atoms": [
+          {
+            "sheetRow": 294,
+            "id": "AF-REQ-000120",
+            "name": "需求配置",
+            "requirement": "需求相关插件"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 产品需求结构列表",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PP6ddKU6Lo1YSBxTiVhcw9stnGc",
+        "anchor": "PP6ddKU6Lo1YSBxTiVhcw9stnGc",
+        "atoms": [
+          {
+            "sheetRow": 295,
+            "id": "AF-REQ-000121",
+            "name": "产品需求结构",
+            "requirement": "结构配置"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 列表搜索",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SuQkdTpHooi72BxNoq8cvYeanWh",
+        "anchor": "SuQkdTpHooi72BxNoq8cvYeanWh",
+        "atoms": [
+          {
+            "sheetRow": 296,
+            "id": "AF-REQ-000122",
+            "name": "产品需求结构",
+            "requirement": "结构配置"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 新建产品需求结构",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#XTSidMWg7o7pUbxbzrmcADRFngL",
+        "anchor": "XTSidMWg7o7pUbxbzrmcADRFngL",
+        "atoms": [
+          {
+            "sheetRow": 297,
+            "id": "AF-REQ-000123",
+            "name": "产品需求结构",
+            "requirement": "结构配置"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 查看",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#B5YOdCTswoE2ojxOa3ucfjLNn8c",
+        "anchor": "B5YOdCTswoE2ojxOa3ucfjLNn8c",
+        "atoms": [
+          {
+            "sheetRow": 298,
+            "id": "AF-REQ-000124",
+            "name": "产品需求结构",
+            "requirement": "结构配置"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 编辑",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Nt6xda7YIoSx7PxV3WEc2XZXnCg",
+        "anchor": "Nt6xda7YIoSx7PxV3WEc2XZXnCg",
+        "atoms": [
+          {
+            "sheetRow": 299,
+            "id": "AF-REQ-000125",
+            "name": "产品需求结构",
+            "requirement": "结构配置"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 删除",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#VcTBdVx1koOqObxxxGhc9juSnF9",
+        "anchor": "VcTBdVx1koOqObxxxGhc9juSnF9",
+        "atoms": [
+          {
+            "sheetRow": 300,
+            "id": "AF-REQ-000126",
+            "name": "产品需求结构",
+            "requirement": "结构配置"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 启用/停用",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BCR6dGdveoQfk8xCaNlc8F8Cnpc",
+        "anchor": "BCR6dGdveoQfk8xCaNlc8F8Cnpc",
+        "atoms": [
+          {
+            "sheetRow": 301,
+            "id": "AF-REQ-000127",
+            "name": "产品需求结构",
+            "requirement": "状态管理"
+          },
+          {
+            "sheetRow": 302,
+            "id": "AF-REQ-000128",
+            "name": "产品需求结构",
+            "requirement": "状态管理"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 保存当前版本基线",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#G7Z6dhvUwoV8nUxGelyc3biInnb",
+        "anchor": "G7Z6dhvUwoV8nUxGelyc3biInnb",
+        "atoms": [
+          {
+            "sheetRow": 303,
+            "id": "AF-REQ-000129",
+            "name": "产品需求基线",
+            "requirement": "基线管理"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线范围筛选 > 当前版本基线",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YxUPdAx00oTJi1xjePycLb5ense",
+        "anchor": "YxUPdAx00oTJi1xjePycLb5ense",
+        "atoms": [
+          {
+            "sheetRow": 304,
+            "id": "AF-REQ-000130",
+            "name": "产品需求基线",
+            "requirement": "基线管理"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线范围筛选 > 所有版本基线",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YxUPdAx00oTJi1xjePycLb5ense",
+        "anchor": "YxUPdAx00oTJi1xjePycLb5ense",
+        "atoms": [
+          {
+            "sheetRow": 305,
+            "id": "AF-REQ-000131",
+            "name": "产品需求基线",
+            "requirement": "基线管理"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线操作 > 编辑",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Ak0GdQqEyoKCrTxEYGScZ9bgnGc",
+        "anchor": "Ak0GdQqEyoKCrTxEYGScZ9bgnGc",
+        "atoms": [
+          {
+            "sheetRow": 306,
+            "id": "AF-REQ-000132",
+            "name": "产品需求基线",
+            "requirement": "基线管理"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线操作 > 删除",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WUGudXbo2ooR3FxGlhKc6bhYnFc",
+        "anchor": "WUGudXbo2ooR3FxGlhKc6bhYnFc",
+        "atoms": [
+          {
+            "sheetRow": 307,
+            "id": "AF-REQ-000133",
+            "name": "产品需求基线",
+            "requirement": "基线管理"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 查看基线结构",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YevQd3z0lokg0ZxMCcIcVKnTn0d",
+        "anchor": "YevQd3z0lokg0ZxMCcIcVKnTn0d",
+        "atoms": [
+          {
+            "sheetRow": 308,
+            "id": "AF-REQ-000134",
+            "name": "产品需求基线",
+            "requirement": "基线查看"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基本场景 > 产品需求发布后自动保存基线",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#NolxdWRdxo5q1bxgBKEcTyZwncd",
+        "anchor": "NolxdWRdxo5q1bxgBKEcTyZwncd",
+        "atoms": [
+          {
+            "sheetRow": 309,
+            "id": "AF-REQ-000135",
+            "name": "产品需求基线",
+            "requirement": "流程插件"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代4 > 需求排期 > 页面注解 > 批量选择研发排期",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SKKIdQelToeA49xchYDc979PnMh",
+        "anchor": "SKKIdQelToeA49xchYDc979PnMh",
+        "atoms": [
+          {
+            "sheetRow": 310,
+            "id": "AF-REQ-000136",
+            "name": "产品需求",
+            "requirement": "计划排程"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代4 > 问题转需求 > 页面注解 > 问题转换生成产品需求",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KCYddJStqoaDezxze70cOBdrnxc",
+        "anchor": "KCYddJStqoaDezxze70cOBdrnxc",
+        "atoms": [
+          {
+            "sheetRow": 311,
+            "id": "AF-REQ-000137",
+            "name": "问题",
+            "requirement": "对象转换"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代4 > 需求统计 > 页面注解 > 共性需求统计报表",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OlYzdWeDTouKTwxEZE4cSQkdnWf",
+        "anchor": "OlYzdWeDTouKTwxEZE4cSQkdnWf",
+        "atoms": [
+          {
+            "sheetRow": 312,
+            "id": "AF-REQ-000138",
+            "name": "产品需求",
+            "requirement": "统计分析"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代4 > 我的需求 > 功能页面 > 单独管理页面",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Ox2Yd06czo85DnxXGaMcw6iUnUf",
+        "anchor": "Ox2Yd06czo85DnxXGaMcw6iUnUf",
+        "atoms": [
+          {
+            "sheetRow": 313,
+            "id": "AF-REQ-000139",
+            "name": "需求对象",
+            "requirement": "个人工作区"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求待审核通知",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YQx7d3yeho93rvx82opcIQeRnry",
+        "anchor": "YQx7d3yeho93rvx82opcIQeRnry",
+        "atoms": [
+          {
+            "sheetRow": 314,
+            "id": "AF-REQ-000140",
+            "name": "原始需求",
+            "requirement": "流程通知"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板说明（状态流转通知，未单列撤回模板）",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DPYjdNl5GowNM3xJHTTc2qJGnNc",
+        "anchor": "DPYjdNl5GowNM3xJHTTc2qJGnNc",
+        "atoms": [
+          {
+            "sheetRow": 315,
+            "id": "AF-REQ-000141",
+            "name": "原始需求",
+            "requirement": "流程通知"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（接受）",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne",
+        "anchor": "Wd5xdoKDuohCOdxxp4dcVqCEnne",
+        "atoms": [
+          {
+            "sheetRow": 316,
+            "id": "AF-REQ-000142",
+            "name": "原始需求",
+            "requirement": "流程通知"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（拒绝）",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne",
+        "anchor": "Wd5xdoKDuohCOdxxp4dcVqCEnne",
+        "atoms": [
+          {
+            "sheetRow": 317,
+            "id": "AF-REQ-000143",
+            "name": "原始需求",
+            "requirement": "流程通知"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 行操作 > 查看",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#FbjKd4LmZoziTQxUO4Uc9E0GniD",
+        "anchor": "FbjKd4LmZoziTQxUO4Uc9E0GniD",
+        "atoms": [
+          {
+            "sheetRow": 318,
+            "id": "AF-REQ-000144",
+            "name": "产品需求",
+            "requirement": "任务协同"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 列表批量操作 > 新建任务并建立关联",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Sqnwd8NOUoPipqxmchuceHnmngb",
+        "anchor": "Sqnwd8NOUoPipqxmchuceHnmngb",
+        "atoms": [
+          {
+            "sheetRow": 319,
+            "id": "AF-REQ-000145",
+            "name": "产品需求",
+            "requirement": "任务协同"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 列表批量操作 > 移除关联",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WMGsdtSmMoHHL0xe2XwcfOPsn4D",
+        "anchor": "WMGsdtSmMoHHL0xe2XwcfOPsn4D",
+        "atoms": [
+          {
+            "sheetRow": 320,
+            "id": "AF-REQ-000146",
+            "name": "产品需求",
+            "requirement": "任务协同"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 列表筛选",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#FyMsdr2uZoV5UwxXejRcqPZjnfz",
+        "anchor": "FyMsdr2uZoV5UwxXejRcqPZjnfz",
+        "atoms": [
+          {
+            "sheetRow": 321,
+            "id": "AF-REQ-000147",
+            "name": "产品需求",
+            "requirement": "任务协同"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签 > 功能描述",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BBksd4Yzho2iAdxbK9ccakxdn9b",
+        "anchor": "BBksd4Yzho2iAdxbK9ccakxdn9b",
+        "atoms": [
+          {
+            "sheetRow": 322,
+            "id": "AF-REQ-000148",
+            "name": "产品需求",
+            "requirement": "任务协同"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签 > 功能描述",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PCQudJKgnom77GxglDkcOFotn4d",
+        "anchor": "PCQudJKgnom77GxglDkcOFotn4d",
+        "atoms": [
+          {
+            "sheetRow": 323,
+            "id": "AF-REQ-000149",
+            "name": "任务",
+            "requirement": "反向追溯"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求对象查看器 > 页签 > 权限",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#QEPPdoCC0oFu2vxcV7KcCRlSnhd",
+        "anchor": "QEPPdoCC0oFu2vxcV7KcCRlSnhd",
+        "atoms": [
+          {
+            "sheetRow": 324,
+            "id": "AF-REQ-000150",
+            "name": "产品需求",
+            "requirement": "权限查看"
+          }
+        ]
+      },
+      {
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求对象查看器 > 页签 > 日志",
+        "link": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#VrOHdXJiCogTtMxMNMCcUlhIndg",
+        "anchor": "VrOHdXJiCogTtMxMNMCcUlhIndg",
+        "atoms": [
+          {
+            "sheetRow": 325,
+            "id": "AF-REQ-000151",
+            "name": "产品需求",
+            "requirement": "日志查看"
+          }
+        ]
+      }
+    ],
+    "targetAtomIds": [
+      "AF-REQ-000136",
+      "AF-REQ-000137",
+      "AF-REQ-000138",
+      "AF-REQ-000140",
+      "AF-REQ-000141",
+      "AF-REQ-000142",
+      "AF-REQ-000143",
+      "AF-REQ-000148",
+      "AF-REQ-000149"
+    ]
+  },
+  "feishuDiagnostics": {
+    "revisionId": 18495,
+    "parsedBlockCount": 9800,
+    "currentTagCounts": {
+      "li": 26,
+      "p": 125
+    },
+    "rows": [
+      {
+        "sheetRow": 175,
+        "id": "AF-REQ-000001",
+        "atomicFeature": "查看全部原始需求",
+        "requirement": "在原始需求列表查看权限范围内的全部原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求列表 > 原始需求列表：全部、我创建的、我负责的",
+        "current": {
+          "id": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+          "tag": "p",
+          "text": "原始需求列表：全部、我创建的、我负责的",
+          "order": 334,
+          "sectionEnd": 335
+        },
+        "candidates": [
+          {
+            "id": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+            "tag": "p",
+            "text": "原始需求列表：全部、我创建的、我负责的",
+            "order": 334,
+            "score": 173
+          }
+        ]
+      },
+      {
+        "sheetRow": 176,
+        "id": "AF-REQ-000002",
+        "atomicFeature": "查看我创建的原始需求",
+        "requirement": "在原始需求列表查看由当前用户创建的原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求列表 > 原始需求列表：全部、我创建的、我负责的",
+        "current": {
+          "id": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+          "tag": "p",
+          "text": "原始需求列表：全部、我创建的、我负责的",
+          "order": 334,
+          "sectionEnd": 335
+        },
+        "candidates": [
+          {
+            "id": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+            "tag": "p",
+            "text": "原始需求列表：全部、我创建的、我负责的",
+            "order": 334,
+            "score": 173
+          }
+        ]
+      },
+      {
+        "sheetRow": 177,
+        "id": "AF-REQ-000003",
+        "atomicFeature": "查看我负责的原始需求",
+        "requirement": "在原始需求列表查看由当前用户负责的原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求列表 > 原始需求列表：全部、我创建的、我负责的",
+        "current": {
+          "id": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+          "tag": "p",
+          "text": "原始需求列表：全部、我创建的、我负责的",
+          "order": 334,
+          "sectionEnd": 335
+        },
+        "candidates": [
+          {
+            "id": "doxcnNBhCUzTLatQ6UZVmGhIKng",
+            "tag": "p",
+            "text": "原始需求列表：全部、我创建的、我负责的",
+            "order": 334,
+            "score": 173
+          }
+        ]
+      },
+      {
+        "sheetRow": 178,
+        "id": "AF-REQ-000004",
+        "atomicFeature": "列表筛选：基于状态筛选",
+        "requirement": "列表筛选：基于状态筛选",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求列表 > 列表筛选：基于状态筛选",
+        "current": {
+          "id": "Rt4NdcZKzoaTmdxXujHck39in5g",
+          "tag": "p",
+          "text": "列表筛选：基于状态筛选",
+          "order": 343,
+          "sectionEnd": 344
+        },
+        "candidates": [
+          {
+            "id": "Rt4NdcZKzoaTmdxXujHck39in5g",
+            "tag": "p",
+            "text": "列表筛选：基于状态筛选",
+            "order": 343,
+            "score": 138
+          }
+        ]
+      },
+      {
+        "sheetRow": 179,
+        "id": "AF-REQ-000005",
+        "atomicFeature": "原始需求新建",
+        "requirement": "原始需求新建",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求新建",
+        "current": {
+          "id": "QvaDdFxogocRnTxLW4Oct2Ddnec",
+          "tag": "p",
+          "text": "原始需求新建",
+          "order": 354,
+          "sectionEnd": 355
+        },
+        "candidates": [
+          {
+            "id": "QvaDdFxogocRnTxLW4Oct2Ddnec",
+            "tag": "p",
+            "text": "原始需求新建",
+            "order": 354,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 180,
+        "id": "AF-REQ-000006",
+        "atomicFeature": "原始需求批量新建",
+        "requirement": "原始需求批量新建",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求批量新建",
+        "current": {
+          "id": "XCOndjwFGoF44qx7RtJcjgO9nee",
+          "tag": "p",
+          "text": "原始需求批量新建",
+          "order": 363,
+          "sectionEnd": 364
+        },
+        "candidates": [
+          {
+            "id": "XCOndjwFGoF44qx7RtJcjgO9nee",
+            "tag": "p",
+            "text": "原始需求批量新建",
+            "order": 363,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 181,
+        "id": "AF-REQ-000007",
+        "atomicFeature": "原始需求编辑",
+        "requirement": "原始需求编辑",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求编辑",
+        "current": {
+          "id": "XAI3dHltuoFWAPxkxOKcnrdUnRC",
+          "tag": "p",
+          "text": "原始需求编辑",
+          "order": 372,
+          "sectionEnd": 373
+        },
+        "candidates": [
+          {
+            "id": "XAI3dHltuoFWAPxkxOKcnrdUnRC",
+            "tag": "p",
+            "text": "原始需求编辑",
+            "order": 372,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 182,
+        "id": "AF-REQ-000008",
+        "atomicFeature": "原始需求删除",
+        "requirement": "原始需求删除",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求删除",
+        "current": {
+          "id": "QviZdSc0wooiKTx8hy4czQdInPf",
+          "tag": "p",
+          "text": "原始需求删除",
+          "order": 381,
+          "sectionEnd": 382
+        },
+        "candidates": [
+          {
+            "id": "QviZdSc0wooiKTx8hy4czQdInPf",
+            "tag": "p",
+            "text": "原始需求删除",
+            "order": 381,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 183,
+        "id": "AF-REQ-000009",
+        "atomicFeature": "导入原始需求",
+        "requirement": "通过文件批量导入原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求导入导出",
+        "current": {
+          "id": "KNkTddljmokuamxNhZZcaBC9nSf",
+          "tag": "p",
+          "text": "原始需求导入导出",
+          "order": 390,
+          "sectionEnd": 391
+        },
+        "candidates": [
+          {
+            "id": "KNkTddljmokuamxNhZZcaBC9nSf",
+            "tag": "p",
+            "text": "原始需求导入导出",
+            "order": 390,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 184,
+        "id": "AF-REQ-000010",
+        "atomicFeature": "导出原始需求",
+        "requirement": "按当前范围导出原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求导入导出",
+        "current": {
+          "id": "KNkTddljmokuamxNhZZcaBC9nSf",
+          "tag": "p",
+          "text": "原始需求导入导出",
+          "order": 390,
+          "sectionEnd": 391
+        },
+        "candidates": [
+          {
+            "id": "KNkTddljmokuamxNhZZcaBC9nSf",
+            "tag": "p",
+            "text": "原始需求导入导出",
+            "order": 390,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 185,
+        "id": "AF-REQ-000011",
+        "atomicFeature": "提交原始需求评审",
+        "requirement": "将新建或已拒绝的原始需求提交评审。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求提交、撤回、评审、关闭",
+        "current": {
+          "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+          "tag": "p",
+          "text": "原始需求提交、撤回、评审、关闭",
+          "order": 399,
+          "sectionEnd": 400
+        },
+        "candidates": [
+          {
+            "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+            "tag": "p",
+            "text": "原始需求提交、撤回、评审、关闭",
+            "order": 399,
+            "score": 144
+          }
+        ]
+      },
+      {
+        "sheetRow": 186,
+        "id": "AF-REQ-000012",
+        "atomicFeature": "撤回原始需求评审",
+        "requirement": "撤回待评审的原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求提交、撤回、评审、关闭",
+        "current": {
+          "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+          "tag": "p",
+          "text": "原始需求提交、撤回、评审、关闭",
+          "order": 399,
+          "sectionEnd": 400
+        },
+        "candidates": [
+          {
+            "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+            "tag": "p",
+            "text": "原始需求提交、撤回、评审、关闭",
+            "order": 399,
+            "score": 144
+          }
+        ]
+      },
+      {
+        "sheetRow": 187,
+        "id": "AF-REQ-000013",
+        "atomicFeature": "评审原始需求",
+        "requirement": "对待评审原始需求给出接受或拒绝结论。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求提交、撤回、评审、关闭",
+        "current": {
+          "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+          "tag": "p",
+          "text": "原始需求提交、撤回、评审、关闭",
+          "order": 399,
+          "sectionEnd": 400
+        },
+        "candidates": [
+          {
+            "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+            "tag": "p",
+            "text": "原始需求提交、撤回、评审、关闭",
+            "order": 399,
+            "score": 144
+          }
+        ]
+      },
+      {
+        "sheetRow": 188,
+        "id": "AF-REQ-000014",
+        "atomicFeature": "关闭原始需求",
+        "requirement": "在具备权限时关闭原始需求。",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求提交、撤回、评审、关闭",
+        "current": {
+          "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+          "tag": "p",
+          "text": "原始需求提交、撤回、评审、关闭",
+          "order": 399,
+          "sectionEnd": 400
+        },
+        "candidates": [
+          {
+            "id": "BCs5dCIR9ol4JVxqHQhcU0YNnId",
+            "tag": "p",
+            "text": "原始需求提交、撤回、评审、关闭",
+            "order": 399,
+            "score": 144
+          }
+        ]
+      },
+      {
+        "sheetRow": 189,
+        "id": "AF-REQ-000015",
+        "atomicFeature": "原始需求转产品需求",
+        "requirement": "原始需求转产品需求",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求转产品需求",
+        "current": {
+          "id": "UU3OdeZsuoXEzFxGGP8cnVQEn2E",
+          "tag": "p",
+          "text": "原始需求转产品需求",
+          "order": 408,
+          "sectionEnd": 409
+        },
+        "candidates": [
+          {
+            "id": "UU3OdeZsuoXEzFxGGP8cnVQEn2E",
+            "tag": "p",
+            "text": "原始需求转产品需求",
+            "order": 408,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 190,
+        "id": "AF-REQ-000016",
+        "atomicFeature": "原始需求对象授权",
+        "requirement": "原始需求对象授权",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求对象授权",
+        "current": {
+          "id": "UOYMdwn8hoevh7xwiO6csxm1ngc",
+          "tag": "p",
+          "text": "原始需求对象授权",
+          "order": 417,
+          "sectionEnd": 418
+        },
+        "candidates": [
+          {
+            "id": "UOYMdwn8hoevh7xwiO6csxm1ngc",
+            "tag": "p",
+            "text": "原始需求对象授权",
+            "order": 417,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 191,
+        "id": "AF-REQ-000017",
+        "atomicFeature": "原始需求所有权转移",
+        "requirement": "原始需求所有权转移",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求所有权转移",
+        "current": {
+          "id": "VZqfd2Qfgo7YApxujbgc0zNzntc",
+          "tag": "p",
+          "text": "原始需求所有权转移",
+          "order": 426,
+          "sectionEnd": 427
+        },
+        "candidates": [
+          {
+            "id": "VZqfd2Qfgo7YApxujbgc0zNzntc",
+            "tag": "p",
+            "text": "原始需求所有权转移",
+            "order": 426,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 192,
+        "id": "AF-REQ-000018",
+        "atomicFeature": "原始需求对象查看器",
+        "requirement": "原始需求对象查看器",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求操作 > 原始需求对象查看器",
+        "current": {
+          "id": "IG7wdg9l8oU4n5xGIipcu87pnBf",
+          "tag": "p",
+          "text": "原始需求对象查看器",
+          "order": 435,
+          "sectionEnd": 436
+        },
+        "candidates": [
+          {
+            "id": "IG7wdg9l8oU4n5xGIipcu87pnBf",
+            "tag": "p",
+            "text": "原始需求对象查看器",
+            "order": 435,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 193,
+        "id": "AF-REQ-000019",
+        "atomicFeature": "原始需求对象查看器-详情",
+        "requirement": "原始需求对象查看器-详情",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-详情",
+        "current": {
+          "id": "SRuadky74ofH6kxUYlTcwOplnTd",
+          "tag": "p",
+          "text": "原始需求对象查看器-详情",
+          "order": 446,
+          "sectionEnd": 447
+        },
+        "candidates": [
+          {
+            "id": "SRuadky74ofH6kxUYlTcwOplnTd",
+            "tag": "p",
+            "text": "原始需求对象查看器-详情",
+            "order": 446,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 194,
+        "id": "AF-REQ-000020",
+        "atomicFeature": "原始需求对象查看器-文档",
+        "requirement": "原始需求对象查看器-文档",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-文档",
+        "current": {
+          "id": "Vl8pdDVdcoZ2Ebx6zMAcVSKunOW",
+          "tag": "p",
+          "text": "原始需求对象查看器-文档",
+          "order": 455,
+          "sectionEnd": 456
+        },
+        "candidates": [
+          {
+            "id": "Vl8pdDVdcoZ2Ebx6zMAcVSKunOW",
+            "tag": "p",
+            "text": "原始需求对象查看器-文档",
+            "order": 455,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 195,
+        "id": "AF-REQ-000021",
+        "atomicFeature": "原始需求对象查看器-附件",
+        "requirement": "原始需求对象查看器-附件",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-附件",
+        "current": {
+          "id": "CkpsdudJTokK7bx1fuYcTs63nSP",
+          "tag": "p",
+          "text": "原始需求对象查看器-附件",
+          "order": 464,
+          "sectionEnd": 465
+        },
+        "candidates": [
+          {
+            "id": "CkpsdudJTokK7bx1fuYcTs63nSP",
+            "tag": "p",
+            "text": "原始需求对象查看器-附件",
+            "order": 464,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 196,
+        "id": "AF-REQ-000022",
+        "atomicFeature": "原始需求对象查看器-关联需求",
+        "requirement": "原始需求对象查看器-关联需求",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-关联需求",
+        "current": {
+          "id": "RJ8IdD2YuoO6QPxKeFxcNRtFnag",
+          "tag": "p",
+          "text": "原始需求对象查看器-关联需求",
+          "order": 473,
+          "sectionEnd": 474
+        },
+        "candidates": [
+          {
+            "id": "RJ8IdD2YuoO6QPxKeFxcNRtFnag",
+            "tag": "p",
+            "text": "原始需求对象查看器-关联需求",
+            "order": 473,
+            "score": 166
+          }
+        ]
+      },
+      {
+        "sheetRow": 197,
+        "id": "AF-REQ-000023",
+        "atomicFeature": "原始需求对象查看器-相关对象",
+        "requirement": "原始需求对象查看器-相关对象",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-相关对象",
+        "current": {
+          "id": "AGU5dZjwBoSr1mxiUihcUbrrnr1",
+          "tag": "p",
+          "text": "原始需求对象查看器-相关对象",
+          "order": 482,
+          "sectionEnd": 483
+        },
+        "candidates": [
+          {
+            "id": "AGU5dZjwBoSr1mxiUihcUbrrnr1",
+            "tag": "p",
+            "text": "原始需求对象查看器-相关对象",
+            "order": 482,
+            "score": 166
+          }
+        ]
+      },
+      {
+        "sheetRow": 198,
+        "id": "AF-REQ-000024",
+        "atomicFeature": "原始需求对象查看器-历史，版本管理",
+        "requirement": "原始需求对象查看器-历史，版本管理",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-历史，版本管理",
+        "current": {
+          "id": "YzFsd4NCRo6Bnkx78CScLtdenpe",
+          "tag": "p",
+          "text": "原始需求对象查看器-历史，版本管理",
+          "order": 491,
+          "sectionEnd": 492
+        },
+        "candidates": [
+          {
+            "id": "YzFsd4NCRo6Bnkx78CScLtdenpe",
+            "tag": "p",
+            "text": "原始需求对象查看器-历史，版本管理",
+            "order": 491,
+            "score": 170
+          }
+        ]
+      },
+      {
+        "sheetRow": 199,
+        "id": "AF-REQ-000025",
+        "atomicFeature": "原始需求对象查看器-权限",
+        "requirement": "原始需求对象查看器-权限",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-权限",
+        "current": {
+          "id": "PCz3dGFQIoXebrxX7eGcw9ysnVh",
+          "tag": "p",
+          "text": "原始需求对象查看器-权限",
+          "order": 500,
+          "sectionEnd": 501
+        },
+        "candidates": [
+          {
+            "id": "PCz3dGFQIoXebrxX7eGcw9ysnVh",
+            "tag": "p",
+            "text": "原始需求对象查看器-权限",
+            "order": 500,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 200,
+        "id": "AF-REQ-000026",
+        "atomicFeature": "原始需求对象查看器-日志",
+        "requirement": "原始需求对象查看器-日志",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 原始需求对象查看器 > 原始需求对象查看器-日志",
+        "current": {
+          "id": "JoP2dlEH9oFSxjxianwceXBWnRd",
+          "tag": "p",
+          "text": "原始需求对象查看器-日志",
+          "order": 509,
+          "sectionEnd": 510
+        },
+        "candidates": [
+          {
+            "id": "JoP2dlEH9oFSxjxianwceXBWnRd",
+            "tag": "p",
+            "text": "原始需求对象查看器-日志",
+            "order": 509,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 201,
+        "id": "AF-REQ-000027",
+        "atomicFeature": "原始需求工作台卡片",
+        "requirement": "原始需求工作台卡片",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 工作台卡片 > 原始需求工作台卡片",
+        "current": {
+          "id": "doxcndnpM8BqscYujjOzgvzlbnn",
+          "tag": "p",
+          "text": "原始需求工作台卡片",
+          "order": 520,
+          "sectionEnd": 521
+        },
+        "candidates": [
+          {
+            "id": "doxcndnpM8BqscYujjOzgvzlbnn",
+            "tag": "p",
+            "text": "原始需求工作台卡片",
+            "order": 520,
+            "score": 167
+          }
+        ]
+      },
+      {
+        "sheetRow": 202,
+        "id": "AF-REQ-000028",
+        "atomicFeature": "原始需求查询添加弹窗",
+        "requirement": "原始需求查询添加弹窗",
+        "sourcePosition": "需求列表及验证方法 > 原始需求 > 查询添加 > 原始需求查询添加弹窗",
+        "current": {
+          "id": "WbAmdMzy1oInhJxzFPacDVS9nlc",
+          "tag": "p",
+          "text": "原始需求查询添加弹窗",
+          "order": 531,
+          "sectionEnd": 532
+        },
+        "candidates": [
+          {
+            "id": "WbAmdMzy1oInhJxzFPacDVS9nlc",
+            "tag": "p",
+            "text": "原始需求查询添加弹窗",
+            "order": 531,
+            "score": 167
+          }
+        ]
+      },
+      {
+        "sheetRow": 203,
+        "id": "AF-REQ-000029",
+        "atomicFeature": "新建产品需求分组",
+        "requirement": "新建用于组织产品需求的需求分组。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组新建、编辑、删除",
+        "current": {
+          "id": "HwOSdh9svoueLgxtauScer4hnZc",
+          "tag": "p",
+          "text": "需求分组新建、编辑、删除",
+          "order": 545,
+          "sectionEnd": 546
+        },
+        "candidates": [
+          {
+            "id": "HwOSdh9svoueLgxtauScer4hnZc",
+            "tag": "p",
+            "text": "需求分组新建、编辑、删除",
+            "order": 545,
+            "score": 140
+          }
+        ]
+      },
+      {
+        "sheetRow": 204,
+        "id": "AF-REQ-000030",
+        "atomicFeature": "编辑产品需求分组",
+        "requirement": "编辑既有产品需求分组的可维护信息。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组新建、编辑、删除",
+        "current": {
+          "id": "HwOSdh9svoueLgxtauScer4hnZc",
+          "tag": "p",
+          "text": "需求分组新建、编辑、删除",
+          "order": 545,
+          "sectionEnd": 546
+        },
+        "candidates": [
+          {
+            "id": "HwOSdh9svoueLgxtauScer4hnZc",
+            "tag": "p",
+            "text": "需求分组新建、编辑、删除",
+            "order": 545,
+            "score": 140
+          }
+        ]
+      },
+      {
+        "sheetRow": 205,
+        "id": "AF-REQ-000031",
+        "atomicFeature": "删除产品需求分组",
+        "requirement": "删除满足删除条件的产品需求分组。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组新建、编辑、删除",
+        "current": {
+          "id": "HwOSdh9svoueLgxtauScer4hnZc",
+          "tag": "p",
+          "text": "需求分组新建、编辑、删除",
+          "order": 545,
+          "sectionEnd": 546
+        },
+        "candidates": [
+          {
+            "id": "HwOSdh9svoueLgxtauScer4hnZc",
+            "tag": "p",
+            "text": "需求分组新建、编辑、删除",
+            "order": 545,
+            "score": 140
+          }
+        ]
+      },
+      {
+        "sheetRow": 206,
+        "id": "AF-REQ-000032",
+        "atomicFeature": "需求分组对象查看器",
+        "requirement": "需求分组对象查看器",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组对象查看器",
+        "current": {
+          "id": "WgaJdsQqCojOSpxo7RachGfrnwg",
+          "tag": "p",
+          "text": "需求分组对象查看器",
+          "order": 554,
+          "sectionEnd": 555
+        },
+        "candidates": [
+          {
+            "id": "WgaJdsQqCojOSpxo7RachGfrnwg",
+            "tag": "p",
+            "text": "需求分组对象查看器",
+            "order": 554,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 207,
+        "id": "AF-REQ-000033",
+        "atomicFeature": "拖动排序",
+        "requirement": "拖动排序",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 拖动排序",
+        "current": {
+          "id": "N2KDdveNCoE44oxCSVJc42qanSe",
+          "tag": "p",
+          "text": "拖动排序",
+          "order": 563,
+          "sectionEnd": 564
+        },
+        "candidates": [
+          {
+            "id": "N2KDdveNCoE44oxCSVJc42qanSe",
+            "tag": "p",
+            "text": "拖动排序",
+            "order": 563,
+            "score": 130
+          }
+        ]
+      },
+      {
+        "sheetRow": 208,
+        "id": "AF-REQ-000034",
+        "atomicFeature": "需求分组管理员、团队配置",
+        "requirement": "需求分组管理员、团队配置",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求分组 > 需求分组管理员、团队配置",
+        "current": {
+          "id": "MVkIdnhQyoqmXxxL6Lqc8h1NnNd",
+          "tag": "p",
+          "text": "需求分组管理员、团队配置",
+          "order": 572,
+          "sectionEnd": 573
+        },
+        "candidates": [
+          {
+            "id": "MVkIdnhQyoqmXxxL6Lqc8h1NnNd",
+            "tag": "p",
+            "text": "需求分组管理员、团队配置",
+            "order": 572,
+            "score": 139
+          }
+        ]
+      },
+      {
+        "sheetRow": 209,
+        "id": "AF-REQ-000035",
+        "atomicFeature": "新建需求文件夹",
+        "requirement": "在产品需求分组或文件夹下新建需求文件夹。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求文件夹 > 需求文件夹新建、编辑、删除",
+        "current": {
+          "id": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+          "tag": "p",
+          "text": "需求文件夹新建、编辑、删除",
+          "order": 583,
+          "sectionEnd": 584
+        },
+        "candidates": [
+          {
+            "id": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+            "tag": "p",
+            "text": "需求文件夹新建、编辑、删除",
+            "order": 583,
+            "score": 141
+          }
+        ]
+      },
+      {
+        "sheetRow": 210,
+        "id": "AF-REQ-000036",
+        "atomicFeature": "编辑需求文件夹",
+        "requirement": "编辑既有需求文件夹的可维护信息。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求文件夹 > 需求文件夹新建、编辑、删除",
+        "current": {
+          "id": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+          "tag": "p",
+          "text": "需求文件夹新建、编辑、删除",
+          "order": 583,
+          "sectionEnd": 584
+        },
+        "candidates": [
+          {
+            "id": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+            "tag": "p",
+            "text": "需求文件夹新建、编辑、删除",
+            "order": 583,
+            "score": 141
+          }
+        ]
+      },
+      {
+        "sheetRow": 211,
+        "id": "AF-REQ-000037",
+        "atomicFeature": "删除需求文件夹",
+        "requirement": "删除满足删除条件的需求文件夹。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求文件夹 > 需求文件夹新建、编辑、删除",
+        "current": {
+          "id": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+          "tag": "p",
+          "text": "需求文件夹新建、编辑、删除",
+          "order": 583,
+          "sectionEnd": 584
+        },
+        "candidates": [
+          {
+            "id": "CpYXdxC0moRpL5xqys0cRHNjnNc",
+            "tag": "p",
+            "text": "需求文件夹新建、编辑、删除",
+            "order": 583,
+            "score": 141
+          }
+        ]
+      },
+      {
+        "sheetRow": 212,
+        "id": "AF-REQ-000038",
+        "atomicFeature": "需求文件夹对象查看器",
+        "requirement": "需求文件夹对象查看器",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求文件夹 > 需求文件夹对象查看器",
+        "current": {
+          "id": "NjMGdzsy3o58izxMtwIcTBnEnJh",
+          "tag": "p",
+          "text": "需求文件夹对象查看器",
+          "order": 592,
+          "sectionEnd": 593
+        },
+        "candidates": [
+          {
+            "id": "NjMGdzsy3o58izxMtwIcTBnEnJh",
+            "tag": "p",
+            "text": "需求文件夹对象查看器",
+            "order": 592,
+            "score": 136
+          }
+        ]
+      },
+      {
+        "sheetRow": 213,
+        "id": "AF-REQ-000039",
+        "atomicFeature": "基于产品需求结构层级关系设置，搭建需求层级结构",
+        "requirement": "基于产品需求结构层级关系设置，搭建需求层级结构",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求列表 > 基于产品需求结构层级关系设置，搭建需求层级结构",
+        "current": {
+          "id": "KrAsdAiDEoBMwtxbGe7cRrFOnyd",
+          "tag": "p",
+          "text": "基于产品需求结构层级关系设置，搭建需求层级结构",
+          "order": 603,
+          "sectionEnd": 604
+        },
+        "candidates": [
+          {
+            "id": "KrAsdAiDEoBMwtxbGe7cRrFOnyd",
+            "tag": "p",
+            "text": "基于产品需求结构层级关系设置，搭建需求层级结构",
+            "order": 603,
+            "score": 149
+          }
+        ]
+      },
+      {
+        "sheetRow": 214,
+        "id": "AF-REQ-000040",
+        "atomicFeature": "基于业务定制扩展子模型作为tab页签展示",
+        "requirement": "基于业务定制扩展子模型作为tab页签展示",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求列表 > 基于业务定制扩展子模型作为tab页签展示",
+        "current": {
+          "id": "WHPIdkgzxoYIqIxphYhcKxn7n9e",
+          "tag": "p",
+          "text": "基于业务定制扩展子模型作为tab页签展示",
+          "order": 612,
+          "sectionEnd": 613
+        },
+        "candidates": [
+          {
+            "id": "WHPIdkgzxoYIqIxphYhcKxn7n9e",
+            "tag": "p",
+            "text": "基于业务定制扩展子模型作为tab页签展示",
+            "order": 612,
+            "score": 139
+          }
+        ]
+      },
+      {
+        "sheetRow": 215,
+        "id": "AF-REQ-000041",
+        "atomicFeature": "拖动排序",
+        "requirement": "拖动排序",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求列表 > 拖动排序",
+        "current": {
+          "id": "LQjLdAXh7o4RtmxrUZacsL6ynKd",
+          "tag": "p",
+          "text": "拖动排序",
+          "order": 621,
+          "sectionEnd": 622
+        },
+        "candidates": [
+          {
+            "id": "LQjLdAXh7o4RtmxrUZacsL6ynKd",
+            "tag": "p",
+            "text": "拖动排序",
+            "order": 621,
+            "score": 130
+          }
+        ]
+      },
+      {
+        "sheetRow": 216,
+        "id": "AF-REQ-000042",
+        "atomicFeature": "产品需求新建",
+        "requirement": "产品需求新建",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求新建",
+        "current": {
+          "id": "DdZSd7Zb1oKk0HxgatQcxD3nnRf",
+          "tag": "p",
+          "text": "产品需求新建",
+          "order": 632,
+          "sectionEnd": 633
+        },
+        "candidates": [
+          {
+            "id": "DdZSd7Zb1oKk0HxgatQcxD3nnRf",
+            "tag": "p",
+            "text": "产品需求新建",
+            "order": 632,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 217,
+        "id": "AF-REQ-000043",
+        "atomicFeature": "产品需求批量新建",
+        "requirement": "产品需求批量新建",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求批量新建",
+        "current": {
+          "id": "XVhTdS7DQomtdax1wJ5cbtMtnLh",
+          "tag": "p",
+          "text": "产品需求批量新建",
+          "order": 641,
+          "sectionEnd": 642
+        },
+        "candidates": [
+          {
+            "id": "XVhTdS7DQomtdax1wJ5cbtMtnLh",
+            "tag": "p",
+            "text": "产品需求批量新建",
+            "order": 641,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 218,
+        "id": "AF-REQ-000044",
+        "atomicFeature": "通过Excel导入产品需求",
+        "requirement": "按Excel模板批量导入产品需求。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求列表 > 页面操作 > 导入",
+        "current": {
+          "id": "OPj9dcmpxoEqh9xWt8HcvWHmnYf",
+          "tag": "li",
+          "text": "导入，迭代1默认采用execl导入，后续基于项目驱动可扩展word导入。点击弹出通用导入界面，导入模板信息： 导入信息列： 名称，必填 编号 需求类型，必填，填写需求类型名称 需求分类，必填，填写名称 上级需求，填写上级需求编号 位置，必填，填写路径，需提供正确路径示例（表头说明和描述） 优先级，必填，填写名称 负责人，必填，填写负责人名称，重名时追加登录账号识别 来源，必填，填写名称 来源备注 期望完成日期 描述 扩展属性 ，可参考PDM现有扩展属性方案，可通过模型属性标识自动生成导入模板。 导入校验，同 新建产品需求 中的相关校验逻辑。 2026.02.26 技术实现时发现处理跨文件夹需求计算加载根节点存在性能风险，因此调整导入时增加相应校验，父子需求必须在一个路径下",
+          "order": 2241,
+          "sectionEnd": 2242
+        },
+        "candidates": [
+          {
+            "id": "OPj9dcmpxoEqh9xWt8HcvWHmnYf",
+            "tag": "li",
+            "text": "导入，迭代1默认采用execl导入，后续基于项目驱动可扩展word导入。点击弹出通用导入界面，导入模板信息： 导入信息列： 名称，必填 编号 需求类型，必填，填写需求类型名称 需求分类，必填，填写名称 上级需求，填写上级需求编号 位置，必填，填写路径，需提供正确路径示例（表头说明和描述） 优先级，必填，填写名称 负责人，必填，填写负责人名称，重名时追加登录账号识别 来源，必填，填写名称 来源备注 期望完成日期 描述 扩展属性 ，可参考PDM现有扩展属性方案，可通过模型属性标识自动生成导入模板。 导入校验，同 新建产品需求 中的相关校验逻辑。 2026.02.26 技术实现时发现处理跨文件夹需求计算加载根节点存在性能风险，因此调整导入时增加相应校验，父子需求必须在一个路径下",
+            "order": 2241,
+            "score": 85
+          }
+        ]
+      },
+      {
+        "sheetRow": 219,
+        "id": "AF-REQ-000045",
+        "atomicFeature": "导出产品需求Excel",
+        "requirement": "按当前范围导出产品需求Excel。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求列表 > 页面操作 > 导出",
+        "current": {
+          "id": "ZT0ndDGtho8toHxbaxNcR8Qonnh",
+          "tag": "li",
+          "text": "导出，同导入模板，按照模型属性标识生成导出模板。",
+          "order": 2294,
+          "sectionEnd": 2295
+        },
+        "candidates": [
+          {
+            "id": "ZT0ndDGtho8toHxbaxNcR8Qonnh",
+            "tag": "li",
+            "text": "导出，同导入模板，按照模型属性标识生成导出模板。",
+            "order": 2294,
+            "score": 87
+          }
+        ]
+      },
+      {
+        "sheetRow": 220,
+        "id": "AF-REQ-000046",
+        "atomicFeature": "产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+        "requirement": "产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+        "current": {
+          "id": "LHlDdXp7EobTaLxdCfrcNSkBn5f",
+          "tag": "p",
+          "text": "产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+          "order": 659,
+          "sectionEnd": 660
+        },
+        "candidates": [
+          {
+            "id": "LHlDdXp7EobTaLxdCfrcNSkBn5f",
+            "tag": "p",
+            "text": "产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+            "order": 659,
+            "score": 151
+          }
+        ]
+      },
+      {
+        "sheetRow": 221,
+        "id": "AF-REQ-000047",
+        "atomicFeature": "产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+        "requirement": "产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+        "current": {
+          "id": "ReLBdZOSYoc6TYxlywNcz6Q3nMd",
+          "tag": "p",
+          "text": "产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+          "order": 668,
+          "sectionEnd": 669
+        },
+        "candidates": [
+          {
+            "id": "ReLBdZOSYoc6TYxlywNcz6Q3nMd",
+            "tag": "p",
+            "text": "产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+            "order": 668,
+            "score": 151
+          }
+        ]
+      },
+      {
+        "sheetRow": 222,
+        "id": "AF-REQ-000048",
+        "atomicFeature": "产品需求编辑",
+        "requirement": "产品需求编辑",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求编辑",
+        "current": {
+          "id": "PKSndNVDgoaZeQxbCVQcH8zXnwb",
+          "tag": "p",
+          "text": "产品需求编辑",
+          "order": 677,
+          "sectionEnd": 678
+        },
+        "candidates": [
+          {
+            "id": "PKSndNVDgoaZeQxbCVQcH8zXnwb",
+            "tag": "p",
+            "text": "产品需求编辑",
+            "order": 677,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 223,
+        "id": "AF-REQ-000049",
+        "atomicFeature": "检出产品需求",
+        "requirement": "将产品需求检出给当前用户进行受控编辑。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求检入、检出、撤销检出",
+        "current": {
+          "id": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+          "tag": "p",
+          "text": "产品需求检入、检出、撤销检出",
+          "order": 686,
+          "sectionEnd": 687
+        },
+        "candidates": [
+          {
+            "id": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+            "tag": "p",
+            "text": "产品需求检入、检出、撤销检出",
+            "order": 686,
+            "score": 142
+          }
+        ]
+      },
+      {
+        "sheetRow": 224,
+        "id": "AF-REQ-000050",
+        "atomicFeature": "检入产品需求",
+        "requirement": "保存检出期间的修改并检入产品需求。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求检入、检出、撤销检出",
+        "current": {
+          "id": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+          "tag": "p",
+          "text": "产品需求检入、检出、撤销检出",
+          "order": 686,
+          "sectionEnd": 687
+        },
+        "candidates": [
+          {
+            "id": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+            "tag": "p",
+            "text": "产品需求检入、检出、撤销检出",
+            "order": 686,
+            "score": 142
+          }
+        ]
+      },
+      {
+        "sheetRow": 225,
+        "id": "AF-REQ-000051",
+        "atomicFeature": "取消检出产品需求",
+        "requirement": "放弃检出期间尚未检入的修改并释放检出。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求检入、检出、撤销检出",
+        "current": {
+          "id": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+          "tag": "p",
+          "text": "产品需求检入、检出、撤销检出",
+          "order": 686,
+          "sectionEnd": 687
+        },
+        "candidates": [
+          {
+            "id": "XjOodyAfQoS3X7xqdvzcNGKjnQe",
+            "tag": "p",
+            "text": "产品需求检入、检出、撤销检出",
+            "order": 686,
+            "score": 142
+          }
+        ]
+      },
+      {
+        "sheetRow": 226,
+        "id": "AF-REQ-000052",
+        "atomicFeature": "产品需求修订",
+        "requirement": "产品需求修订",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求修订",
+        "current": {
+          "id": "LJ01d8zbDoZoxXxVWZLcBMfMnbf",
+          "tag": "p",
+          "text": "产品需求修订",
+          "order": 695,
+          "sectionEnd": 696
+        },
+        "candidates": [
+          {
+            "id": "LJ01d8zbDoZoxXxVWZLcBMfMnbf",
+            "tag": "p",
+            "text": "产品需求修订",
+            "order": 695,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 227,
+        "id": "AF-REQ-000053",
+        "atomicFeature": "产品需求发起流程",
+        "requirement": "产品需求发起流程",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求发起流程",
+        "current": {
+          "id": "EBzIdM7a8o46qZxhYg2cUEdvnRc",
+          "tag": "p",
+          "text": "产品需求发起流程",
+          "order": 704,
+          "sectionEnd": 705
+        },
+        "candidates": [
+          {
+            "id": "EBzIdM7a8o46qZxhYg2cUEdvnRc",
+            "tag": "p",
+            "text": "产品需求发起流程",
+            "order": 704,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 228,
+        "id": "AF-REQ-000054",
+        "atomicFeature": "新建下级产品需求",
+        "requirement": "在当前产品需求下新建符合结构配置的下级产品需求。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求新建下级、添加下级、修改上级",
+        "current": {
+          "id": "Giiid2PLHobOtYxwJYycTaQEnqh",
+          "tag": "p",
+          "text": "产品需求新建下级、添加下级、修改上级",
+          "order": 713,
+          "sectionEnd": 714
+        },
+        "candidates": [
+          {
+            "id": "Giiid2PLHobOtYxwJYycTaQEnqh",
+            "tag": "p",
+            "text": "产品需求新建下级、添加下级、修改上级",
+            "order": 713,
+            "score": 146
+          }
+        ]
+      },
+      {
+        "sheetRow": 229,
+        "id": "AF-REQ-000055",
+        "atomicFeature": "添加既有产品需求为下级",
+        "requirement": "将既有产品需求添加为当前产品需求的下级。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求新建下级、添加下级、修改上级",
+        "current": {
+          "id": "Giiid2PLHobOtYxwJYycTaQEnqh",
+          "tag": "p",
+          "text": "产品需求新建下级、添加下级、修改上级",
+          "order": 713,
+          "sectionEnd": 714
+        },
+        "candidates": [
+          {
+            "id": "Giiid2PLHobOtYxwJYycTaQEnqh",
+            "tag": "p",
+            "text": "产品需求新建下级、添加下级、修改上级",
+            "order": 713,
+            "score": 146
+          }
+        ]
+      },
+      {
+        "sheetRow": 230,
+        "id": "AF-REQ-000056",
+        "atomicFeature": "修改产品需求上级",
+        "requirement": "将产品需求调整到新的上级节点。",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求新建下级、添加下级、修改上级",
+        "current": {
+          "id": "Giiid2PLHobOtYxwJYycTaQEnqh",
+          "tag": "p",
+          "text": "产品需求新建下级、添加下级、修改上级",
+          "order": 713,
+          "sectionEnd": 714
+        },
+        "candidates": [
+          {
+            "id": "Giiid2PLHobOtYxwJYycTaQEnqh",
+            "tag": "p",
+            "text": "产品需求新建下级、添加下级、修改上级",
+            "order": 713,
+            "score": 146
+          }
+        ]
+      },
+      {
+        "sheetRow": 231,
+        "id": "AF-REQ-000057",
+        "atomicFeature": "产品需求另存为",
+        "requirement": "产品需求另存为",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求另存为",
+        "current": {
+          "id": "NGHbdkHwCoQoC6xgJu1cfvlHnVc",
+          "tag": "p",
+          "text": "产品需求另存为",
+          "order": 722,
+          "sectionEnd": 723
+        },
+        "candidates": [
+          {
+            "id": "NGHbdkHwCoQoC6xgJu1cfvlHnVc",
+            "tag": "p",
+            "text": "产品需求另存为",
+            "order": 722,
+            "score": 133
+          }
+        ]
+      },
+      {
+        "sheetRow": 232,
+        "id": "AF-REQ-000058",
+        "atomicFeature": "产品需求移动",
+        "requirement": "产品需求移动",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求移动",
+        "current": {
+          "id": "Sagvdr4OToFRCAxs7qBcMepxnff",
+          "tag": "p",
+          "text": "产品需求移动",
+          "order": 731,
+          "sectionEnd": 732
+        },
+        "candidates": [
+          {
+            "id": "Sagvdr4OToFRCAxs7qBcMepxnff",
+            "tag": "p",
+            "text": "产品需求移动",
+            "order": 731,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 233,
+        "id": "AF-REQ-000059",
+        "atomicFeature": "产品需求对象授权",
+        "requirement": "产品需求对象授权",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求对象授权",
+        "current": {
+          "id": "Sdt4dN07FoYgkpxzkpGcCKgunbh",
+          "tag": "p",
+          "text": "产品需求对象授权",
+          "order": 740,
+          "sectionEnd": 741
+        },
+        "candidates": [
+          {
+            "id": "Sdt4dN07FoYgkpxzkpGcCKgunbh",
+            "tag": "p",
+            "text": "产品需求对象授权",
+            "order": 740,
+            "score": 134
+          }
+        ]
+      },
+      {
+        "sheetRow": 234,
+        "id": "AF-REQ-000060",
+        "atomicFeature": "产品需求所有权转移",
+        "requirement": "产品需求所有权转移",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求所有权转移",
+        "current": {
+          "id": "BqGCdMKlSoqIB6xzdhrcGhHcn8G",
+          "tag": "p",
+          "text": "产品需求所有权转移",
+          "order": 749,
+          "sectionEnd": 750
+        },
+        "candidates": [
+          {
+            "id": "BqGCdMKlSoqIB6xzdhrcGhHcn8G",
+            "tag": "p",
+            "text": "产品需求所有权转移",
+            "order": 749,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 235,
+        "id": "AF-REQ-000061",
+        "atomicFeature": "产品需求派生",
+        "requirement": "产品需求派生",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求派生",
+        "current": {
+          "id": "Pmh9dAInso5yLuxtgK3cnBWTnSh",
+          "tag": "p",
+          "text": "产品需求派生",
+          "order": 758,
+          "sectionEnd": 759
+        },
+        "candidates": [
+          {
+            "id": "Pmh9dAInso5yLuxtgK3cnBWTnSh",
+            "tag": "p",
+            "text": "产品需求派生",
+            "order": 758,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 236,
+        "id": "AF-REQ-000062",
+        "atomicFeature": "产品需求关注",
+        "requirement": "产品需求关注",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求关注",
+        "current": {
+          "id": "BoY6db8fNo5rRnxQIhCcaHeinog",
+          "tag": "p",
+          "text": "产品需求关注",
+          "order": 767,
+          "sectionEnd": 768
+        },
+        "candidates": [
+          {
+            "id": "BoY6db8fNo5rRnxQIhCcaHeinog",
+            "tag": "p",
+            "text": "产品需求关注",
+            "order": 767,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 237,
+        "id": "AF-REQ-000063",
+        "atomicFeature": "产品需求评论",
+        "requirement": "产品需求评论",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求评论",
+        "current": {
+          "id": "A8CBdNTVjoXSJ1x4Qc6cKbs9nMg",
+          "tag": "p",
+          "text": "产品需求评论",
+          "order": 776,
+          "sectionEnd": 777
+        },
+        "candidates": [
+          {
+            "id": "A8CBdNTVjoXSJ1x4Qc6cKbs9nMg",
+            "tag": "p",
+            "text": "产品需求评论",
+            "order": 776,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 238,
+        "id": "AF-REQ-000064",
+        "atomicFeature": "产品需求归档",
+        "requirement": "产品需求归档",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求归档",
+        "current": {
+          "id": "H6nrdaaJComJzrxDosOcY3Cxnsf",
+          "tag": "p",
+          "text": "产品需求归档",
+          "order": 785,
+          "sectionEnd": 786
+        },
+        "candidates": [
+          {
+            "id": "H6nrdaaJComJzrxDosOcY3Cxnsf",
+            "tag": "p",
+            "text": "产品需求归档",
+            "order": 785,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 239,
+        "id": "AF-REQ-000065",
+        "atomicFeature": "产品需求删除",
+        "requirement": "产品需求删除",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求操作 > 产品需求删除",
+        "current": {
+          "id": "U8RjdNHZEoZSYixMYxfcKm3un2d",
+          "tag": "p",
+          "text": "产品需求删除",
+          "order": 794,
+          "sectionEnd": 795
+        },
+        "candidates": [
+          {
+            "id": "U8RjdNHZEoZSYixMYxfcKm3un2d",
+            "tag": "p",
+            "text": "产品需求删除",
+            "order": 794,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 240,
+        "id": "AF-REQ-000066",
+        "atomicFeature": "产品需求对象查看器-详情",
+        "requirement": "产品需求对象查看器-详情",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-详情",
+        "current": {
+          "id": "TiUmd95xEo9YugxnwWfcUD0vn1e",
+          "tag": "p",
+          "text": "产品需求对象查看器-详情",
+          "order": 805,
+          "sectionEnd": 806
+        },
+        "candidates": [
+          {
+            "id": "TiUmd95xEo9YugxnwWfcUD0vn1e",
+            "tag": "p",
+            "text": "产品需求对象查看器-详情",
+            "order": 805,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 241,
+        "id": "AF-REQ-000067",
+        "atomicFeature": "产品需求对象查看器-结构，列表模式",
+        "requirement": "产品需求对象查看器-结构，列表模式",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-结构，列表模式",
+        "current": {
+          "id": "F2PQdDBo2oVfIzxnvDFcmwgfnvg",
+          "tag": "p",
+          "text": "产品需求对象查看器-结构，列表模式",
+          "order": 814,
+          "sectionEnd": 815
+        },
+        "candidates": [
+          {
+            "id": "F2PQdDBo2oVfIzxnvDFcmwgfnvg",
+            "tag": "p",
+            "text": "产品需求对象查看器-结构，列表模式",
+            "order": 814,
+            "score": 170
+          }
+        ]
+      },
+      {
+        "sheetRow": 242,
+        "id": "AF-REQ-000068",
+        "atomicFeature": "产品需求对象查看器-结构，内容模式",
+        "requirement": "产品需求对象查看器-结构，内容模式",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-结构，内容模式",
+        "current": {
+          "id": "RhxadKH6sog3P7xVFUZcSWGHnCh",
+          "tag": "p",
+          "text": "产品需求对象查看器-结构，内容模式",
+          "order": 823,
+          "sectionEnd": 824
+        },
+        "candidates": [
+          {
+            "id": "RhxadKH6sog3P7xVFUZcSWGHnCh",
+            "tag": "p",
+            "text": "产品需求对象查看器-结构，内容模式",
+            "order": 823,
+            "score": 170
+          }
+        ]
+      },
+      {
+        "sheetRow": 243,
+        "id": "AF-REQ-000069",
+        "atomicFeature": "产品需求对象查看器-结构，拖动排序",
+        "requirement": "产品需求对象查看器-结构，拖动排序",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-结构，拖动排序",
+        "current": {
+          "id": "RBRLdOQ5woMdfRxAonVcBxopnNg",
+          "tag": "p",
+          "text": "产品需求对象查看器-结构，拖动排序",
+          "order": 832,
+          "sectionEnd": 833
+        },
+        "candidates": [
+          {
+            "id": "RBRLdOQ5woMdfRxAonVcBxopnNg",
+            "tag": "p",
+            "text": "产品需求对象查看器-结构，拖动排序",
+            "order": 832,
+            "score": 170
+          }
+        ]
+      },
+      {
+        "sheetRow": 244,
+        "id": "AF-REQ-000070",
+        "atomicFeature": "产品需求对象查看器-参数",
+        "requirement": "产品需求对象查看器-参数",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-参数",
+        "current": {
+          "id": "PvZ9dO8A1o0MnXxWh3UcSedVnZc",
+          "tag": "p",
+          "text": "产品需求对象查看器-参数",
+          "order": 841,
+          "sectionEnd": 842
+        },
+        "candidates": [
+          {
+            "id": "PvZ9dO8A1o0MnXxWh3UcSedVnZc",
+            "tag": "p",
+            "text": "产品需求对象查看器-参数",
+            "order": 841,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 245,
+        "id": "AF-REQ-000071",
+        "atomicFeature": "产品需求对象查看器-文档",
+        "requirement": "产品需求对象查看器-文档",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-文档",
+        "current": {
+          "id": "Ua0FdIrU9oElHxxWc3ccBKvWnah",
+          "tag": "p",
+          "text": "产品需求对象查看器-文档",
+          "order": 850,
+          "sectionEnd": 851
+        },
+        "candidates": [
+          {
+            "id": "Ua0FdIrU9oElHxxWc3ccBKvWnah",
+            "tag": "p",
+            "text": "产品需求对象查看器-文档",
+            "order": 850,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 246,
+        "id": "AF-REQ-000072",
+        "atomicFeature": "产品需求对象查看器-附件",
+        "requirement": "产品需求对象查看器-附件",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-附件",
+        "current": {
+          "id": "QJvNdyV2FoE4AfxMOVUcW4ERnLf",
+          "tag": "p",
+          "text": "产品需求对象查看器-附件",
+          "order": 859,
+          "sectionEnd": 860
+        },
+        "candidates": [
+          {
+            "id": "QJvNdyV2FoE4AfxMOVUcW4ERnLf",
+            "tag": "p",
+            "text": "产品需求对象查看器-附件",
+            "order": 859,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 247,
+        "id": "AF-REQ-000073",
+        "atomicFeature": "产品需求对象查看器-关联需求",
+        "requirement": "产品需求对象查看器-关联需求",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-关联需求",
+        "current": {
+          "id": "EFGDdMrv4oZ8RdxeW1dcixv3nBg",
+          "tag": "p",
+          "text": "产品需求对象查看器-关联需求",
+          "order": 868,
+          "sectionEnd": 869
+        },
+        "candidates": [
+          {
+            "id": "EFGDdMrv4oZ8RdxeW1dcixv3nBg",
+            "tag": "p",
+            "text": "产品需求对象查看器-关联需求",
+            "order": 868,
+            "score": 166
+          }
+        ]
+      },
+      {
+        "sheetRow": 248,
+        "id": "AF-REQ-000074",
+        "atomicFeature": "产品需求对象查看器-相关对象",
+        "requirement": "产品需求对象查看器-相关对象",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-相关对象",
+        "current": {
+          "id": "UfAdd1n6qoWvemxXUNzckkNpnwh",
+          "tag": "p",
+          "text": "产品需求对象查看器-相关对象",
+          "order": 877,
+          "sectionEnd": 878
+        },
+        "candidates": [
+          {
+            "id": "UfAdd1n6qoWvemxXUNzckkNpnwh",
+            "tag": "p",
+            "text": "产品需求对象查看器-相关对象",
+            "order": 877,
+            "score": 166
+          }
+        ]
+      },
+      {
+        "sheetRow": 249,
+        "id": "AF-REQ-000075",
+        "atomicFeature": "产品需求对象查看器-测试",
+        "requirement": "产品需求对象查看器-测试",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-测试",
+        "current": {
+          "id": "IzI4dPHuWo2hsEx6RlccZ80snVe",
+          "tag": "p",
+          "text": "产品需求对象查看器-测试",
+          "order": 886,
+          "sectionEnd": 887
+        },
+        "candidates": [
+          {
+            "id": "IzI4dPHuWo2hsEx6RlccZ80snVe",
+            "tag": "p",
+            "text": "产品需求对象查看器-测试",
+            "order": 886,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 250,
+        "id": "AF-REQ-000076",
+        "atomicFeature": "产品需求对象查看器-变更",
+        "requirement": "产品需求对象查看器-变更",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-变更",
+        "current": {
+          "id": "CjYodYzXao2K2MxBdmncrF4nnyf",
+          "tag": "p",
+          "text": "产品需求对象查看器-变更",
+          "order": 895,
+          "sectionEnd": 896
+        },
+        "candidates": [
+          {
+            "id": "CjYodYzXao2K2MxBdmncrF4nnyf",
+            "tag": "p",
+            "text": "产品需求对象查看器-变更",
+            "order": 895,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 251,
+        "id": "AF-REQ-000077",
+        "atomicFeature": "产品需求对象查看器-历史",
+        "requirement": "产品需求对象查看器-历史",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-历史",
+        "current": {
+          "id": "N9nAdrtUOoHTJ7x1ACHcAluSnrL",
+          "tag": "p",
+          "text": "产品需求对象查看器-历史",
+          "order": 904,
+          "sectionEnd": 905
+        },
+        "candidates": [
+          {
+            "id": "N9nAdrtUOoHTJ7x1ACHcAluSnrL",
+            "tag": "p",
+            "text": "产品需求对象查看器-历史",
+            "order": 904,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 252,
+        "id": "AF-REQ-000078",
+        "atomicFeature": "产品需求对象查看器-追溯",
+        "requirement": "产品需求对象查看器-追溯",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-追溯",
+        "current": {
+          "id": "IjsUd5w6Ro3CKNx1iBec1LMhnTb",
+          "tag": "p",
+          "text": "产品需求对象查看器-追溯",
+          "order": 913,
+          "sectionEnd": 914
+        },
+        "candidates": [
+          {
+            "id": "IjsUd5w6Ro3CKNx1iBec1LMhnTb",
+            "tag": "p",
+            "text": "产品需求对象查看器-追溯",
+            "order": 913,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 253,
+        "id": "AF-REQ-000079",
+        "atomicFeature": "产品需求对象查看器-流程",
+        "requirement": "产品需求对象查看器-流程",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 产品需求对象查看器 > 产品需求对象查看器-流程",
+        "current": {
+          "id": "D78tdCq90oylTRxebHJcLfZJnud",
+          "tag": "p",
+          "text": "产品需求对象查看器-流程",
+          "order": 922,
+          "sectionEnd": 923
+        },
+        "candidates": [
+          {
+            "id": "D78tdCq90oylTRxebHJcLfZJnud",
+            "tag": "p",
+            "text": "产品需求对象查看器-流程",
+            "order": 922,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 254,
+        "id": "AF-REQ-000080",
+        "atomicFeature": "产品需求工作台卡片",
+        "requirement": "产品需求工作台卡片",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 工作台卡片 > 产品需求工作台卡片",
+        "current": {
+          "id": "Czt7dpCihoyyMVxqzthcOkg3n3P",
+          "tag": "p",
+          "text": "产品需求工作台卡片",
+          "order": 933,
+          "sectionEnd": 934
+        },
+        "candidates": [
+          {
+            "id": "Czt7dpCihoyyMVxqzthcOkg3n3P",
+            "tag": "p",
+            "text": "产品需求工作台卡片",
+            "order": 933,
+            "score": 167
+          }
+        ]
+      },
+      {
+        "sheetRow": 255,
+        "id": "AF-REQ-000081",
+        "atomicFeature": "产品需求查询添加弹窗",
+        "requirement": "产品需求查询添加弹窗",
+        "sourcePosition": "需求列表及验证方法 > 产品需求 > 查询添加 > 产品需求查询添加弹窗",
+        "current": {
+          "id": "ICsodFyVkoewf8xe6gIcJCcJnmc",
+          "tag": "p",
+          "text": "产品需求查询添加弹窗",
+          "order": 944,
+          "sectionEnd": 945
+        },
+        "candidates": [
+          {
+            "id": "ICsodFyVkoewf8xe6gIcJCcJnmc",
+            "tag": "p",
+            "text": "产品需求查询添加弹窗",
+            "order": 944,
+            "score": 167
+          }
+        ]
+      },
+      {
+        "sheetRow": 256,
+        "id": "AF-REQ-000082",
+        "atomicFeature": "关联需求页签",
+        "requirement": "关联需求页签",
+        "sourcePosition": "需求列表及验证方法 > 关联对象 > 关联对象对象查看器 > 关联需求页签",
+        "current": {
+          "id": "AraOdykI2ozhEsxJap1cOTddnHb",
+          "tag": "p",
+          "text": "关联需求页签",
+          "order": 957,
+          "sectionEnd": 958
+        },
+        "candidates": [
+          {
+            "id": "AraOdykI2ozhEsxJap1cOTddnHb",
+            "tag": "p",
+            "text": "关联需求页签",
+            "order": 957,
+            "score": 132
+          }
+        ]
+      },
+      {
+        "sheetRow": 257,
+        "id": "AF-REQ-000083",
+        "atomicFeature": "选择需求或注释中的所有文本。",
+        "requirement": "选择需求或注释中的所有文本。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 全选 > 选择需求或注释中的所有文本。",
+        "current": {
+          "id": "Iw5XdFTcPoExN7xfRJcc8G9KnEh",
+          "tag": "p",
+          "text": "选择需求或注释中的所有文本。",
+          "order": 970,
+          "sectionEnd": 971
+        },
+        "candidates": [
+          {
+            "id": "Iw5XdFTcPoExN7xfRJcc8G9KnEh",
+            "tag": "p",
+            "text": "选择需求或注释中的所有文本。",
+            "order": 970,
+            "score": 139
+          }
+        ]
+      },
+      {
+        "sheetRow": 258,
+        "id": "AF-REQ-000084",
+        "atomicFeature": "剪切选定文本。",
+        "requirement": "剪切选定文本。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 剪切 > 剪切选定文本。",
+        "current": {
+          "id": "SxAddChz8ovQXWxqsi1c6Szcn3e",
+          "tag": "p",
+          "text": "剪切选定文本。",
+          "order": 981,
+          "sectionEnd": 982
+        },
+        "candidates": [
+          {
+            "id": "SxAddChz8ovQXWxqsi1c6Szcn3e",
+            "tag": "p",
+            "text": "剪切选定文本。",
+            "order": 981,
+            "score": 161
+          }
+        ]
+      },
+      {
+        "sheetRow": 259,
+        "id": "AF-REQ-000085",
+        "atomicFeature": "复制选定文本。",
+        "requirement": "复制选定文本。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 复制 > 复制选定文本。",
+        "current": {
+          "id": "O33UdmsZkoyyA5xGZazcLpkhnpe",
+          "tag": "p",
+          "text": "复制选定文本。",
+          "order": 992,
+          "sectionEnd": 993
+        },
+        "candidates": [
+          {
+            "id": "O33UdmsZkoyyA5xGZazcLpkhnpe",
+            "tag": "p",
+            "text": "复制选定文本。",
+            "order": 992,
+            "score": 161
+          }
+        ]
+      },
+      {
+        "sheetRow": 260,
+        "id": "AF-REQ-000086",
+        "atomicFeature": "撤消上一步操作。",
+        "requirement": "撤消上一步操作。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 撤消 > 撤消上一步操作。",
+        "current": {
+          "id": "KkhwdSdrtoPj0Cx5DhKcjGyzngc",
+          "tag": "p",
+          "text": "撤消上一步操作。",
+          "order": 1003,
+          "sectionEnd": 1004
+        },
+        "candidates": [
+          {
+            "id": "KkhwdSdrtoPj0Cx5DhKcjGyzngc",
+            "tag": "p",
+            "text": "撤消上一步操作。",
+            "order": 1003,
+            "score": 162
+          }
+        ]
+      },
+      {
+        "sheetRow": 261,
+        "id": "AF-REQ-000087",
+        "atomicFeature": "重做未完成的操作。",
+        "requirement": "重做未完成的操作。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 重做 > 重做未完成的操作。",
+        "current": {
+          "id": "TuDRdGH3ko9sKQxwc0acU3WOnUg",
+          "tag": "p",
+          "text": "重做未完成的操作。",
+          "order": 1014,
+          "sectionEnd": 1015
+        },
+        "candidates": [
+          {
+            "id": "TuDRdGH3ko9sKQxwc0acU3WOnUg",
+            "tag": "p",
+            "text": "重做未完成的操作。",
+            "order": 1014,
+            "score": 163
+          }
+        ]
+      },
+      {
+        "sheetRow": 262,
+        "id": "AF-REQ-000088",
+        "atomicFeature": "为选定文本设置字体。",
+        "requirement": "为选定文本设置字体。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 字体 > 为选定文本设置字体。",
+        "current": {
+          "id": "WQDidOFtPoIPKXxTFiwchl27n4b",
+          "tag": "p",
+          "text": "为选定文本设置字体。",
+          "order": 1025,
+          "sectionEnd": 1026
+        },
+        "candidates": [
+          {
+            "id": "WQDidOFtPoIPKXxTFiwchl27n4b",
+            "tag": "p",
+            "text": "为选定文本设置字体。",
+            "order": 1025,
+            "score": 164
+          }
+        ]
+      },
+      {
+        "sheetRow": 263,
+        "id": "AF-REQ-000089",
+        "atomicFeature": "为选定文本设置字体字号。",
+        "requirement": "为选定文本设置字体字号。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 字号 > 为选定文本设置字体字号。",
+        "current": {
+          "id": "UsgvdXmhio4yCyxV5XPcIx7VnNb",
+          "tag": "p",
+          "text": "为选定文本设置字体字号。",
+          "order": 1036,
+          "sectionEnd": 1037
+        },
+        "candidates": [
+          {
+            "id": "UsgvdXmhio4yCyxV5XPcIx7VnNb",
+            "tag": "p",
+            "text": "为选定文本设置字体字号。",
+            "order": 1036,
+            "score": 166
+          }
+        ]
+      },
+      {
+        "sheetRow": 264,
+        "id": "AF-REQ-000090",
+        "atomicFeature": "使选定文本加粗。",
+        "requirement": "使选定文本加粗。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 粗体 > 使选定文本加粗。",
+        "current": {
+          "id": "QmN6d4kJzoMZvhxFNh3cj98fnIb",
+          "tag": "p",
+          "text": "使选定文本加粗。",
+          "order": 1047,
+          "sectionEnd": 1048
+        },
+        "candidates": [
+          {
+            "id": "QmN6d4kJzoMZvhxFNh3cj98fnIb",
+            "tag": "p",
+            "text": "使选定文本加粗。",
+            "order": 1047,
+            "score": 133
+          }
+        ]
+      },
+      {
+        "sheetRow": 265,
+        "id": "AF-REQ-000091",
+        "atomicFeature": "使将选定文本斜体。",
+        "requirement": "使将选定文本斜体。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 斜体 > 使将选定文本斜体。",
+        "current": {
+          "id": "HyOfdQvFKouDMhx2A8QcjjjNnKb",
+          "tag": "p",
+          "text": "使将选定文本斜体。",
+          "order": 1058,
+          "sectionEnd": 1059
+        },
+        "candidates": [
+          {
+            "id": "HyOfdQvFKouDMhx2A8QcjjjNnKb",
+            "tag": "p",
+            "text": "使将选定文本斜体。",
+            "order": 1058,
+            "score": 163
+          }
+        ]
+      },
+      {
+        "sheetRow": 266,
+        "id": "AF-REQ-000092",
+        "atomicFeature": "为所选文本添加下划线或创建新的带下划线的文本。",
+        "requirement": "为所选文本添加下划线或创建新的带下划线的文本。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 下划线 > 为所选文本添加下划线或创建新的带下划线的文本。",
+        "current": {
+          "id": "HiT2dc3pBo9UohxeVUycdgJXnzc",
+          "tag": "p",
+          "text": "为所选文本添加下划线或创建新的带下划线的文本。",
+          "order": 1069,
+          "sectionEnd": 1070
+        },
+        "candidates": [
+          {
+            "id": "HiT2dc3pBo9UohxeVUycdgJXnzc",
+            "tag": "p",
+            "text": "为所选文本添加下划线或创建新的带下划线的文本。",
+            "order": 1069,
+            "score": 169
+          }
+        ]
+      },
+      {
+        "sheetRow": 267,
+        "id": "AF-REQ-000093",
+        "atomicFeature": "为选定文本添加删除线。",
+        "requirement": "为选定文本添加删除线。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 删除线 > 为选定文本添加删除线。",
+        "current": {
+          "id": "IqZ3d7y4PoHlpexUfWgch7TxnWf",
+          "tag": "p",
+          "text": "为选定文本添加删除线。",
+          "order": 1080,
+          "sectionEnd": 1081
+        },
+        "candidates": [
+          {
+            "id": "IqZ3d7y4PoHlpexUfWgch7TxnWf",
+            "tag": "p",
+            "text": "为选定文本添加删除线。",
+            "order": 1080,
+            "score": 166
+          }
+        ]
+      },
+      {
+        "sheetRow": 268,
+        "id": "AF-REQ-000094",
+        "atomicFeature": "允许将段落层级（正文、一级标题、二级标题、...）分配到选定文本。",
+        "requirement": "允许将段落层级（正文、一级标题、二级标题、...）分配到选定文本。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 段落格式 > 允许将段落层级（正文、一级标题、二级标题、...）分配到选定文本。",
+        "current": {
+          "id": "UN8sd71y3oq3zGxZdyscVvbdnqc",
+          "tag": "p",
+          "text": "允许将段落层级（正文、一级标题、二级标题、...）分配到选定文本。",
+          "order": 1091,
+          "sectionEnd": 1092
+        },
+        "candidates": [
+          {
+            "id": "UN8sd71y3oq3zGxZdyscVvbdnqc",
+            "tag": "p",
+            "text": "允许将段落层级（正文、一级标题、二级标题、...）分配到选定文本。",
+            "order": 1091,
+            "score": 163
+          }
+        ]
+      },
+      {
+        "sheetRow": 269,
+        "id": "AF-REQ-000095",
+        "atomicFeature": "允许您选择选定文本的颜色。",
+        "requirement": "允许您选择选定文本的颜色。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 文本颜色 > 允许您选择选定文本的颜色。",
+        "current": {
+          "id": "HWbHdJYP1o3g6MxjFuScZoTdncg",
+          "tag": "p",
+          "text": "允许您选择选定文本的颜色。",
+          "order": 1102,
+          "sectionEnd": 1103
+        },
+        "candidates": [
+          {
+            "id": "HWbHdJYP1o3g6MxjFuScZoTdncg",
+            "tag": "p",
+            "text": "允许您选择选定文本的颜色。",
+            "order": 1102,
+            "score": 138
+          }
+        ]
+      },
+      {
+        "sheetRow": 270,
+        "id": "AF-REQ-000096",
+        "atomicFeature": "允许您为选定的文本选择背景颜色。",
+        "requirement": "允许您为选定的文本选择背景颜色。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 背景颜色 > 允许您为选定的文本选择背景颜色。",
+        "current": {
+          "id": "BbZwddVEgoccklxMuLhcsiLMnwc",
+          "tag": "p",
+          "text": "允许您为选定的文本选择背景颜色。",
+          "order": 1113,
+          "sectionEnd": 1114
+        },
+        "candidates": [
+          {
+            "id": "BbZwddVEgoccklxMuLhcsiLMnwc",
+            "tag": "p",
+            "text": "允许您为选定的文本选择背景颜色。",
+            "order": 1113,
+            "score": 170
+          }
+        ]
+      },
+      {
+        "sheetRow": 271,
+        "id": "AF-REQ-000097",
+        "atomicFeature": "可用于快速移除通过内嵌文本元素或 CSS 样式（如颜色、背景颜色等）应用的任何文本格式。",
+        "requirement": "可用于快速移除通过内嵌文本元素或 CSS 样式（如颜色、背景颜色等）应用的任何文本格式。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 移除格式 > 可用于快速移除通过内嵌文本元素或 CSS 样式（如颜色、背景颜色等）应用的任何文本格式。",
+        "current": {
+          "id": "P4JRdPFHyo5Zi1xzfLMcivCCnRe",
+          "tag": "p",
+          "text": "可用于快速移除通过内嵌文本元素或 CSS 样式（如颜色、背景颜色等）应用的任何文本格式。",
+          "order": 1124,
+          "sectionEnd": 1125
+        },
+        "candidates": [
+          {
+            "id": "P4JRdPFHyo5Zi1xzfLMcivCCnRe",
+            "tag": "p",
+            "text": "可用于快速移除通过内嵌文本元素或 CSS 样式（如颜色、背景颜色等）应用的任何文本格式。",
+            "order": 1124,
+            "score": 171
+          }
+        ]
+      },
+      {
+        "sheetRow": 272,
+        "id": "AF-REQ-000098",
+        "atomicFeature": "插入编号列表或者将选定文本转化为编号列表。",
+        "requirement": "插入编号列表或者将选定文本转化为编号列表。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 编号列表 > 插入编号列表或者将选定文本转化为编号列表。",
+        "current": {
+          "id": "L8qddOYI4oNqOvxjyP4cj25ZnCd",
+          "tag": "p",
+          "text": "插入编号列表或者将选定文本转化为编号列表。",
+          "order": 1135,
+          "sectionEnd": 1136
+        },
+        "candidates": [
+          {
+            "id": "L8qddOYI4oNqOvxjyP4cj25ZnCd",
+            "tag": "p",
+            "text": "插入编号列表或者将选定文本转化为编号列表。",
+            "order": 1135,
+            "score": 170
+          }
+        ]
+      },
+      {
+        "sheetRow": 273,
+        "id": "AF-REQ-000099",
+        "atomicFeature": "插入项目符号列表或者将选定文本转化为醒目符号列表。",
+        "requirement": "插入项目符号列表或者将选定文本转化为醒目符号列表。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 项目符号列表 > 插入项目符号列表或者将选定文本转化为醒目符号列表。",
+        "current": {
+          "id": "AJ8hdvnGnoC8DyxEAJTcgdmQnKg",
+          "tag": "p",
+          "text": "插入项目符号列表或者将选定文本转化为醒目符号列表。",
+          "order": 1146,
+          "sectionEnd": 1147
+        },
+        "candidates": [
+          {
+            "id": "AJ8hdvnGnoC8DyxEAJTcgdmQnKg",
+            "tag": "p",
+            "text": "插入项目符号列表或者将选定文本转化为醒目符号列表。",
+            "order": 1146,
+            "score": 172
+          }
+        ]
+      },
+      {
+        "sheetRow": 274,
+        "id": "AF-REQ-000100",
+        "atomicFeature": "允许选择要在光标处插入的图像。",
+        "requirement": "允许选择要在光标处插入的图像。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 图像 > 允许选择要在光标处插入的图像。",
+        "current": {
+          "id": "YG5gdi0mxoMpUixo4IAczOhynMP",
+          "tag": "p",
+          "text": "允许选择要在光标处插入的图像。",
+          "order": 1157,
+          "sectionEnd": 1158
+        },
+        "candidates": [
+          {
+            "id": "YG5gdi0mxoMpUixo4IAczOhynMP",
+            "tag": "p",
+            "text": "允许选择要在光标处插入的图像。",
+            "order": 1157,
+            "score": 168
+          }
+        ]
+      },
+      {
+        "sheetRow": 275,
+        "id": "AF-REQ-000101",
+        "atomicFeature": "增加文本的缩进。",
+        "requirement": "增加文本的缩进。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 增加缩进 > 增加文本的缩进。",
+        "current": {
+          "id": "PzM7dRifYoOS0Vx4QYacITP7nfh",
+          "tag": "p",
+          "text": "增加文本的缩进。",
+          "order": 1168,
+          "sectionEnd": 1169
+        },
+        "candidates": [
+          {
+            "id": "PzM7dRifYoOS0Vx4QYacITP7nfh",
+            "tag": "p",
+            "text": "增加文本的缩进。",
+            "order": 1168,
+            "score": 133
+          }
+        ]
+      },
+      {
+        "sheetRow": 276,
+        "id": "AF-REQ-000102",
+        "atomicFeature": "减少文本的缩进。",
+        "requirement": "减少文本的缩进。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 减少缩进 > 减少文本的缩进。",
+        "current": {
+          "id": "I8gudcbfboKLfxxTSq5cc1Kzn2f",
+          "tag": "p",
+          "text": "减少文本的缩进。",
+          "order": 1179,
+          "sectionEnd": 1180
+        },
+        "candidates": [
+          {
+            "id": "I8gudcbfboKLfxxTSq5cc1Kzn2f",
+            "tag": "p",
+            "text": "减少文本的缩进。",
+            "order": 1179,
+            "score": 133
+          }
+        ]
+      },
+      {
+        "sheetRow": 277,
+        "id": "AF-REQ-000103",
+        "atomicFeature": "将文本靠左对齐",
+        "requirement": "将文本靠左对齐",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 左对齐 > 将文本靠左对齐",
+        "current": {
+          "id": "QYSwdOYTfotdCOxg1gecvK9Ynph",
+          "tag": "p",
+          "text": "将文本靠左对齐",
+          "order": 1190,
+          "sectionEnd": 1191
+        },
+        "candidates": [
+          {
+            "id": "QYSwdOYTfotdCOxg1gecvK9Ynph",
+            "tag": "p",
+            "text": "将文本靠左对齐",
+            "order": 1190,
+            "score": 163
+          }
+        ]
+      },
+      {
+        "sheetRow": 278,
+        "id": "AF-REQ-000104",
+        "atomicFeature": "将文本中心对齐。",
+        "requirement": "将文本中心对齐。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 居中 > 将文本中心对齐。",
+        "current": {
+          "id": "CrK5dPTkrob66bxjqRCcqNGNnJI",
+          "tag": "p",
+          "text": "将文本中心对齐。",
+          "order": 1201,
+          "sectionEnd": 1202
+        },
+        "candidates": [
+          {
+            "id": "CrK5dPTkrob66bxjqRCcqNGNnJI",
+            "tag": "p",
+            "text": "将文本中心对齐。",
+            "order": 1201,
+            "score": 133
+          }
+        ]
+      },
+      {
+        "sheetRow": 279,
+        "id": "AF-REQ-000105",
+        "atomicFeature": "将文本靠右对齐。",
+        "requirement": "将文本靠右对齐。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 右对齐 > 将文本靠右对齐。",
+        "current": {
+          "id": "N70LdchqcovkD0xVMhyc87spnzb",
+          "tag": "p",
+          "text": "将文本靠右对齐。",
+          "order": 1212,
+          "sectionEnd": 1213
+        },
+        "candidates": [
+          {
+            "id": "N70LdchqcovkD0xVMhyc87spnzb",
+            "tag": "p",
+            "text": "将文本靠右对齐。",
+            "order": 1212,
+            "score": 163
+          }
+        ]
+      },
+      {
+        "sheetRow": 280,
+        "id": "AF-REQ-000106",
+        "atomicFeature": "从选定文本或光标处创建超链接，可以在创建超链接时指定显示文本、URL，自动设置为在新窗口中打开链接.",
+        "requirement": "从选定文本或光标处创建超链接，可以在创建超链接时指定显示文本、URL，自动设置为在新窗口中打开链接.",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 链接 > 从选定文本或光标处创建超链接，可以在创建超链接时指定显示文本、URL，自动设置为在新窗口中打开链接.",
+        "current": {
+          "id": "GjODdi31jowP8CxFbQVcF8Cwnte",
+          "tag": "p",
+          "text": "从选定文本或光标处创建超链接，可以在创建超链接时指定显示文本、URL，自动设置为在新窗口中打开链接.",
+          "order": 1223,
+          "sectionEnd": 1224
+        },
+        "candidates": [
+          {
+            "id": "GjODdi31jowP8CxFbQVcF8Cwnte",
+            "tag": "p",
+            "text": "从选定文本或光标处创建超链接，可以在创建超链接时指定显示文本、URL，自动设置为在新窗口中打开链接.",
+            "order": 1223,
+            "score": 203
+          }
+        ]
+      },
+      {
+        "sheetRow": 281,
+        "id": "AF-REQ-000107",
+        "atomicFeature": "移除选定文本的超链接。",
+        "requirement": "移除选定文本的超链接。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 取消链接 > 移除选定文本的超链接。",
+        "current": {
+          "id": "NDRYdIOucodhAgxjGW6cCd57nr7",
+          "tag": "p",
+          "text": "移除选定文本的超链接。",
+          "order": 1234,
+          "sectionEnd": 1235
+        },
+        "candidates": [
+          {
+            "id": "NDRYdIOucodhAgxjGW6cCd57nr7",
+            "tag": "p",
+            "text": "移除选定文本的超链接。",
+            "order": 1234,
+            "score": 136
+          }
+        ]
+      },
+      {
+        "sheetRow": 282,
+        "id": "AF-REQ-000108",
+        "atomicFeature": "创建下标文本或将所选文本转换为下标文本。",
+        "requirement": "创建下标文本或将所选文本转换为下标文本。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 下标 > 创建下标文本或将所选文本转换为下标文本。",
+        "current": {
+          "id": "Cwpjdd6GNoDHgPxFGzRcJWClnPh",
+          "tag": "p",
+          "text": "创建下标文本或将所选文本转换为下标文本。",
+          "order": 1245,
+          "sectionEnd": 1246
+        },
+        "candidates": [
+          {
+            "id": "Cwpjdd6GNoDHgPxFGzRcJWClnPh",
+            "tag": "p",
+            "text": "创建下标文本或将所选文本转换为下标文本。",
+            "order": 1245,
+            "score": 168
+          }
+        ]
+      },
+      {
+        "sheetRow": 283,
+        "id": "AF-REQ-000109",
+        "atomicFeature": "为键入的文本添加上标格式或将所选文本转换为上标。",
+        "requirement": "为键入的文本添加上标格式或将所选文本转换为上标。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 上标 > 为键入的文本添加上标格式或将所选文本转换为上标。",
+        "current": {
+          "id": "Io9hdUNxeojy7QxqPkMcSSWznAd",
+          "tag": "p",
+          "text": "为键入的文本添加上标格式或将所选文本转换为上标。",
+          "order": 1256,
+          "sectionEnd": 1257
+        },
+        "candidates": [
+          {
+            "id": "Io9hdUNxeojy7QxqPkMcSSWznAd",
+            "tag": "p",
+            "text": "为键入的文本添加上标格式或将所选文本转换为上标。",
+            "order": 1256,
+            "score": 168
+          }
+        ]
+      },
+      {
+        "sheetRow": 284,
+        "id": "AF-REQ-000110",
+        "atomicFeature": "在光标处插入表格。",
+        "requirement": "在光标处插入表格。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 表 > 在光标处插入表格。",
+        "current": {
+          "id": "D4vjdlDebobDlHxpemhcPQCSnNe",
+          "tag": "p",
+          "text": "在光标处插入表格。",
+          "order": 1267,
+          "sectionEnd": 1268
+        },
+        "candidates": [
+          {
+            "id": "D4vjdlDebobDlHxpemhcPQCSnNe",
+            "tag": "p",
+            "text": "在光标处插入表格。",
+            "order": 1267,
+            "score": 159
+          }
+        ]
+      },
+      {
+        "sheetRow": 285,
+        "id": "AF-REQ-000111",
+        "atomicFeature": "可用于从编辑器的一个位置轻松复制文本格式并将其应用到另一个位置。",
+        "requirement": "可用于从编辑器的一个位置轻松复制文本格式并将其应用到另一个位置。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 格式刷 > 可用于从编辑器的一个位置轻松复制文本格式并将其应用到另一个位置。",
+        "current": {
+          "id": "DtcgdKTN5oVsWCxoKb0cmcwTngd",
+          "tag": "p",
+          "text": "可用于从编辑器的一个位置轻松复制文本格式并将其应用到另一个位置。",
+          "order": 1278,
+          "sectionEnd": 1279
+        },
+        "candidates": [
+          {
+            "id": "DtcgdKTN5oVsWCxoKb0cmcwTngd",
+            "tag": "p",
+            "text": "可用于从编辑器的一个位置轻松复制文本格式并将其应用到另一个位置。",
+            "order": 1278,
+            "score": 139
+          }
+        ]
+      },
+      {
+        "sheetRow": 286,
+        "id": "AF-REQ-000112",
+        "atomicFeature": "插入特殊字符。",
+        "requirement": "插入特殊字符。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 插入特殊字符 > 插入特殊字符。",
+        "current": {
+          "id": "HVAEdsqjQoRRFjxKK8tc2LLKnKf",
+          "tag": "p",
+          "text": "插入特殊字符。",
+          "order": 1289,
+          "sectionEnd": 1290
+        },
+        "candidates": [
+          {
+            "id": "HVAEdsqjQoRRFjxKK8tc2LLKnKf",
+            "tag": "p",
+            "text": "插入特殊字符。",
+            "order": 1289,
+            "score": 157
+          }
+        ]
+      },
+      {
+        "sheetRow": 287,
+        "id": "AF-REQ-000113",
+        "atomicFeature": "插入数学方程式。",
+        "requirement": "插入数学方程式。",
+        "sourcePosition": "需求列表及验证方法 > 描述组件 > 数学 > 插入数学方程式。",
+        "current": {
+          "id": "Vi0XdP6dGoQY8VxL0FmcdSo3nOf",
+          "tag": "p",
+          "text": "插入数学方程式。",
+          "order": 1300,
+          "sectionEnd": 1301
+        },
+        "candidates": [
+          {
+            "id": "Vi0XdP6dGoQY8VxL0FmcdSo3nOf",
+            "tag": "p",
+            "text": "插入数学方程式。",
+            "order": 1300,
+            "score": 162
+          }
+        ]
+      },
+      {
+        "sheetRow": 288,
+        "id": "AF-REQ-000114",
+        "atomicFeature": "需求子模型扩展",
+        "requirement": "需求子模型扩展",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 业务定制 > 需求子模型扩展",
+        "current": {
+          "id": "EAwFdaDPIoHLyHxFYbGcu7BVn5f",
+          "tag": "p",
+          "text": "需求子模型扩展",
+          "order": 1313,
+          "sectionEnd": 1314
+        },
+        "candidates": [
+          {
+            "id": "EAwFdaDPIoHLyHxFYbGcu7BVn5f",
+            "tag": "p",
+            "text": "需求子模型扩展",
+            "order": 1313,
+            "score": 133
+          }
+        ]
+      },
+      {
+        "sheetRow": 289,
+        "id": "AF-REQ-000115",
+        "atomicFeature": "需求模型属性扩展、视图配置、对象查看器页签配置",
+        "requirement": "需求模型属性扩展、视图配置、对象查看器页签配置",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 业务定制 > 需求模型属性扩展、视图配置、对象查看器页签配置",
+        "current": {
+          "id": "H8DMdSaHPoRDDgxODfUckl3snOg",
+          "tag": "p",
+          "text": "需求模型属性扩展、视图配置、对象查看器页签配置",
+          "order": 1322,
+          "sectionEnd": 1323
+        },
+        "candidates": [
+          {
+            "id": "H8DMdSaHPoRDDgxODfUckl3snOg",
+            "tag": "p",
+            "text": "需求模型属性扩展、视图配置、对象查看器页签配置",
+            "order": 1322,
+            "score": 151
+          }
+        ]
+      },
+      {
+        "sheetRow": 290,
+        "id": "AF-REQ-000116",
+        "atomicFeature": "需求上下级层级结构配置",
+        "requirement": "需求上下级层级结构配置",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求结构 > 需求上下级层级结构配置",
+        "current": {
+          "id": "BsmxdstefoNk6JxlOh1cWi8vn2f",
+          "tag": "p",
+          "text": "需求上下级层级结构配置",
+          "order": 1333,
+          "sectionEnd": 1334
+        },
+        "candidates": [
+          {
+            "id": "BsmxdstefoNk6JxlOh1cWi8vn2f",
+            "tag": "p",
+            "text": "需求上下级层级结构配置",
+            "order": 1333,
+            "score": 137
+          }
+        ]
+      },
+      {
+        "sheetRow": 291,
+        "id": "AF-REQ-000117",
+        "atomicFeature": "需求支持自身类型构建上下级",
+        "requirement": "需求支持自身类型构建上下级",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求结构 > 需求支持自身类型构建上下级",
+        "current": {
+          "id": "E41wduax1oACCIxvyqAcqYrxnuc",
+          "tag": "p",
+          "text": "需求支持自身类型构建上下级",
+          "order": 1342,
+          "sectionEnd": 1343
+        },
+        "candidates": [
+          {
+            "id": "E41wduax1oACCIxvyqAcqYrxnuc",
+            "tag": "p",
+            "text": "需求支持自身类型构建上下级",
+            "order": 1342,
+            "score": 139
+          }
+        ]
+      },
+      {
+        "sheetRow": 292,
+        "id": "AF-REQ-000118",
+        "atomicFeature": "流程审批人插件：需求负责人",
+        "requirement": "流程审批人插件：需求负责人",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求相关插件 > 流程审批人插件：需求负责人",
+        "current": {
+          "id": "EMKhdxmT5oA3a2xDblycZ846nIg",
+          "tag": "p",
+          "text": "流程审批人插件：需求负责人",
+          "order": 1353,
+          "sectionEnd": 1354
+        },
+        "candidates": [
+          {
+            "id": "EMKhdxmT5oA3a2xDblycZ846nIg",
+            "tag": "p",
+            "text": "流程审批人插件：需求负责人",
+            "order": 1353,
+            "score": 140
+          }
+        ]
+      },
+      {
+        "sheetRow": 293,
+        "id": "AF-REQ-000119",
+        "atomicFeature": "流程事件插件：结构化需求状态修改",
+        "requirement": "流程事件插件：结构化需求状态修改",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求相关插件 > 流程事件插件：结构化需求状态修改",
+        "current": {
+          "id": "OucZdnztoojTsZxLarncKO72nvb",
+          "tag": "p",
+          "text": "流程事件插件：结构化需求状态修改",
+          "order": 1362,
+          "sectionEnd": 1363
+        },
+        "candidates": [
+          {
+            "id": "OucZdnztoojTsZxLarncKO72nvb",
+            "tag": "p",
+            "text": "流程事件插件：结构化需求状态修改",
+            "order": 1362,
+            "score": 143
+          }
+        ]
+      },
+      {
+        "sheetRow": 294,
+        "id": "AF-REQ-000120",
+        "atomicFeature": "数据权限插件：需求负责人",
+        "requirement": "数据权限插件：需求负责人",
+        "sourcePosition": "需求列表及验证方法 > 需求配置 > 需求相关插件 > 数据权限插件：需求负责人",
+        "current": {
+          "id": "UyT8deXvJoRfYpxVGr1cWq4znbg",
+          "tag": "p",
+          "text": "数据权限插件：需求负责人",
+          "order": 1371,
+          "sectionEnd": 1372
+        },
+        "candidates": [
+          {
+            "id": "UyT8deXvJoRfYpxVGr1cWq4znbg",
+            "tag": "p",
+            "text": "数据权限插件：需求负责人",
+            "order": 1371,
+            "score": 139
+          }
+        ]
+      },
+      {
+        "sheetRow": 295,
+        "id": "AF-REQ-000121",
+        "atomicFeature": "查看产品需求结构配置列表",
+        "requirement": "查看已定义的产品需求结构及其启停状态。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 产品需求结构列表",
+        "current": {
+          "id": "PP6ddKU6Lo1YSBxTiVhcw9stnGc",
+          "tag": "li",
+          "text": "产品需求结构列表 列表项：名称、状态、创建人、创建时间、修改人、修改时间、操作。 排序：默认按照创建时间正序，即新建在后。 数据权限：无须集成数据权限，不涉及集团化多组织，即产品需求结构面向所有组织、用户生效。",
+          "order": 1620,
+          "sectionEnd": 1621
+        },
+        "candidates": [
+          {
+            "id": "PP6ddKU6Lo1YSBxTiVhcw9stnGc",
+            "tag": "li",
+            "text": "产品需求结构列表 列表项：名称、状态、创建人、创建时间、修改人、修改时间、操作。 排序：默认按照创建时间正序，即新建在后。 数据权限：无须集成数据权限，不涉及集团化多组织，即产品需求结构面向所有组织、用户生效。",
+            "order": 1620,
+            "score": 126
+          }
+        ]
+      },
+      {
+        "sheetRow": 296,
+        "id": "AF-REQ-000122",
+        "atomicFeature": "查询产品需求结构配置",
+        "requirement": "按名称等条件查询产品需求结构。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 列表搜索",
+        "current": {
+          "id": "SuQkdTpHooi72BxNoq8cvYeanWh",
+          "tag": "li",
+          "text": "列表搜索 按照通用列表搜索，支持基于名称关键字模糊匹配； 高级筛选：无须集成；",
+          "order": 1625,
+          "sectionEnd": 1626
+        },
+        "candidates": [
+          {
+            "id": "SuQkdTpHooi72BxNoq8cvYeanWh",
+            "tag": "li",
+            "text": "列表搜索 按照通用列表搜索，支持基于名称关键字模糊匹配； 高级筛选：无须集成；",
+            "order": 1625,
+            "score": 89
+          }
+        ]
+      },
+      {
+        "sheetRow": 297,
+        "id": "AF-REQ-000123",
+        "atomicFeature": "新建产品需求结构配置",
+        "requirement": "以产品需求子类型定义允许的上下级类型关系。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 新建产品需求结构",
+        "current": {
+          "id": "XTSidMWg7o7pUbxbzrmcADRFngL",
+          "tag": "li",
+          "text": "新建产品需求结构，点击弹出新建窗体 名称 文本框，200字符上限； 产品需求结构配置 提示说明文案： 需求结构配置说明： 1.下级需求类型：构建产品需求结构时，按照当前需求类型动态计算允许添加的下级需求类型。 2.上级能否为空：允许时，可不依赖于上级需求单独创建。 3.若未配置产品需求结构，则不构成需求层级结构，同时应避免配置成环的层级结构。 4.父子级关系类型默认1对多关系。 需求类型 加载产品需求模型的子类型，若未配置子类型，点击新建时弹出提示： 产品需求结构依赖于产品需求子类型，请在业务建模中配置相关子类型后重试。 子类型顺序，按照业务定制定义的顺序加载 下级需求类型 复选框：按照子类型顺序，依次加载选项； 迭代1中，暂不实现自身作为下级需求类型，即需求结构的上下级不能为自身需求类型。 默认未勾选； 上级能否为空，配置子需求能否脱离父级需求独立存在；（对于存在需求层级分解需求的客户，一般不允许子需求单独存在，例如系统需求→子系统需求→组件需求） 复选框，默认未勾选。 保存按钮 点击时校验： 名称是否全局唯一，若不唯一，则文本框标红并提示：名称已存在，请重新输入； 下级需求类型是否全部为空，若全部为空，则下级需求类型编辑框标红并提示：请勾选下级需求类型； 需求类型层级结构是否存在成环，例如系统需求下级需求包含了特性需求，特性需求下级需求包含了用户故事，用户下级需求包含了系统需求，若存在成员，则下级需求类型编辑框标红并提示：层级结构成环，请重新配置； 校验通过，保存需求层级结构（默认启用），关闭弹窗，刷新列表页；",
+          "order": 1629,
+          "sectionEnd": 1630
+        },
+        "candidates": [
+          {
+            "id": "XTSidMWg7o7pUbxbzrmcADRFngL",
+            "tag": "li",
+            "text": "新建产品需求结构，点击弹出新建窗体 名称 文本框，200字符上限； 产品需求结构配置 提示说明文案： 需求结构配置说明： 1.下级需求类型：构建产品需求结构时，按照当前需求类型动态计算允许添加的下级需求类型。 2.上级能否为空：允许时，可不依赖于上级需求单独创建。 3.若未配置产品需求结构，则不构成需求层级结构，同时应避免配置成环的层级结构。 4.父子级关系类型默认1对多关系。 需求类型 加载产品需求模型的子类型，若未配置子类型，点击新建时弹出提示： 产品需求结构依赖于产品需求子类型，请在业务建模中配置相关子类型后重试。 子类型顺序，按照业务定制定义的顺序加载 下级需求类型 复选框：按照子类型顺序，依次加载选项； 迭代1中，暂不实现自身作为下级需求类型，即需求结构的上下级不能为自身需求类型。 默认未勾选； 上级能否为空，配置子需求能否脱离父级需求独立存在；（对于存在需求层级分解需求的客户，一般不允许子需求单独存在，例如系统需求→子系统需求→组件需求） 复选框，默认未勾选。 保存按钮 点击时校验： 名称是否全局唯一，若不唯一，则文本框标红并提示：名称已存在，请重新输入； 下级需求类型是否全部为空，若全部为空，则下级需求类型编辑框标红并提示：请勾选下级需求类型； 需求类型层级结构是否存在成环，例如系统需求下级需求包含了特性需求，特性需求下级需求包含了用户故事，用户下级需求包含了系统需求，若存在成员，则下级需求类型编辑框标红并提示：层级结构成环，请重新配置； 校验通过，保存需求层级结构（默认启用），关闭弹窗，刷新列表页；",
+            "order": 1629,
+            "score": 121
+          }
+        ]
+      },
+      {
+        "sheetRow": 298,
+        "id": "AF-REQ-000124",
+        "atomicFeature": "查看产品需求结构配置详情",
+        "requirement": "查看产品需求结构的类型层级和状态。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 查看",
+        "current": {
+          "id": "B5YOdCTswoE2ojxOa3ucfjLNn8c",
+          "tag": "li",
+          "text": "查看，基于新建弹窗，参照通用查看模式加载；",
+          "order": 1666,
+          "sectionEnd": 1667
+        },
+        "candidates": [
+          {
+            "id": "B5YOdCTswoE2ojxOa3ucfjLNn8c",
+            "tag": "li",
+            "text": "查看，基于新建弹窗，参照通用查看模式加载；",
+            "order": 1666,
+            "score": 87
+          }
+        ]
+      },
+      {
+        "sheetRow": 299,
+        "id": "AF-REQ-000125",
+        "atomicFeature": "编辑产品需求结构配置",
+        "requirement": "修改既有产品需求结构的可维护配置。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 编辑",
+        "current": {
+          "id": "Nt6xda7YIoSx7PxV3WEc2XZXnCg",
+          "tag": "li",
+          "text": "编辑，基于新建弹窗，参照通用编辑模式加载，所有信息均可编辑； 需求结构仅作用于新建或变更需求层级关系时使用，层级结构被使用后允许编辑，历史数据不受影响，仅在产生新的父子级关系时生效。 编辑保存时，校验新的需求结构与历史需求结构是否存在冲突，例如A类型下存在B类型，编辑时修改为B类型下存在A类型，如存在进一步校验历史数据是否已存在A类型下存在B类型，若存在，则禁止保存，避免前后结构修改导致数据成环。提示信息：需求结构修改后与历史需求结构存在上下级冲突，请重新修改后保存。因结构只影响数据更换父子级关系时的判断，对于实际数据关系不会形成循环结构，不需要此校验。",
+          "order": 1667,
+          "sectionEnd": 1668
+        },
+        "candidates": [
+          {
+            "id": "Nt6xda7YIoSx7PxV3WEc2XZXnCg",
+            "tag": "li",
+            "text": "编辑，基于新建弹窗，参照通用编辑模式加载，所有信息均可编辑； 需求结构仅作用于新建或变更需求层级关系时使用，层级结构被使用后允许编辑，历史数据不受影响，仅在产生新的父子级关系时生效。 编辑保存时，校验新的需求结构与历史需求结构是否存在冲突，例如A类型下存在B类型，编辑时修改为B类型下存在A类型，如存在进一步校验历史数据是否已存在A类型下存在B类型，若存在，则禁止保存，避免前后结构修改导致数据成环。提示信息：需求结构修改后与历史需求结构存在上下级冲突，请重新修改后保存。因结构只影响数据更换父子级关系时的判断，对于实际数据关系不会形成循环结构，不需要此校验。",
+            "order": 1667,
+            "score": 85
+          }
+        ]
+      },
+      {
+        "sheetRow": 300,
+        "id": "AF-REQ-000126",
+        "atomicFeature": "删除产品需求结构配置",
+        "requirement": "删除未被需求分组引用的产品需求结构。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 删除",
+        "current": {
+          "id": "VcTBdVx1koOqObxxxGhc9juSnF9",
+          "tag": "li",
+          "text": "删除，当产品需求结构已被需求分组引用，禁止删除。 提示：当前产品需求结构已被需求分组（名称1;名称2...）引用，禁止删除。",
+          "order": 1672,
+          "sectionEnd": 1673
+        },
+        "candidates": [
+          {
+            "id": "VcTBdVx1koOqObxxxGhc9juSnF9",
+            "tag": "li",
+            "text": "删除，当产品需求结构已被需求分组引用，禁止删除。 提示：当前产品需求结构已被需求分组（名称1;名称2...）引用，禁止删除。",
+            "order": 1672,
+            "score": 120
+          }
+        ]
+      },
+      {
+        "sheetRow": 301,
+        "id": "AF-REQ-000127",
+        "atomicFeature": "启用产品需求结构配置",
+        "requirement": "启用产品需求结构供新建需求分组选择。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 启用/停用",
+        "current": {
+          "id": "BCR6dGdveoQfk8xCaNlc8F8Cnpc",
+          "tag": "li",
+          "text": "启用/停用： 启停用仅影响新建分组时是否显示，不影响已关联需求，允许全部停用。 已关联需求分组的需求结构停用时，在需求分组查看和编辑页面显： 需求结构名称（已停用）；",
+          "order": 1675,
+          "sectionEnd": 1676
+        },
+        "candidates": [
+          {
+            "id": "BCR6dGdveoQfk8xCaNlc8F8Cnpc",
+            "tag": "li",
+            "text": "启用/停用： 启停用仅影响新建分组时是否显示，不影响已关联需求，允许全部停用。 已关联需求分组的需求结构停用时，在需求分组查看和编辑页面显： 需求结构名称（已停用）；",
+            "order": 1675,
+            "score": 91
+          }
+        ]
+      },
+      {
+        "sheetRow": 302,
+        "id": "AF-REQ-000128",
+        "atomicFeature": "停用产品需求结构配置",
+        "requirement": "停止产品需求结构继续被新建需求分组选择。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 需求配置 > 产品需求结构 > 启用/停用",
+        "current": {
+          "id": "BCR6dGdveoQfk8xCaNlc8F8Cnpc",
+          "tag": "li",
+          "text": "启用/停用： 启停用仅影响新建分组时是否显示，不影响已关联需求，允许全部停用。 已关联需求分组的需求结构停用时，在需求分组查看和编辑页面显： 需求结构名称（已停用）；",
+          "order": 1675,
+          "sectionEnd": 1676
+        },
+        "candidates": [
+          {
+            "id": "BCR6dGdveoQfk8xCaNlc8F8Cnpc",
+            "tag": "li",
+            "text": "启用/停用： 启停用仅影响新建分组时是否显示，不影响已关联需求，允许全部停用。 已关联需求分组的需求结构停用时，在需求分组查看和编辑页面显： 需求结构名称（已停用）；",
+            "order": 1675,
+            "score": 91
+          }
+        ]
+      },
+      {
+        "sheetRow": 303,
+        "id": "AF-REQ-000129",
+        "atomicFeature": "保存产品需求基线",
+        "requirement": "把当前产品需求及其结构化内容保存为可追溯基线。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 保存当前版本基线",
+        "current": {
+          "id": "G7Z6dhvUwoV8nUxGelyc3biInnb",
+          "tag": "li",
+          "text": "产品需求对象查看器\"结构\"页签中，增加操作【保存基线】，参照BOM保存基线，系统打开新建基线对象窗口，实现需求结构及其关联对象的基线保存。 输入基线编码（按规则自动生成，初始配置需求编号+流水号001）、名称（手工输入-必填），点击【确定】，将基线保存至基线列表（需求对象查看器的基线标签页）中。 基线保存规则如下： 保存基线时可以将当前需求结构、属性、文待完善档都保存下来。 保存基线时，关联对象都保存副本。 保存基线时，无论是否处于筛选视图下，不记录筛选规则。",
+          "order": 5760,
+          "sectionEnd": 5761
+        },
+        "candidates": [
+          {
+            "id": "G7Z6dhvUwoV8nUxGelyc3biInnb",
+            "tag": "li",
+            "text": "产品需求对象查看器\"结构\"页签中，增加操作【保存基线】，参照BOM保存基线，系统打开新建基线对象窗口，实现需求结构及其关联对象的基线保存。 输入基线编码（按规则自动生成，初始配置需求编号+流水号001）、名称（手工输入-必填），点击【确定】，将基线保存至基线列表（需求对象查看器的基线标签页）中。 基线保存规则如下： 保存基线时可以将当前需求结构、属性、文待完善档都保存下来。 保存基线时，关联对象都保存副本。 保存基线时，无论是否处于筛选视图下，不记录筛选规则。",
+            "order": 5760,
+            "score": 6
+          }
+        ]
+      },
+      {
+        "sheetRow": 304,
+        "id": "AF-REQ-000130",
+        "atomicFeature": "查看当前产品需求基线",
+        "requirement": "查看产品需求当前生效的基线。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线范围筛选 > 当前版本基线",
+        "current": {
+          "id": "YxUPdAx00oTJi1xjePycLb5ense",
+          "tag": "li",
+          "text": "基线范围筛选：基线列表上有当前版本的基线和所有版本的基线两个下拉选项，默认展示当前版本所创建的基线,也可以切换查看对应所有版本创建的基线。",
+          "order": 5771,
+          "sectionEnd": 5772
+        },
+        "candidates": [
+          {
+            "id": "YxUPdAx00oTJi1xjePycLb5ense",
+            "tag": "li",
+            "text": "基线范围筛选：基线列表上有当前版本的基线和所有版本的基线两个下拉选项，默认展示当前版本所创建的基线,也可以切换查看对应所有版本创建的基线。",
+            "order": 5771,
+            "score": 36
+          }
+        ]
+      },
+      {
+        "sheetRow": 305,
+        "id": "AF-REQ-000131",
+        "atomicFeature": "查看产品需求全部基线",
+        "requirement": "查看产品需求形成的全部历史基线。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线范围筛选 > 所有版本基线",
+        "current": {
+          "id": "YxUPdAx00oTJi1xjePycLb5ense",
+          "tag": "li",
+          "text": "基线范围筛选：基线列表上有当前版本的基线和所有版本的基线两个下拉选项，默认展示当前版本所创建的基线,也可以切换查看对应所有版本创建的基线。",
+          "order": 5771,
+          "sectionEnd": 5772
+        },
+        "candidates": [
+          {
+            "id": "YxUPdAx00oTJi1xjePycLb5ense",
+            "tag": "li",
+            "text": "基线范围筛选：基线列表上有当前版本的基线和所有版本的基线两个下拉选项，默认展示当前版本所创建的基线,也可以切换查看对应所有版本创建的基线。",
+            "order": 5771,
+            "score": 36
+          }
+        ]
+      },
+      {
+        "sheetRow": 306,
+        "id": "AF-REQ-000132",
+        "atomicFeature": "编辑产品需求基线信息",
+        "requirement": "编辑允许维护的产品需求基线信息。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线操作 > 编辑",
+        "current": {
+          "id": "Ak0GdQqEyoKCrTxEYGScZ9bgnGc",
+          "tag": "li",
+          "text": "编辑：点击【编辑】，打开编辑基线弹出框，可编辑基线名称和描述。",
+          "order": 5775,
+          "sectionEnd": 5776
+        },
+        "candidates": [
+          {
+            "id": "Ak0GdQqEyoKCrTxEYGScZ9bgnGc",
+            "tag": "li",
+            "text": "编辑：点击【编辑】，打开编辑基线弹出框，可编辑基线名称和描述。",
+            "order": 5775,
+            "score": 87
+          }
+        ]
+      },
+      {
+        "sheetRow": 307,
+        "id": "AF-REQ-000133",
+        "atomicFeature": "删除产品需求基线",
+        "requirement": "删除满足条件的产品需求基线及其基线副本。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基线操作 > 删除",
+        "current": {
+          "id": "WUGudXbo2ooR3FxGlhKc6bhYnFc",
+          "tag": "li",
+          "text": "删除：点击【删除】，如果有删除基线的权限，则允许当前人员删除当前基线对象。删除前，先弹出提示“是否确定删除当前选中的基线”，如果点击确定，则执行删除操作，如果点击取消，则取消操作。删除基线时把基线对象及下级创建的所有对象（基线副本）都要删除。",
+          "order": 5776,
+          "sectionEnd": 5777
+        },
+        "candidates": [
+          {
+            "id": "WUGudXbo2ooR3FxGlhKc6bhYnFc",
+            "tag": "li",
+            "text": "删除：点击【删除】，如果有删除基线的权限，则允许当前人员删除当前基线对象。删除前，先弹出提示“是否确定删除当前选中的基线”，如果点击确定，则执行删除操作，如果点击取消，则取消操作。删除基线时把基线对象及下级创建的所有对象（基线副本）都要删除。",
+            "order": 5776,
+            "score": 86
+          }
+        ]
+      },
+      {
+        "sheetRow": 308,
+        "id": "AF-REQ-000134",
+        "atomicFeature": "打开产品需求基线结构",
+        "requirement": "按基线快照打开产品需求层级结构。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 查看基线结构",
+        "current": {
+          "id": "YevQd3z0lokg0ZxMCcIcVKnTn0d",
+          "tag": "li",
+          "text": "点击基线图标可以跳转至需求结构标签页查看基线结构，默认将页面最大化，点击关闭可关闭此页面。 操作：切换基线、行操作 列表，加载需求结构列表",
+          "order": 5778,
+          "sectionEnd": 5779
+        },
+        "candidates": [
+          {
+            "id": "YevQd3z0lokg0ZxMCcIcVKnTn0d",
+            "tag": "li",
+            "text": "点击基线图标可以跳转至需求结构标签页查看基线结构，默认将页面最大化，点击关闭可关闭此页面。 操作：切换基线、行操作 列表，加载需求结构列表",
+            "order": 5778,
+            "score": 91
+          }
+        ]
+      },
+      {
+        "sheetRow": 309,
+        "id": "AF-REQ-000135",
+        "atomicFeature": "产品需求发布后自动保存基线",
+        "requirement": "产品需求发布流程完成后由插件自动保存需求基线。",
+        "sourcePosition": "功能性需求设计 > 迭代3 > 产品需求基线 > 基本场景 > 产品需求发布后自动保存基线",
+        "current": {
+          "id": "NolxdWRdxo5q1bxgBKEcTyZwncd",
+          "tag": "li",
+          "text": "产品需求发布后自动保存基线；",
+          "order": 5714,
+          "sectionEnd": 5715
+        },
+        "candidates": [
+          {
+            "id": "NolxdWRdxo5q1bxgBKEcTyZwncd",
+            "tag": "li",
+            "text": "产品需求发布后自动保存基线；",
+            "order": 5714,
+            "score": 98
+          }
+        ]
+      },
+      {
+        "sheetRow": 310,
+        "id": "AF-REQ-000136",
+        "atomicFeature": "排定产品需求计划",
+        "requirement": "为产品需求维护计划安排并用于需求排程。",
+        "sourcePosition": "功能性需求设计 > 迭代4 > 需求排期 > 页面注解 > 批量选择研发排期",
+        "current": {
+          "id": "SKKIdQelToeA49xchYDc979PnMh",
+          "tag": "li",
+          "text": "需考虑适配不同组织或不同需求分组，可批量选择研发进行排期。",
+          "order": 6911,
+          "sectionEnd": 6912
+        },
+        "candidates": [
+          {
+            "id": "SKKIdQelToeA49xchYDc979PnMh",
+            "tag": "li",
+            "text": "需考虑适配不同组织或不同需求分组，可批量选择研发进行排期。",
+            "order": 6911,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "sheetRow": 311,
+        "id": "AF-REQ-000137",
+        "atomicFeature": "将问题转为产品需求",
+        "requirement": "从问题对象生成产品需求并保留来源关联。",
+        "sourcePosition": "功能性需求设计 > 迭代4 > 问题转需求 > 页面注解 > 问题转换生成产品需求",
+        "current": {
+          "id": "KCYddJStqoaDezxze70cOBdrnxc",
+          "tag": "li",
+          "text": "问题转换生成产品需求",
+          "order": 7160,
+          "sectionEnd": 7161
+        },
+        "candidates": [
+          {
+            "id": "KCYddJStqoaDezxze70cOBdrnxc",
+            "tag": "li",
+            "text": "问题转换生成产品需求",
+            "order": 7160,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 312,
+        "id": "AF-REQ-000138",
+        "atomicFeature": "统计产品需求数据",
+        "requirement": "按PRD定义的维度统计产品需求数据。",
+        "sourcePosition": "功能性需求设计 > 迭代4 > 需求统计 > 页面注解 > 共性需求统计报表",
+        "current": {
+          "id": "OlYzdWeDTouKTwxEZE4cSQkdnWf",
+          "tag": "li",
+          "text": "基于实际项目需求抽象提供共性需求统计报表",
+          "order": 7775,
+          "sectionEnd": 7776
+        },
+        "candidates": [
+          {
+            "id": "OlYzdWeDTouKTwxEZE4cSQkdnWf",
+            "tag": "li",
+            "text": "基于实际项目需求抽象提供共性需求统计报表",
+            "order": 7775,
+            "score": 93
+          }
+        ]
+      },
+      {
+        "sheetRow": 313,
+        "id": "AF-REQ-000139",
+        "atomicFeature": "在独立页面查看我的需求",
+        "requirement": "在个人工作区独立页面汇总当前用户相关的原始需求和产品需求。",
+        "sourcePosition": "功能性需求设计 > 迭代4 > 我的需求 > 功能页面 > 单独管理页面",
+        "current": {
+          "id": "Ox2Yd06czo85DnxXGaMcw6iUnUf",
+          "tag": "p",
+          "text": "基于工作台卡片，提供单独管理页面",
+          "order": 7868,
+          "sectionEnd": 7869
+        },
+        "candidates": [
+          {
+            "id": "Ox2Yd06czo85DnxXGaMcw6iUnUf",
+            "tag": "p",
+            "text": "基于工作台卡片，提供单独管理页面",
+            "order": 7868,
+            "score": 92
+          }
+        ]
+      },
+      {
+        "sheetRow": 314,
+        "id": "AF-REQ-000140",
+        "atomicFeature": "提交原始需求时通知评审人",
+        "requirement": "原始需求提交评审后向评审人发送待办通知。",
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求待审核通知",
+        "current": {
+          "id": "YQx7d3yeho93rvx82opcIQeRnry",
+          "tag": "p",
+          "text": "原始需求待审核通知",
+          "order": 4326,
+          "sectionEnd": 4327
+        },
+        "candidates": [
+          {
+            "id": "YQx7d3yeho93rvx82opcIQeRnry",
+            "tag": "p",
+            "text": "原始需求待审核通知",
+            "order": 4326,
+            "score": 135
+          }
+        ]
+      },
+      {
+        "sheetRow": 315,
+        "id": "AF-REQ-000141",
+        "atomicFeature": "撤回原始需求时通知评审人",
+        "requirement": "原始需求撤回后向相关评审人发送撤回通知。",
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板说明（状态流转通知，未单列撤回模板）",
+        "current": {
+          "id": "DPYjdNl5GowNM3xJHTTc2qJGnNc",
+          "tag": "p",
+          "text": "原始需求提供消息模板，当状态流转时基于消息推送相关人员进展，默认提供以下消息推送，项目可基于消息模板修订。",
+          "order": 4303,
+          "sectionEnd": 4304
+        },
+        "candidates": [
+          {
+            "id": "DPYjdNl5GowNM3xJHTTc2qJGnNc",
+            "tag": "p",
+            "text": "原始需求提供消息模板，当状态流转时基于消息推送相关人员进展，默认提供以下消息推送，项目可基于消息模板修订。",
+            "order": 4303,
+            "score": 4
+          }
+        ]
+      },
+      {
+        "sheetRow": 316,
+        "id": "AF-REQ-000142",
+        "atomicFeature": "接受原始需求时通知提交人",
+        "requirement": "原始需求评审接受后向提交人发送结果通知。",
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（接受）",
+        "current": {
+          "id": "Wd5xdoKDuohCOdxxp4dcVqCEnne",
+          "tag": "p",
+          "text": "原始需求审核结果通知",
+          "order": 4344,
+          "sectionEnd": 4345
+        },
+        "candidates": [
+          {
+            "id": "Wd5xdoKDuohCOdxxp4dcVqCEnne",
+            "tag": "p",
+            "text": "原始需求审核结果通知",
+            "order": 4344,
+            "score": 16
+          }
+        ]
+      },
+      {
+        "sheetRow": 317,
+        "id": "AF-REQ-000143",
+        "atomicFeature": "拒绝原始需求时通知提交人",
+        "requirement": "原始需求评审拒绝后向提交人发送结果通知。",
+        "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（拒绝）",
+        "current": {
+          "id": "Wd5xdoKDuohCOdxxp4dcVqCEnne",
+          "tag": "p",
+          "text": "原始需求审核结果通知",
+          "order": 4344,
+          "sectionEnd": 4345
+        },
+        "candidates": [
+          {
+            "id": "Wd5xdoKDuohCOdxxp4dcVqCEnne",
+            "tag": "p",
+            "text": "原始需求审核结果通知",
+            "order": 4344,
+            "score": 16
+          }
+        ]
+      },
+      {
+        "sheetRow": 318,
+        "id": "AF-REQ-000144",
+        "atomicFeature": "查看产品需求关联任务",
+        "requirement": "在产品需求任务页签查看关联任务。",
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 行操作 > 查看",
+        "current": {
+          "id": "FbjKd4LmZoziTQxUO4Uc9E0GniD",
+          "tag": "li",
+          "text": "行操作：仅支持【查看】、【编辑】、【删除】，同时校验功能、数据权限。",
+          "order": 8262,
+          "sectionEnd": 8263
+        },
+        "candidates": [
+          {
+            "id": "FbjKd4LmZoziTQxUO4Uc9E0GniD",
+            "tag": "li",
+            "text": "行操作：仅支持【查看】、【编辑】、【删除】，同时校验功能、数据权限。",
+            "order": 8262,
+            "score": 117
+          }
+        ]
+      },
+      {
+        "sheetRow": 319,
+        "id": "AF-REQ-000145",
+        "atomicFeature": "新建任务并关联产品需求",
+        "requirement": "从产品需求任务页签新建任务并建立关联。",
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 列表批量操作 > 新建任务并建立关联",
+        "current": {
+          "id": "Sqnwd8NOUoPipqxmchuceHnmngb",
+          "tag": "li",
+          "text": "新建后，将新建任务与该需求建立关联关系，主对象对主对象，多对多的关系。 新建任务界面，任务类型默认置灰绑定【需求任务】，支持二开修改任务类型限制。",
+          "order": 8253,
+          "sectionEnd": 8254
+        },
+        "candidates": [
+          {
+            "id": "Sqnwd8NOUoPipqxmchuceHnmngb",
+            "tag": "li",
+            "text": "新建后，将新建任务与该需求建立关联关系，主对象对主对象，多对多的关系。 新建任务界面，任务类型默认置灰绑定【需求任务】，支持二开修改任务类型限制。",
+            "order": 8253,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "sheetRow": 320,
+        "id": "AF-REQ-000146",
+        "atomicFeature": "解除产品需求与任务关联",
+        "requirement": "解除产品需求与任务之间的关联而不删除任务。",
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 列表批量操作 > 移除关联",
+        "current": {
+          "id": "WMGsdtSmMoHHL0xe2XwcfOPsn4D",
+          "tag": "li",
+          "text": "增加【移除】操作，可移除任务与需求的关联关系。",
+          "order": 8256,
+          "sectionEnd": 8257
+        },
+        "candidates": [
+          {
+            "id": "WMGsdtSmMoHHL0xe2XwcfOPsn4D",
+            "tag": "li",
+            "text": "增加【移除】操作，可移除任务与需求的关联关系。",
+            "order": 8256,
+            "score": 3
+          }
+        ]
+      },
+      {
+        "sheetRow": 321,
+        "id": "AF-REQ-000147",
+        "atomicFeature": "筛选产品需求关联任务",
+        "requirement": "在产品需求任务页签筛选当前需求的关联任务。",
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求关联任务 > 需求对象查看器【任务】页签 > 列表筛选",
+        "current": {
+          "id": "FyMsdr2uZoV5UwxXejRcqPZjnfz",
+          "tag": "li",
+          "text": "列表筛选，同任务管理中【待下发】节点",
+          "order": 8248,
+          "sectionEnd": 8249
+        },
+        "candidates": [
+          {
+            "id": "FyMsdr2uZoV5UwxXejRcqPZjnfz",
+            "tag": "li",
+            "text": "列表筛选，同任务管理中【待下发】节点",
+            "order": 8248,
+            "score": 93
+          }
+        ]
+      },
+      {
+        "sheetRow": 322,
+        "id": "AF-REQ-000148",
+        "atomicFeature": "查看任务带回的产品需求交付物",
+        "requirement": "在产品需求中只读查看由关联任务带回的交付物。",
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签 > 功能描述",
+        "current": {
+          "id": "BBksd4Yzho2iAdxbK9ccakxdn9b",
+          "tag": "p",
+          "text": "根据需求关联的任务，展示对应任务交付物列表",
+          "order": 8308,
+          "sectionEnd": 8309
+        },
+        "candidates": [
+          {
+            "id": "BBksd4Yzho2iAdxbK9ccakxdn9b",
+            "tag": "p",
+            "text": "根据需求关联的任务，展示对应任务交付物列表",
+            "order": 8308,
+            "score": 9
+          }
+        ]
+      },
+      {
+        "sheetRow": 323,
+        "id": "AF-REQ-000149",
+        "atomicFeature": "在任务查看器反向查看关联需求",
+        "requirement": "在任务对象查看器中反向查看与任务关联的需求。",
+        "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签 > 功能描述",
+        "current": {
+          "id": "PCQudJKgnom77GxglDkcOFotn4d",
+          "tag": "p",
+          "text": "需求中管理的任务，在任务对象查看器支持回显展示对应关联需求",
+          "order": 8412,
+          "sectionEnd": 8413
+        },
+        "candidates": [
+          {
+            "id": "PCQudJKgnom77GxglDkcOFotn4d",
+            "tag": "p",
+            "text": "需求中管理的任务，在任务对象查看器支持回显展示对应关联需求",
+            "order": 8412,
+            "score": 13
+          }
+        ]
+      },
+      {
+        "sheetRow": 324,
+        "id": "AF-REQ-000150",
+        "atomicFeature": "查看产品需求权限",
+        "requirement": "在产品需求对象查看器查看当前需求的权限信息。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求对象查看器 > 页签 > 权限",
+        "current": {
+          "id": "QEPPdoCC0oFu2vxcV7KcCRlSnhd",
+          "tag": "li",
+          "text": "权限，参考通用权限页签；",
+          "order": 3565,
+          "sectionEnd": 3566
+        },
+        "candidates": [
+          {
+            "id": "QEPPdoCC0oFu2vxcV7KcCRlSnhd",
+            "tag": "li",
+            "text": "权限，参考通用权限页签；",
+            "order": 3565,
+            "score": 116
+          }
+        ]
+      },
+      {
+        "sheetRow": 325,
+        "id": "AF-REQ-000151",
+        "atomicFeature": "查看产品需求操作日志",
+        "requirement": "在产品需求对象查看器查看当前需求的操作日志。",
+        "sourcePosition": "功能性需求设计 > 迭代1 > 产品需求对象查看器 > 页签 > 日志",
+        "current": {
+          "id": "VrOHdXJiCogTtMxMNMCcUlhIndg",
+          "tag": "li",
+          "text": "日志，参考通用日志页签；",
+          "order": 3566,
+          "sectionEnd": 3567
+        },
+        "candidates": [
+          {
+            "id": "VrOHdXJiCogTtMxMNMCcUlhIndg",
+            "tag": "li",
+            "text": "日志，参考通用日志页签；",
+            "order": 3566,
+            "score": 116
+          }
+        ]
+      }
+    ]
+  },
+  "targetDetailRecords": [
+    {
+      "id": "DF-PRD-000136",
+      "name": "产品需求排期",
+      "detailSheetRow": 369,
+      "detail": [
+        {
+          "column": 1,
+          "value": "DF-PRD-000136"
+        },
+        {
+          "column": 2,
+          "value": "MOD-REQ"
+        },
+        {
+          "column": 3,
+          "value": "PRD原子功能补充"
+        },
+        {
+          "column": 4,
+          "value": "PDM"
+        },
+        {
+          "column": 5,
+          "value": "需求管理"
+        },
+        {
+          "column": 6,
+          "value": "产品需求"
+        },
+        {
+          "column": 7,
+          "value": "需求排期"
+        },
+        {
+          "column": 8,
+          "value": "产品需求排期"
+        },
+        {
+          "column": 9,
+          "value": "为产品需求维护计划安排并用于需求排程。"
+        },
+        {
+          "column": 10,
+          "value": "待验证"
+        },
+        {
+          "column": 11,
+          "value": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SKKIdQelToeA49xchYDc979PnMh"
+        },
+        {
+          "column": 12,
+          "value": "飞书文档"
+        },
+        {
+          "column": 13,
+          "value": "block:SKKIdQelToeA49xchYDc979PnMh"
+        },
+        {
+          "column": 14,
+          "value": 1
+        },
+        {
+          "column": 15,
+          "value": "来源PRD原子功能：AF-REQ-000136；来源位置：功能性需求设计 > 迭代4 > 需求排期；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WlFDdm43Xo8D3SxktnzcPe66nWg。仅作为已确认的补充细分功能，不代表当前已实现。\nPRD原子直达：AF-REQ-000136（功能性需求设计 > 迭代4 > 需求排期 > 页面注解 > 批量选择研发排期）=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SKKIdQelToeA49xchYDc979PnMh"
+        }
+      ],
+      "atomIds": [
+        "AF-REQ-000136"
+      ],
+      "atoms": [
+        {
+          "sheetRow": 310,
+          "id": "AF-REQ-000136",
+          "name": "产品需求",
+          "requirement": "计划排程",
+          "sourcePosition": "功能性需求设计 > 迭代4 > 需求排期 > 页面注解 > 批量选择研发排期",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SKKIdQelToeA49xchYDc979PnMh"
+        }
+      ],
+      "mainMatches": [
+        {
+          "row": 2810,
+          "values": [
+            {
+              "column": 2,
+              "value": "需求管理"
+            },
+            {
+              "column": 3,
+              "value": "产品需求"
+            },
+            {
+              "column": 4,
+              "value": "需求排期"
+            },
+            {
+              "column": 5,
+              "value": "产品需求排期"
+            },
+            {
+              "column": 6,
+              "value": "为产品需求维护计划安排并用于需求排程。"
+            },
+            {
+              "column": 10,
+              "value": "为产品需求维护计划安排并用于需求排程。"
+            },
+            {
+              "column": 11,
+              "value": "未实现"
+            },
+            {
+              "column": 15,
+              "value": "补充ID：DF-PRD-000136；来源PRD原子功能：AF-REQ-000136；来源位置：AF-REQ-000136=功能性需求设计 > 迭代4 > 需求排期 > 页面注解 > 批量选择研发排期；飞书直达：AF-REQ-000136=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#SKKIdQelToeA49xchYDc979PnMh；实施/UAT状态沿用当前“未实现”，链接仅作为PRD来源，不作为实现证据。"
+            },
+            {
+              "column": 16,
+              "value": "Codex"
+            }
+          ]
+        }
+      ],
+      "supplementMatches": []
+    },
+    {
+      "id": "DF-PRD-000137",
+      "name": "问题转产品需求",
+      "detailSheetRow": 370,
+      "detail": [
+        {
+          "column": 1,
+          "value": "DF-PRD-000137"
+        },
+        {
+          "column": 2,
+          "value": "MOD-REQ"
+        },
+        {
+          "column": 3,
+          "value": "PRD原子功能补充"
+        },
+        {
+          "column": 4,
+          "value": "PDM"
+        },
+        {
+          "column": 5,
+          "value": "需求管理"
+        },
+        {
+          "column": 6,
+          "value": "产品需求"
+        },
+        {
+          "column": 7,
+          "value": "问题转需求"
+        },
+        {
+          "column": 8,
+          "value": "问题转产品需求"
+        },
+        {
+          "column": 9,
+          "value": "从问题对象生成产品需求并保留来源关联。"
+        },
+        {
+          "column": 10,
+          "value": "待验证"
+        },
+        {
+          "column": 11,
+          "value": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KCYddJStqoaDezxze70cOBdrnxc"
+        },
+        {
+          "column": 12,
+          "value": "飞书文档"
+        },
+        {
+          "column": 13,
+          "value": "block:KCYddJStqoaDezxze70cOBdrnxc"
+        },
+        {
+          "column": 14,
+          "value": 1
+        },
+        {
+          "column": 15,
+          "value": "来源PRD原子功能：AF-REQ-000137；来源位置：功能性需求设计 > 迭代4 > 问题转需求；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#T8SGdiH3JooWo3xUOLBcGlbJn2f。仅作为已确认的补充细分功能，不代表当前已实现。\nPRD原子直达：AF-REQ-000137（功能性需求设计 > 迭代4 > 问题转需求 > 页面注解 > 问题转换生成产品需求）=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KCYddJStqoaDezxze70cOBdrnxc"
+        }
+      ],
+      "atomIds": [
+        "AF-REQ-000137"
+      ],
+      "atoms": [
+        {
+          "sheetRow": 311,
+          "id": "AF-REQ-000137",
+          "name": "问题",
+          "requirement": "对象转换",
+          "sourcePosition": "功能性需求设计 > 迭代4 > 问题转需求 > 页面注解 > 问题转换生成产品需求",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KCYddJStqoaDezxze70cOBdrnxc"
+        }
+      ],
+      "mainMatches": [
+        {
+          "row": 2811,
+          "values": [
+            {
+              "column": 2,
+              "value": "需求管理"
+            },
+            {
+              "column": 3,
+              "value": "产品需求"
+            },
+            {
+              "column": 4,
+              "value": "问题转需求"
+            },
+            {
+              "column": 5,
+              "value": "问题转产品需求"
+            },
+            {
+              "column": 6,
+              "value": "从问题对象生成产品需求并保留来源关联。"
+            },
+            {
+              "column": 10,
+              "value": "从问题对象生成产品需求并保留来源关联。"
+            },
+            {
+              "column": 11,
+              "value": "未实现"
+            },
+            {
+              "column": 15,
+              "value": "补充ID：DF-PRD-000137；来源PRD原子功能：AF-REQ-000137；来源位置：AF-REQ-000137=功能性需求设计 > 迭代4 > 问题转需求 > 页面注解 > 问题转换生成产品需求；飞书直达：AF-REQ-000137=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#KCYddJStqoaDezxze70cOBdrnxc；实施/UAT状态沿用当前“未实现”，链接仅作为PRD来源，不作为实现证据。"
+            },
+            {
+              "column": 16,
+              "value": "Codex"
+            }
+          ]
+        }
+      ],
+      "supplementMatches": []
+    },
+    {
+      "id": "DF-PRD-000138",
+      "name": "产品需求统计",
+      "detailSheetRow": 371,
+      "detail": [
+        {
+          "column": 1,
+          "value": "DF-PRD-000138"
+        },
+        {
+          "column": 2,
+          "value": "MOD-REQ"
+        },
+        {
+          "column": 3,
+          "value": "PRD原子功能补充"
+        },
+        {
+          "column": 4,
+          "value": "PDM"
+        },
+        {
+          "column": 5,
+          "value": "需求管理"
+        },
+        {
+          "column": 6,
+          "value": "产品需求"
+        },
+        {
+          "column": 7,
+          "value": "需求统计"
+        },
+        {
+          "column": 8,
+          "value": "产品需求统计"
+        },
+        {
+          "column": 9,
+          "value": "按PRD定义的维度统计产品需求数据。"
+        },
+        {
+          "column": 10,
+          "value": "待验证"
+        },
+        {
+          "column": 11,
+          "value": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OlYzdWeDTouKTwxEZE4cSQkdnWf"
+        },
+        {
+          "column": 12,
+          "value": "飞书文档"
+        },
+        {
+          "column": 13,
+          "value": "block:OlYzdWeDTouKTwxEZE4cSQkdnWf"
+        },
+        {
+          "column": 14,
+          "value": 1
+        },
+        {
+          "column": 15,
+          "value": "来源PRD原子功能：AF-REQ-000138；来源位置：功能性需求设计 > 迭代4 > 需求统计；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#R5K6dKdrrofvKgxlzBKc1xfFntb。仅作为已确认的补充细分功能，不代表当前已实现。\nPRD原子直达：AF-REQ-000138（功能性需求设计 > 迭代4 > 需求统计 > 页面注解 > 共性需求统计报表）=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OlYzdWeDTouKTwxEZE4cSQkdnWf"
+        }
+      ],
+      "atomIds": [
+        "AF-REQ-000138"
+      ],
+      "atoms": [
+        {
+          "sheetRow": 312,
+          "id": "AF-REQ-000138",
+          "name": "产品需求",
+          "requirement": "统计分析",
+          "sourcePosition": "功能性需求设计 > 迭代4 > 需求统计 > 页面注解 > 共性需求统计报表",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OlYzdWeDTouKTwxEZE4cSQkdnWf"
+        }
+      ],
+      "mainMatches": [
+        {
+          "row": 2812,
+          "values": [
+            {
+              "column": 2,
+              "value": "需求管理"
+            },
+            {
+              "column": 3,
+              "value": "产品需求"
+            },
+            {
+              "column": 4,
+              "value": "需求统计"
+            },
+            {
+              "column": 5,
+              "value": "产品需求统计"
+            },
+            {
+              "column": 6,
+              "value": "按PRD定义的维度统计产品需求数据。"
+            },
+            {
+              "column": 10,
+              "value": "按PRD定义的维度统计产品需求数据。"
+            },
+            {
+              "column": 11,
+              "value": "未实现"
+            },
+            {
+              "column": 15,
+              "value": "补充ID：DF-PRD-000138；来源PRD原子功能：AF-REQ-000138；来源位置：AF-REQ-000138=功能性需求设计 > 迭代4 > 需求统计 > 页面注解 > 共性需求统计报表；飞书直达：AF-REQ-000138=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OlYzdWeDTouKTwxEZE4cSQkdnWf；实施/UAT状态沿用当前“未实现”，链接仅作为PRD来源，不作为实现证据。"
+            },
+            {
+              "column": 16,
+              "value": "Codex"
+            }
+          ]
+        }
+      ],
+      "supplementMatches": []
+    },
+    {
+      "id": "DF-PRD-000140",
+      "name": "原始需求评审消息通知",
+      "detailSheetRow": 372,
+      "detail": [
+        {
+          "column": 1,
+          "value": "DF-PRD-000140"
+        },
+        {
+          "column": 2,
+          "value": "MOD-REQ"
+        },
+        {
+          "column": 3,
+          "value": "PRD原子功能补充"
+        },
+        {
+          "column": 4,
+          "value": "PDM"
+        },
+        {
+          "column": 5,
+          "value": "需求管理"
+        },
+        {
+          "column": 6,
+          "value": "原始需求"
+        },
+        {
+          "column": 7,
+          "value": "消息通知"
+        },
+        {
+          "column": 8,
+          "value": "原始需求评审消息通知"
+        },
+        {
+          "column": 9,
+          "value": "在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。"
+        },
+        {
+          "column": 10,
+          "value": "待验证"
+        },
+        {
+          "column": 11,
+          "value": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DPYjdNl5GowNM3xJHTTc2qJGnNc"
+        },
+        {
+          "column": 12,
+          "value": "飞书文档"
+        },
+        {
+          "column": 13,
+          "value": "block:DPYjdNl5GowNM3xJHTTc2qJGnNc"
+        },
+        {
+          "column": 14,
+          "value": 4
+        },
+        {
+          "column": 15,
+          "value": "来源PRD原子功能：AF-REQ-000140、AF-REQ-000141、AF-REQ-000142、AF-REQ-000143；来源位置：功能性需求设计 > 迭代2 > 需求配置 > 消息模板；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OBrFdYn2RoETBLxsQ7RcrtMpnwc。仅作为已确认的补充细分功能，不代表当前已实现。\nPRD原子直达：AF-REQ-000140（功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求待审核通知）=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YQx7d3yeho93rvx82opcIQeRnry；AF-REQ-000141（功能性需求设计 > 迭代2 > 需求配置 > 消息模板说明（状态流转通知，未单列撤回模板））=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DPYjdNl5GowNM3xJHTTc2qJGnNc；AF-REQ-000142（功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（接受））=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne；AF-REQ-000143（功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（拒绝））=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne"
+        }
+      ],
+      "atomIds": [
+        "AF-REQ-000140",
+        "AF-REQ-000141",
+        "AF-REQ-000142",
+        "AF-REQ-000143"
+      ],
+      "atoms": [
+        {
+          "sheetRow": 314,
+          "id": "AF-REQ-000140",
+          "name": "原始需求",
+          "requirement": "流程通知",
+          "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求待审核通知",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YQx7d3yeho93rvx82opcIQeRnry"
+        },
+        {
+          "sheetRow": 315,
+          "id": "AF-REQ-000141",
+          "name": "原始需求",
+          "requirement": "流程通知",
+          "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板说明（状态流转通知，未单列撤回模板）",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DPYjdNl5GowNM3xJHTTc2qJGnNc"
+        },
+        {
+          "sheetRow": 316,
+          "id": "AF-REQ-000142",
+          "name": "原始需求",
+          "requirement": "流程通知",
+          "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（接受）",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne"
+        },
+        {
+          "sheetRow": 317,
+          "id": "AF-REQ-000143",
+          "name": "原始需求",
+          "requirement": "流程通知",
+          "sourcePosition": "功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（拒绝）",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne"
+        }
+      ],
+      "mainMatches": [
+        {
+          "row": 2813,
+          "values": [
+            {
+              "column": 2,
+              "value": "需求管理"
+            },
+            {
+              "column": 3,
+              "value": "原始需求"
+            },
+            {
+              "column": 4,
+              "value": "消息通知"
+            },
+            {
+              "column": 5,
+              "value": "原始需求评审消息通知"
+            },
+            {
+              "column": 6,
+              "value": "在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。"
+            },
+            {
+              "column": 10,
+              "value": "在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。"
+            },
+            {
+              "column": 11,
+              "value": "未实现"
+            },
+            {
+              "column": 15,
+              "value": "补充ID：DF-PRD-000140；来源PRD原子功能：AF-REQ-000140、AF-REQ-000141、AF-REQ-000142、AF-REQ-000143；来源位置：AF-REQ-000140=功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求待审核通知；AF-REQ-000141=功能性需求设计 > 迭代2 > 需求配置 > 消息模板说明（状态流转通知，未单列撤回模板）；AF-REQ-000142=功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（接受）；AF-REQ-000143=功能性需求设计 > 迭代2 > 需求配置 > 消息模板 > 原始需求审核结果通知（拒绝）；飞书直达：AF-REQ-000140=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#YQx7d3yeho93rvx82opcIQeRnry；AF-REQ-000141=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#DPYjdNl5GowNM3xJHTTc2qJGnNc；AF-REQ-000142=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne；AF-REQ-000143=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Wd5xdoKDuohCOdxxp4dcVqCEnne；实施/UAT状态沿用当前“未实现”，链接仅作为PRD来源，不作为实现证据。"
+            },
+            {
+              "column": 16,
+              "value": "Codex"
+            }
+          ]
+        }
+      ],
+      "supplementMatches": []
+    },
+    {
+      "id": "DF-PRD-000148",
+      "name": "产品需求任务交付物查看",
+      "detailSheetRow": 373,
+      "detail": [
+        {
+          "column": 1,
+          "value": "DF-PRD-000148"
+        },
+        {
+          "column": 2,
+          "value": "MOD-REQ"
+        },
+        {
+          "column": 3,
+          "value": "PRD原子功能补充"
+        },
+        {
+          "column": 4,
+          "value": "PDM"
+        },
+        {
+          "column": 5,
+          "value": "需求管理"
+        },
+        {
+          "column": 6,
+          "value": "产品需求"
+        },
+        {
+          "column": 7,
+          "value": "交付物"
+        },
+        {
+          "column": 8,
+          "value": "产品需求任务交付物查看"
+        },
+        {
+          "column": 9,
+          "value": "在产品需求中只读查看由关联任务带回的交付物。"
+        },
+        {
+          "column": 10,
+          "value": "待验证"
+        },
+        {
+          "column": 11,
+          "value": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BBksd4Yzho2iAdxbK9ccakxdn9b"
+        },
+        {
+          "column": 12,
+          "value": "飞书文档"
+        },
+        {
+          "column": 13,
+          "value": "block:BBksd4Yzho2iAdxbK9ccakxdn9b"
+        },
+        {
+          "column": 14,
+          "value": 1
+        },
+        {
+          "column": 15,
+          "value": "来源PRD原子功能：AF-REQ-000148；来源位置：功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I5ANd2qGoo97bDxZiHDcvJAgnzd。仅作为已确认的补充细分功能，不代表当前已实现。\nPRD原子直达：AF-REQ-000148（功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签 > 功能描述）=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BBksd4Yzho2iAdxbK9ccakxdn9b"
+        }
+      ],
+      "atomIds": [
+        "AF-REQ-000148"
+      ],
+      "atoms": [
+        {
+          "sheetRow": 322,
+          "id": "AF-REQ-000148",
+          "name": "产品需求",
+          "requirement": "任务协同",
+          "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签 > 功能描述",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BBksd4Yzho2iAdxbK9ccakxdn9b"
+        }
+      ],
+      "mainMatches": [
+        {
+          "row": 2814,
+          "values": [
+            {
+              "column": 2,
+              "value": "需求管理"
+            },
+            {
+              "column": 3,
+              "value": "产品需求"
+            },
+            {
+              "column": 4,
+              "value": "交付物"
+            },
+            {
+              "column": 5,
+              "value": "产品需求任务交付物查看"
+            },
+            {
+              "column": 6,
+              "value": "在产品需求中只读查看由关联任务带回的交付物。"
+            },
+            {
+              "column": 10,
+              "value": "在产品需求中只读查看由关联任务带回的交付物。"
+            },
+            {
+              "column": 11,
+              "value": "未实现"
+            },
+            {
+              "column": 15,
+              "value": "补充ID：DF-PRD-000148；来源PRD原子功能：AF-REQ-000148；来源位置：AF-REQ-000148=功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签 > 功能描述；飞书直达：AF-REQ-000148=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#BBksd4Yzho2iAdxbK9ccakxdn9b；实施/UAT状态沿用当前“未实现”，链接仅作为PRD来源，不作为实现证据。"
+            },
+            {
+              "column": 16,
+              "value": "Codex"
+            }
+          ]
+        }
+      ],
+      "supplementMatches": []
+    },
+    {
+      "id": "DF-PRD-000149",
+      "name": "任务关联需求反向查看",
+      "detailSheetRow": 374,
+      "detail": [
+        {
+          "column": 1,
+          "value": "DF-PRD-000149"
+        },
+        {
+          "column": 2,
+          "value": "MOD-REQ"
+        },
+        {
+          "column": 3,
+          "value": "PRD原子功能补充"
+        },
+        {
+          "column": 4,
+          "value": "PDM"
+        },
+        {
+          "column": 5,
+          "value": "需求管理"
+        },
+        {
+          "column": 6,
+          "value": "产品需求"
+        },
+        {
+          "column": 7,
+          "value": "任务关联"
+        },
+        {
+          "column": 8,
+          "value": "任务关联需求反向查看"
+        },
+        {
+          "column": 9,
+          "value": "在任务对象查看器中反向查看与任务关联的需求。"
+        },
+        {
+          "column": 10,
+          "value": "待验证"
+        },
+        {
+          "column": 11,
+          "value": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PCQudJKgnom77GxglDkcOFotn4d"
+        },
+        {
+          "column": 12,
+          "value": "飞书文档"
+        },
+        {
+          "column": 13,
+          "value": "block:PCQudJKgnom77GxglDkcOFotn4d"
+        },
+        {
+          "column": 14,
+          "value": 1
+        },
+        {
+          "column": 15,
+          "value": "来源PRD原子功能：AF-REQ-000149；来源位置：功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Mw7MdC5jboQuTSx7TSPccfIQn1D。仅作为已确认的补充细分功能，不代表当前已实现。\nPRD原子直达：AF-REQ-000149（功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签 > 功能描述）=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PCQudJKgnom77GxglDkcOFotn4d"
+        }
+      ],
+      "atomIds": [
+        "AF-REQ-000149"
+      ],
+      "atoms": [
+        {
+          "sheetRow": 323,
+          "id": "AF-REQ-000149",
+          "name": "任务",
+          "requirement": "反向追溯",
+          "sourcePosition": "功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签 > 功能描述",
+          "sourceLink": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PCQudJKgnom77GxglDkcOFotn4d"
+        }
+      ],
+      "mainMatches": [
+        {
+          "row": 2815,
+          "values": [
+            {
+              "column": 2,
+              "value": "需求管理"
+            },
+            {
+              "column": 3,
+              "value": "产品需求"
+            },
+            {
+              "column": 4,
+              "value": "任务关联"
+            },
+            {
+              "column": 5,
+              "value": "任务关联需求反向查看"
+            },
+            {
+              "column": 6,
+              "value": "在任务对象查看器中反向查看与任务关联的需求。"
+            },
+            {
+              "column": 10,
+              "value": "在任务对象查看器中反向查看与任务关联的需求。"
+            },
+            {
+              "column": 11,
+              "value": "未实现"
+            },
+            {
+              "column": 15,
+              "value": "补充ID：DF-PRD-000149；来源PRD原子功能：AF-REQ-000149；来源位置：AF-REQ-000149=功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签 > 功能描述；飞书直达：AF-REQ-000149=https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#PCQudJKgnom77GxglDkcOFotn4d；实施/UAT状态沿用当前“未实现”，链接仅作为PRD来源，不作为实现证据。"
+            },
+            {
+              "column": 16,
+              "value": "Codex"
+            }
+          ]
+        }
+      ],
+      "supplementMatches": []
+    }
+  ]
+}

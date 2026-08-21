@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "path": "src/prototypes/1030-requirement-statistics/.spec/reconstruction/sources/02-statistics-live.png",
+    "sha256": "62f1516de8ffbb35a44c3ad2e4e6c3cacb97f58bfcff2f30668931bb3473483d",
+    "width": 2550,
+    "height": 1435,
+    "viewport": {
+      "width": 2550,
+      "height": 1435,
+      "deviceScaleFactor": 1
+    }
+  },
+  "elements": [
+    {
+      "id": "stats-global-header",
+      "name": "全局蓝色顶栏",
+      "kind": "layout",
+      "sourceBBox": {
+        "x": 0,
+        "y": 0,
+        "width": 2550,
+        "height": 60
+      },
+      "targetBBox": {
+        "x": 0,
+        "y": 0,
+        "width": 2550,
+        "height": 60
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-global-header",
+      "reactTarget": "FoundationHeader"
+    },
+    {
+      "id": "stats-global-sidebar",
+      "name": "个人工作区菜单",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 0,
+        "y": 60,
+        "width": 280,
+        "height": 1375
+      },
+      "targetBBox": {
+        "x": 0,
+        "y": 60,
+        "width": 280,
+        "height": 1375
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-global-sidebar",
+      "reactTarget": "FoundationSidebar"
+    },
+    {
+      "id": "stats-workbench-tabs",
+      "name": "统计门户页签",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 280,
+        "y": 60,
+        "width": 2270,
+        "height": 46
+      },
+      "targetBBox": {
+        "x": 280,
+        "y": 60,
+        "width": 2270,
+        "height": 46
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-workbench-tabs",
+      "reactTarget": "WorkbenchTabs"
+    },
+    {
+      "id": "stats-object-cards",
+      "name": "全量对象统计入口卡",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 300,
+        "y": 124,
+        "width": 2220,
+        "height": 118
+      },
+      "targetBBox": {
+        "x": 300,
+        "y": 124,
+        "width": 2220,
+        "height": 118
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-object-cards",
+      "reactTarget": "StatisticObjectCards"
+    },
+    {
+      "id": "stats-filter-bar",
+      "name": "需求统计筛选栏",
+      "kind": "control",
+      "sourceBBox": {
+        "x": 300,
+        "y": 260,
+        "width": 2220,
+        "height": 76
+      },
+      "targetBBox": {
+        "x": 300,
+        "y": 260,
+        "width": 2220,
+        "height": 76
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-filter-bar",
+      "reactTarget": "RequirementFilters"
+    },
+    {
+      "id": "stats-requirement-kpis",
+      "name": "需求核心指标",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 300,
+        "y": 374,
+        "width": 2220,
+        "height": 108
+      },
+      "targetBBox": {
+        "x": 300,
+        "y": 356,
+        "width": 2220,
+        "height": 108
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-requirement-kpis",
+      "reactTarget": "RequirementKpiStrip"
+    },
+    {
+      "id": "stats-raw-status-chart",
+      "name": "原始需求状态分布",
+      "kind": "chart",
+      "sourceBBox": {
+        "x": 300,
+        "y": 504,
+        "width": 726,
+        "height": 500
+      },
+      "targetBBox": {
+        "x": 300,
+        "y": 486,
+        "width": 726,
+        "height": 380
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-raw-status-chart",
+      "reactTarget": "RawRequirementStatusChart"
+    },
+    {
+      "id": "stats-product-flow-chart",
+      "name": "产品需求流程分布",
+      "kind": "chart",
+      "sourceBBox": {
+        "x": 1041,
+        "y": 504,
+        "width": 731,
+        "height": 500
+      },
+      "targetBBox": {
+        "x": 1041,
+        "y": 486,
+        "width": 731,
+        "height": 380
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-product-flow-chart",
+      "reactTarget": "ProductRequirementFlowChart"
+    },
+    {
+      "id": "stats-product-lifecycle-chart",
+      "name": "产品需求生命周期分布",
+      "kind": "chart",
+      "sourceBBox": {
+        "x": 1788,
+        "y": 504,
+        "width": 732,
+        "height": 500
+      },
+      "targetBBox": {
+        "x": 1788,
+        "y": 486,
+        "width": 732,
+        "height": 380
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-product-lifecycle-chart",
+      "reactTarget": "ProductRequirementLifecycleChart"
+    },
+    {
+      "id": "stats-category-chart",
+      "name": "需求分类统计",
+      "kind": "chart",
+      "sourceBBox": {
+        "x": 300,
+        "y": 1025,
+        "width": 726,
+        "height": 380
+      },
+      "targetBBox": {
+        "x": 300,
+        "y": 886,
+        "width": 726,
+        "height": 500
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-category-chart",
+      "reactTarget": "RequirementCategoryChart"
+    },
+    {
+      "id": "stats-trend-table",
+      "name": "需求趋势及产品线明细",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 1041,
+        "y": 1025,
+        "width": 1479,
+        "height": 380
+      },
+      "targetBBox": {
+        "x": 1041,
+        "y": 886,
+        "width": 1479,
+        "height": 500
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-trend-table",
+      "reactTarget": "RequirementTrendAndTable"
+    },
+    {
+      "id": "stats-brand",
+      "name": "3DPlaza 标识",
+      "kind": "brand",
+      "sourceBBox": {
+        "x": 22,
+        "y": 13,
+        "width": 120,
+        "height": 34
+      },
+      "targetBBox": {
+        "x": 22,
+        "y": 13,
+        "width": 120,
+        "height": 34
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "stats-brand",
+      "reactTarget": "BrandMark"
+    }
+  ]
+}

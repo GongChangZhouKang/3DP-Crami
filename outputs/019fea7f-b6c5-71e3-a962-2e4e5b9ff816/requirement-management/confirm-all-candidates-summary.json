@@ -1,0 +1,43 @@
+{
+  "valid": true,
+  "sourcePath": "E:/需求规划/20260830/云PLM原子功能.xlsx",
+  "sourceHash": "8F190ACB3D020FDDFAF4C6F9DB0CF1B782CC1CCD3AD2AE07EA734F060CBBA486",
+  "outputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM原子功能-全库候选映射确认.xlsx",
+  "backupPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM原子功能-全库候选确认前备份.xlsx",
+  "confirmedCount": 18,
+  "confirmedAtomIds": [
+    "AF-TPL-000001",
+    "AF-TPL-000002",
+    "AF-TPL-000003",
+    "AF-TPL-000004",
+    "AF-TPL-000005",
+    "AF-TPL-000006",
+    "AF-TPL-000007",
+    "AF-TPL-000008",
+    "AF-TPL-000009",
+    "AF-TPL-000010",
+    "AF-TPL-000011",
+    "AF-TPL-000012",
+    "AF-TPL-000013",
+    "AF-TPL-000014",
+    "AF-TPL-000015",
+    "AF-TPL-000020",
+    "AF-TPL-000021",
+    "AF-TPL-000023"
+  ],
+  "countsByModule": {
+    "MOD-TPL": 18
+  },
+  "confirmedMappingPairs": 18,
+  "updatedMappingRows": 18,
+  "totals": {
+    "atoms": 324,
+    "queue": 157,
+    "unresolved": 0,
+    "index": 373,
+    "mappings": 408,
+    "nfr": 76
+  },
+  "keyInspection": "{\"kind\":\"table\",\"sheet\":\"README\",\"address\":\"A1:H10\",\"rows\":10,\"cols\":8,\"values\":[[\"云PLM原子功能主库\",null,null,null,null,null,null,null],[\"面向全部云PLM模块的可扩展原子功能数据集。容器管理只是首批数据；数据表均为首行字段名、每行一条记录、稳定主键关联，便于 Codex 直接读取与追加。\",null,null,null,null,null,null,null],[null,null,null,null,null,null,null,null],[\"工作表\",\"主键\",\"用途\",null,\"Codex读取顺序\",\"规则\",\"当前值\",\"说明\"],[\"模块清单\",\"模块ID\",\"登记已整理和关联模块，汇总原子、非功能和待确认数量。\",null,1,\"先读模块清单\",\"MOD-CM\",\"确定本轮模块范围。\"],[\"原子功能\",\"原子ID\",\"所有模块的功能原子主表；一行一条原子功能。\",null,2,\"再读原子功能\",324,\"按模块ID过滤，不按工作表名称猜模块。\"],[\"映射待确认\",\"原子ID\",\"仅放需要人工判断的映射；黄色列是唯一人工确认入口。\",null,3,\"通过映射表关联\",\"0未处理 / 157总记录\",\"使用原子ID和细分功能ID连接，不解析文本路径。\"],[\"细分功能索引\",\"细分功能ID\",\"统一索引功能基线、菜单等可映射目标。\",null,4,\"读取细分功能索引\",373,\"获取来源行号、当前状态和原描述。\"],[\"原子细分映射\",\"映射ID\",\"原子功能与细分功能的多对多关系表。\",null,5,\"处理待确认\",408,\"只读取确认结果；未处理不得自动当作已确认。\"],[\"非功能要求\",\"NFR_ID\",\"所有模块的性能、安全、部署、监控等要求。\",null,6,\"非功能单独读取\",76,\"不与功能原子混算。\"]]}",
+  "finalRenderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/confirm-all-final-renders"
+}

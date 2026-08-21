@@ -1,0 +1,53 @@
+{
+  "outputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM原子功能-需求管理临时成品.xlsx",
+  "sourceScope": {
+    "main": {
+      "name": "【云PLM】需求管理功能需求规格说明书",
+      "version": "revision 18495；评审定稿2026-01-21，后续修订至2026-03-30",
+      "url": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif"
+    },
+    "supplementary": {
+      "name": "需求管理业务场景",
+      "version": "revision 1112",
+      "url": "https://www.feishu.cn/docx/RAF1dnLmLoTXnCx5bivcyl3Unsg"
+    },
+    "baselineRows": "1611-1744",
+    "menuRows": "导航9、10、25、26；菜单功能668-790"
+  },
+  "newRecords": {
+    "atoms": 151,
+    "statusCounts": {
+      "明确对应": 99,
+      "跨模块对应": 0,
+      "部分对应": 42,
+      "待确认": 1,
+      "无对应": 9
+    },
+    "queue": 52,
+    "index": 261,
+    "mappings": 224,
+    "nfr": 8,
+    "baselineRowsAdded": 0
+  },
+  "totals": {
+    "atoms": 324,
+    "queue": 157,
+    "unresolved": 94,
+    "index": 367,
+    "mappings": 399,
+    "nfr": 76
+  },
+  "ranges": {
+    "atomicStart": 175,
+    "atomicLastRow": 325,
+    "queueStart": 107,
+    "queueLastRow": 158,
+    "indexStart": 108,
+    "indexLastRow": 368,
+    "mappingStart": 177,
+    "mappingLastRow": 400,
+    "nfrStart": 70,
+    "nfrLastRow": 77,
+    "moduleLastRow": 6
+  }
+}

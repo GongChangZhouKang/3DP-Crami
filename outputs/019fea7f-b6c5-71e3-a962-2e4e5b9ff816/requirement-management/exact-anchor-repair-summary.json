@@ -1,0 +1,54 @@
+{
+  "valid": true,
+  "feishuRevisionId": 18495,
+  "sourceHashes": {
+    "atomic": "9FC2B999FAFE7F5F1CADFD7DBAD2E684ECC30085584C732F2FB5C506F75716B0",
+    "baseline": "0CAAE75EAEFAD6873952ACDB51D386AAFE1E0B62C9A52D2CB0DC32040220AFD8"
+  },
+  "atomicOutputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM原子功能-精确锚点.xlsx",
+  "baselineOutputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM功能基线-精确锚点.xlsx",
+  "atomicBackupPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM原子功能-精确锚点修复前备份.xlsx",
+  "baselineBackupPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM功能基线-精确锚点修复前备份.xlsx",
+  "requirementAtomCount": 151,
+  "finalAnchorTags": {
+    "p": 125,
+    "li": 26
+  },
+  "exactContentAnchorCount": 151,
+  "tracedDetailCount": 193,
+  "tracedRelationCount": 233,
+  "mainBaselineRows": [
+    {
+      "row": 2810,
+      "detailId": "DF-PRD-000136",
+      "detailName": "产品需求排期"
+    },
+    {
+      "row": 2811,
+      "detailId": "DF-PRD-000137",
+      "detailName": "问题转产品需求"
+    },
+    {
+      "row": 2812,
+      "detailId": "DF-PRD-000138",
+      "detailName": "产品需求统计"
+    },
+    {
+      "row": 2813,
+      "detailId": "DF-PRD-000140",
+      "detailName": "原始需求评审消息通知"
+    },
+    {
+      "row": 2814,
+      "detailId": "DF-PRD-000148",
+      "detailName": "产品需求任务交付物查看"
+    },
+    {
+      "row": 2815,
+      "detailId": "DF-PRD-000149",
+      "detailName": "任务关联需求反向查看"
+    }
+  ],
+  "clearedDuplicateRange": "2026年新增部分!A283:H288",
+  "finalRenderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/exact-anchor-final-renders"
+}

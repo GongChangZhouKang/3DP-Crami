@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "status": "implemented-and-verified",
+  "runtimeEvidence": {
+    "homeScreenshot": ".spec/reconstruction/visual-check/runtime-home-2048x1146.jpg",
+    "statisticsScreenshot": ".spec/reconstruction/visual-check/runtime-statistics-2048x1146.jpg",
+    "responsiveScreenshot": ".spec/reconstruction/visual-check/runtime-statistics-1440x900.jpg",
+    "validationReport": ".spec/reconstruction/visual-check/runtime-validation.json"
+  },
+  "items": [
+    {
+      "id": "REQ-014",
+      "requirement": "统计门户新增多维分布卡片且不改变数量口径",
+      "source": "张航本尊 2026-08-13 当轮说明",
+      "specEvidence": "v8/新增统计卡片",
+      "acceptance": "所属部门分布、优先级分布、需求来源构成三张卡片出现，均显示数量与占比并受上方筛选条件控制；顶部对象数量和既有需求类型数量保持不变"
+    },
+    {
+      "id": "REQ-015",
+      "requirement": "统计门户参考任务关闭率增加需求关闭率混合图",
+      "source": "用户提供任务关闭率截图 2026-08-13",
+      "specEvidence": "v8/需求关闭率",
+      "acceptance": "按期关闭、延期关闭、未关闭以堆叠柱显示，关闭率与按期关闭率以双折线显示；点击月份更新明细数值；Chrome 控制台 0 error / 0 warning"
+    },
+    {
+      "id": "REQ-019",
+      "requirement": "产品需求生命周期调整为新建、已受理、已实现",
+      "source": "IPD 需求 7795：http://ipd.hoteamsoft.com/story-view-7795-0--story.html#app=product（张航本尊 2026-08-17 指定）",
+      "specEvidence": "v19/产品需求生命周期调整",
+      "acceptance": "原未处理数据映射为新建，原已审批数据映射为已受理，已实现保持不变；首页筛选、列表状态、统计指标、生命周期环图和钻取条件均使用新口径，三类合计仍为产品需求总量"
+    },
+    {
+      "id": "REQ-020",
+      "requirement": "按四条页面批注调整指标分层、卡片顺序、详情入口和产品需求筛选维度",
+      "source": "张航本尊 2026-08-17 页面批注修改列表",
+      "specEvidence": "v21/批注布局与点击入口调整",
+      "acceptance": "全部需求纵跨两行，原始需求与产品需求指标分居两行；原始需求关联卡紧跟原始需求生命周期；编号为普通文本且名称可跳转；产品需求以生命周期为标签、以流程状态为下拉筛选"
+    },
+    {
+      "id": "REQ-021",
+      "requirement": "原始需求指标行补充已提交、已受理、已拒绝并移除新建原始需求",
+      "source": "张航本尊 2026-08-17 页面批注修改列表",
+      "specEvidence": "v22/原始需求状态指标调整",
+      "acceptance": "原始需求第一行保留总量与受理率，新增已提交 31、已受理 78、已拒绝 13，移除新建原始需求；三个新增指标钻取到原始需求库并携带对应生命周期条件"
+    }
+  ],
+  "v22Verification": {
+    "typecheck": "passed",
+    "requirementsBuild": "passed",
+    "makeReady": "passed",
+    "chromeRuntime": "2048×1146 第一行五项指标与数值通过，产品需求第二行不变，三个新增指标钻取条件通过，横向溢出为 0，0 error / 0 warning"
+  },
+  "v21Verification": {
+    "typecheck": "passed",
+    "requirementsBuild": "passed",
+    "makeReady": "passed",
+    "chromeRuntime": "首页名称跳转、生命周期标签和流程状态下拉通过；统计页指标两行与卡片顺序通过；2048×1146 横向溢出为 0；0 error / 0 warning"
+  },
+  "v8Verification": {
+    "typecheck": "passed",
+    "requirementsBuild": "passed",
+    "makeReady": "passed",
+    "chromeRuntime": "需求关闭率、多维分布卡片可见；0 error / 0 warning"
+  },
+  "legacyItems": [
+    {
+      "id": "REQ-001",
+      "requirement": "首页新增单一需求待办组合卡",
+      "source": "用户沟通记录与已选首页方案",
+      "specEvidence": "home-requirement-work-card",
+      "acceptance": "首页第一屏出现需求待办卡，原始需求与产品需求在同卡内通过对象类型区分"
+    },
+    {
+      "id": "REQ-002",
+      "requirement": "用户进入首页即可看到需要处理的需求工作",
+      "source": "用户沟通记录",
+      "specEvidence": "首页固定画布 y=505 的需求待办区",
+      "acceptance": "2550×1435、1920×1080 视口无需纵向滚动即可看见标题、四项待办指标和首批列表"
+    },
+    {
+      "id": "REQ-003",
+      "requirement": "首页覆盖待我评审、待我提交、待转产品需求、待发起流程",
+      "source": "当前需求状态与目标方案",
+      "specEvidence": "home-requirement-work-card/requirement-kpis",
+      "acceptance": "四项指标均可点击并过滤列表，数字与列表匹配"
+    },
+    {
+      "id": "REQ-004",
+      "requirement": "首页支持待我处理、我创建的、我接收的三个视角",
+      "source": "已确认首页方案",
+      "specEvidence": "home-requirement-work-card/card-tabs",
+      "acceptance": "标签切换更新选中态和列表，其他首页卡片不重置"
+    },
+    {
+      "id": "REQ-005",
+      "requirement": "统计门户新增全部需求对象入口",
+      "source": "用户沟通记录",
+      "specEvidence": "stats-object-cards",
+      "acceptance": "顶部第八张对象卡为全部需求，选中后展示需求看板"
+    },
+    {
+      "id": "REQ-006",
+      "requirement": "企业视角查看全部需求总体分布",
+      "source": "用户沟通记录",
+      "specEvidence": "stats-requirement-kpis",
+      "acceptance": "展示全部需求、原始需求、产品需求、受理率、已发布和已实现六项指标"
+    },
+    {
+      "id": "REQ-007",
+      "requirement": "原始需求按受理状态统计",
+      "source": "原始需求库与我的原始需求当前实现",
+      "specEvidence": "stats-raw-status-chart",
+      "acceptance": "仅显示新建、已提交、已受理、已拒绝，合计等于原始需求总量"
+    },
+    {
+      "id": "REQ-008",
+      "requirement": "产品需求按流程状态统计",
+      "source": "产品需求库与我的产品需求当前实现",
+      "specEvidence": "stats-product-flow-chart",
+      "acceptance": "仅显示新建、流程中、已发布，合计等于产品需求总量"
+    },
+    {
+      "id": "REQ-009",
+      "requirement": "产品需求按生命周期统计",
+      "source": "IPD 需求 7795：http://ipd.hoteamsoft.com/story-view-7795-0--story.html#app=product（张航本尊 2026-08-17 指定）",
+      "specEvidence": "stats-product-lifecycle-chart",
+      "acceptance": "新建、已受理、已实现独立于流程状态展示；原未处理映射为新建，原已审批映射为已受理，合计等于产品需求总量"
+    },
+    {
+      "id": "REQ-010",
+      "requirement": "需求看板支持分类、月度趋势和产品线明细",
+      "source": "已确认统计方案",
+      "specEvidence": "stats-category-chart/stats-trend-table",
+      "acceptance": "分类条形图、双序列趋势图和产品线表格受同一筛选条件驱动"
+    },
+    {
+      "id": "REQ-011",
+      "requirement": "需求图表可以钻取到既有需求页面",
+      "source": "全量菜单工作簿与产品数据管理库页面",
+      "specEvidence": ".spec/menu-scope.json",
+      "acceptance": "原始需求指向我的原始需求/原始需求库，产品需求指向我的产品需求/产品需求库，并显示携带条件"
+    },
+    {
+      "id": "REQ-012",
+      "requirement": "视觉复刻现有系统并参考更新后的原型基座",
+      "source": "用户截图、3DP 原型基座、3dplaza-design-system",
+      "specEvidence": ".spec/reconstruction/*.json",
+      "acceptance": "壳层、卡片、密度和颜色与规格稿一致，状态不只依赖颜色，1440px 以上无页面级横向溢出"
+    },
+    {
+      "id": "REQ-013",
+      "requirement": "本期只生成首页和统计门户两个核心页面，首页不占用独立导航",
+      "source": "用户已选原型范围",
+      "specEvidence": "#page=home/#page=statistics",
+      "acceptance": "首页固定为第一个工作台页签并由原型标题进入；Make 页面目录与产品侧栏只暴露统计门户导航，需求库页面作为钻取目标而不重复实现"
+    }
+  ]
+}

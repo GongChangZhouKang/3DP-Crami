@@ -1,0 +1,326 @@
+[
+  {
+    "row": 457,
+    "id": "DF-BL-000457",
+    "path": "流程管理 > 设计器 > 用户任务节点 > 表单权限",
+    "description": "表单操作项权限配置，如新增、删除",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 606,
+    "id": "DF-BL-000606",
+    "path": "流程管理 > 流程运行 > 流程任务处理 > 流程评论",
+    "description": "流程评论，支持富文本评论，附件增加，支持编辑、删除（撤回）",
+    "sourceStatus": "未规划",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 847,
+    "id": "DF-BL-000847",
+    "path": "文件服务 > 轻量化 > 转换 > 转换服务管理：命令运行列表",
+    "description": "查看转化命令运行状态，转换日志，重试命令，删除转换任务",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1392,
+    "id": "DF-BL-001392",
+    "path": "我的项目 > 项目对象查看器 > 文件夹 > 项目关联对象管理",
+    "description": "1、在输入物/交付物/参考对象下能够新建项目文件夹（多层级）、新建一般图档、新建CAD图档、新建零组件、新建工艺卡片、新建多个图文档、添加对象、下载图文档、移除、删除、上移下移、复制、粘贴引用、发起流程、批量上传、批量下载\n2、在项目任务对象的输入物/交付物/参考对象下关联的对象会自动到对应的节点中。\n",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1426,
+    "id": "DF-BL-001426",
+    "path": "项目模板 > 项目计划模板编制 > 任务维护 > 任务维护",
+    "description": "支持插入任务行、编辑任务名称、删除任务、任务层级调整、复制任务、剪切任务、粘贴任务、撤销编辑内容、恢复编辑内容\n在列表中，支持任务的拖拽。支持Ctrl+C、Ctrl+V快捷操作。\n支持查找替换\n支持任务筛选",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1427,
+    "id": "DF-BL-001427",
+    "path": "项目模板 > 项目计划模板编制 > 任务关系维护 > 任务关系维护",
+    "description": "支持F-S、F-F、S-S、S-F四种任务关系的维护。在wbs界面中，默认F-S任务关系维护，在前置任务列中填写任务的行号即可。维护好任务关系后，可根据任务的开始时间和结束时间自动计算关联任务的开始时间/结束时间。\n支持通过任务链接的方式快速设置多个任务的前后置关系（F-S），支持通过取消链接的方式取消多个任务的前后置关系。",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1448,
+    "id": "DF-BL-001448",
+    "path": "项目计划管理 > 项目计划维护 > 项目计划-wbs编制 > 任务维护",
+    "description": "支持插入任务行、编辑任务名称、删除任务、任务层级调整、复制任务、剪切任务、粘贴任务、撤销编辑内容、恢复编辑内容\n在列表中，支持任务的拖拽复制。支持Ctrl+C、Ctrl+V快捷操作。\nwbs界面中，支持调用项目计划模板、任务模板快速编制任务\n支持查找替换\n支持任务筛选",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1449,
+    "id": "DF-BL-001449",
+    "path": "项目计划管理 > 项目计划维护 > 项目计划-wbs编制 > 任务关系维护",
+    "description": "支持F-S、F-F、S-S、S-F四种任务关系的维护。在wbs界面中，默认F-S任务关系维护，在前置任务列中填写任务的行号即可。维护好任务关系后，可根据任务的开始时间和结束时间自动计算关联任务的开始时间/结束时间。\n支持通过任务链接的方式快速设置多个任务的前后置关系（F-S），支持通过取消链接的方式取消多个任务的前后置关系。",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1502,
+    "id": "DF-BL-001502",
+    "path": "项目会议 > 项目会议对象查看器 > 会议纪要 > 决议实施",
+    "description": "在会议纪要页签中有会议纪要和决议实施两个区域，在决议实施区域，能够新建任务、下发任务（在任务管理中也有新建的任务）。在决议实施区域支持任务状态、任务完成百分比、任务开始时间、任务结束时间、任务工期等的查看",
+    "sourceStatus": "未规划",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1519,
+    "id": "DF-BL-001519",
+    "path": "任务模板管理 > 项目任务模板管理 > 项目任务模板管理 > 模板自定义分类",
+    "description": "支持新建、编辑、删除模板分类",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1520,
+    "id": "DF-BL-001520",
+    "path": "任务模板管理 > 项目任务模板管理 > 项目任务模板管理 > 项目任务模板管理",
+    "description": "在模板分类下新建、编辑、删除项目任务模板，定义项目任务模板的名称、详细描述、计划工期、计划工时、执行者、关注者。新建项目任务时可调用模板。",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1522,
+    "id": "DF-BL-001522",
+    "path": "任务模板管理 > 其他类型任务模板管理 > 其他类型任务模板管理 > 临时任务模板管理",
+    "description": "在临时任务节点下支持新建、编辑、删除临时任务模板，定义临时任务模板的名称、优先级、详细描述、计划工期、计划工时、执行者、关注者。新建临时任务时可调用模板。",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1523,
+    "id": "DF-BL-001523",
+    "path": "任务模板管理 > 其他类型任务模板管理 > 其他类型任务模板管理 > 问题任务模板管理",
+    "description": "在问题任务节点下支持新建、编辑、删除问题任务模板，定义问题任务模板的名称、优先级、详细描述、计划工期、计划工时、执行者、关注者。新建问题任务时可调用模板。",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1525,
+    "id": "DF-BL-001525",
+    "path": "任务模板管理 > 任务模板对象查看器 > 文件夹 > 参考物管理",
+    "description": "参考物类型包括零组件、图文档、工艺卡片、工艺过程，支持对其新建、添加、删除、移除、复制粘贴，支持批量上传、BOM管理、图文档浏览",
+    "sourceStatus": "部分实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1526,
+    "id": "DF-BL-001526",
+    "path": "任务模板管理 > 任务模板对象查看器 > 文件夹 > 输入物管理",
+    "description": "输入物类型包括零组件、图文档、工艺卡片、工艺过程，支持对其新建、添加、删除、移除、复制粘贴、修订，支持BOM管理",
+    "sourceStatus": "部分实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1534,
+    "id": "DF-BL-001534",
+    "path": "任务管理（研发设计、研发工艺） > 待办任务 > 待下发 > 新建任务",
+    "description": "1、定义是否使用任务模板、任务名称、编号、执行人、关注人、参与人、优先级、计划开始日期、计划完成日期、计划工时、详细描述等\n2、新建后的任务状态为新建",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1535,
+    "id": "DF-BL-001535",
+    "path": "任务管理（研发设计、研发工艺） > 待办任务 > 待下发 > 编辑/批量编辑任务",
+    "description": "支持修改任务名称、执行人、关注人、参与人、优先级、计划开始日期、计划完成日期、计划工时、详细描述等",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1536,
+    "id": "DF-BL-001536",
+    "path": "任务管理（研发设计、研发工艺） > 待办任务 > 待下发 > 下发任务",
+    "description": "1、支持将新建状态的非项目类型任务下发至执行人（执行人我的任务-我收到的任务列表中显示），对执行人浏览、编辑、修订授权\n2、下发后的项目类任务状态转为待接收",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1537,
+    "id": "DF-BL-001537",
+    "path": "任务管理（研发设计、研发工艺） > 待办任务 > 待下发 > 取消任务",
+    "description": "1、支持对符合取消条件的任务取消\n2、任务状态转为已取消，从我创建的任务列表中移除，在已结束的任务列表中添加",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1538,
+    "id": "DF-BL-001538",
+    "path": "任务管理（研发设计、研发工艺） > 待办任务 > 待下发 > 删除任务",
+    "description": "支持对符合删除条件的任务删除",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1552,
+    "id": "DF-BL-001552",
+    "path": "任务管理（研发设计、研发工艺） > 下发的任务 > 新建任务 > 新建任务",
+    "description": "1、定义是否使用任务模板、任务名称、编号、执行人、关注人、参与人、优先级、计划开始日期、计划完成日期、计划工时、详细描述等\n2、新建后的任务状态为新建",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1553,
+    "id": "DF-BL-001553",
+    "path": "任务管理（研发设计、研发工艺） > 下发的任务 > 取消任务 > 取消任务",
+    "description": "1、支持对符合取消条件的任务取消\n2、任务状态转为已取消，从我创建的任务列表中移除，在已结束的任务列表中添加",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1554,
+    "id": "DF-BL-001554",
+    "path": "任务管理（研发设计、研发工艺） > 下发的任务 > 任务提醒 > 任务提醒",
+    "description": "支持对任务执行人发送任务提醒",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1560,
+    "id": "DF-BL-001560",
+    "path": "任务管理（研发设计、研发工艺） > 任务对象查看器 > 文件夹 > 参考资料管理",
+    "description": "参考资料类型包括零组件、图文档，支持对其新建、添加、删除、移除、复制粘贴，支持批量上传、BOM管理、图文档浏览",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1561,
+    "id": "DF-BL-001561",
+    "path": "任务管理（研发设计、研发工艺） > 任务对象查看器 > 文件夹 > 输入物管理",
+    "description": "输入物类型包括零组件、图文档，支持对其新建、添加、删除、移除、复制粘贴、修订，支持批量上传、BOM管理、图文档浏览",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1562,
+    "id": "DF-BL-001562",
+    "path": "任务管理（研发设计、研发工艺） > 任务对象查看器 > 文件夹 > 交付物管理",
+    "description": "交付物类型包括零组件、图文档，支持对其新建、添加、删除、移除、复制粘贴、修订，支持批量上传、BOM管理、图文档浏览",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 1563,
+    "id": "DF-BL-001563",
+    "path": "任务管理（研发设计、研发工艺） > 任务对象查看器 > 文件夹 > 交付物管理",
+    "description": "交付物类型包括零组件、图文档，支持对其新建、添加、删除、移除、复制粘贴、修订（仅项目任务对象查看器支持）、批量授权、对象授权、发起流程、转交所有权，支持批量上传、BOM管理、图文档浏览",
+    "sourceStatus": "部分实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2035,
+    "id": "DF-BL-002035",
+    "path": "变更管理 > 变更通知 > 变更通知管理列表 > 变更通知管理列表",
+    "description": "提供问题通知的管理功能，支持对问题通知新建、编辑、删除、复制、对象授权、发起流程、任务分配完整性检查、生成表单、收藏操作。",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2243,
+    "id": "DF-BL-002243",
+    "path": "典型工艺过程管理 > 典型工艺过程管理 > 典型工艺过程对象查看器_右侧页签 > 材料定额",
+    "description": "通过新建、新建临时任务、通过资源库添加、编辑、发起流程、修订、删除等维护",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2246,
+    "id": "DF-BL-002246",
+    "path": "典型工艺过程管理 > 典型工艺过程管理 > 典型工艺过程对象查看器_右侧页签 > 质量策划",
+    "description": "通过新建临时任务、新建、通过资源库添加、发起流程、修订、公式计算、删除、刷新等维护",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2247,
+    "id": "DF-BL-002247",
+    "path": "典型工艺过程管理 > 典型工艺过程管理 > 典型工艺过程对象查看器_右侧页签 > 数控工艺",
+    "description": "通过新建、新建临时任务、添加、移除、删除、检出、撤销检出、发起流程、刷新等维护",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2272,
+    "id": "DF-BL-002272",
+    "path": "工艺过程管理 > 工艺过程列表 > 工艺过程列表功能 > 关联任务",
+    "description": "选中一条工艺过程，点击关联任务，弹出关联任务页面，选择任务，点击确定进行关联，点击取消关闭窗口",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2307,
+    "id": "DF-BL-002307",
+    "path": "工艺过程管理 > 工艺过程列表 > 工艺过程对象查看器_右侧页签 > 材料定额",
+    "description": "通过新建、新建临时任务、通过资源库添加、编辑、发起流程、修订、删除等维护",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2310,
+    "id": "DF-BL-002310",
+    "path": "工艺过程管理 > 工艺过程列表 > 工艺过程对象查看器_右侧页签 > 质量策划",
+    "description": "通过新建临时任务、新建、通过资源库添加、发起流程、修订、公式计算、删除、刷新等维护",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2311,
+    "id": "DF-BL-002311",
+    "path": "工艺过程管理 > 工艺过程列表 > 工艺过程对象查看器_右侧页签 > 数控工艺",
+    "description": "通过新建、新建临时任务、添加、移除、删除、检出、撤销检出、发起流程、刷新等维护",
+    "sourceStatus": "已实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  },
+  {
+    "row": 2747,
+    "id": "DF-BL-002747",
+    "path": "供应商设计协同 > 供应商设计协同 > 供应商设计协同 > 供应商设计协同",
+    "description": "可按照任务的方式，管理供应商设计任务，包括任务的下发、任务交付物上传和审批、任务的进度提报和审批等的管理",
+    "sourceStatus": "未实现",
+    "indexedInAtomicLibrary": false,
+    "atomicMappingCount": 0
+  }
+]

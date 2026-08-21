@@ -1,0 +1,263 @@
+{
+  "valid": true,
+  "sourcePath": "E:/需求规划/20260830/云PLM原子功能.xlsx",
+  "sourceHash": "8F190ACB3D020FDDFAF4C6F9DB0CF1B782CC1CCD3AD2AE07EA734F060CBBA486",
+  "unresolved": [
+    {
+      "atomId": "AF-TPL-000001",
+      "atomName": "查看项目文件夹模板列表",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 83,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000002",
+      "atomName": "导入项目文件夹模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 84,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000003",
+      "atomName": "导出项目文件夹模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 85,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000004",
+      "atomName": "重命名项目文件夹模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 86,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000005",
+      "atomName": "启用项目文件夹模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 87,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000006",
+      "atomName": "停用项目文件夹模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 88,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000007",
+      "atomName": "将项目文件夹结构另存为模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 89,
+      "candidateIds": [
+        "DF-NAV-000066"
+      ],
+      "candidateNames": [
+        "通用配置 > 模板管理"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000008",
+      "atomName": "创建项目文件夹模板默认节点",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 90,
+      "candidateIds": [
+        "DF-BL-001419"
+      ],
+      "candidateNames": [
+        "项目模板 > 项目文件 > 项目文件夹模板 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000009",
+      "atomName": "禁止修改项目文件夹模板默认节点",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 91,
+      "candidateIds": [
+        "DF-BL-001419"
+      ],
+      "candidateNames": [
+        "项目模板 > 项目文件 > 项目文件夹模板 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000010",
+      "atomName": "仅在项目根文件夹提供根据模板新建",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 92,
+      "candidateIds": [
+        "DF-BL-001390"
+      ],
+      "candidateNames": [
+        "我的项目 > 项目对象查看器 > 文件夹 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000011",
+      "atomName": "按项目已选模板或项目类型展示文件夹模板",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 93,
+      "candidateIds": [
+        "DF-BL-001420"
+      ],
+      "candidateNames": [
+        "项目模板 > 项目模板分类 > 项目模板分类 > 项目模板分类"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000012",
+      "atomName": "选择一个或多个模板文件夹",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 94,
+      "candidateIds": [
+        "DF-BL-001419"
+      ],
+      "candidateNames": [
+        "项目模板 > 项目文件 > 项目文件夹模板 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000013",
+      "atomName": "选择父文件夹时自动包含全部子文件夹",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 95,
+      "candidateIds": [
+        "DF-BL-001419"
+      ],
+      "candidateNames": [
+        "项目模板 > 项目文件 > 项目文件夹模板 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000014",
+      "atomName": "选择子文件夹时自动包含全部上级文件夹",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 96,
+      "candidateIds": [
+        "DF-BL-001419"
+      ],
+      "candidateNames": [
+        "项目模板 > 项目文件 > 项目文件夹模板 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000015",
+      "atomName": "在选定项目节点下实例化模板文件夹层级",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 97,
+      "candidateIds": [
+        "DF-BL-001390"
+      ],
+      "candidateNames": [
+        "我的项目 > 项目对象查看器 > 文件夹 > 项目文件夹模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000020",
+      "atomName": "配置图文档类型模型支持模板创建",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 102,
+      "candidateIds": [
+        "DF-BL-001746"
+      ],
+      "candidateNames": [
+        "图文档模板 > 图文档模板 > 图文档模板 > 图文档模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000021",
+      "atomName": "选择通过模板创建图文档",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 103,
+      "candidateIds": [
+        "DF-BL-001749"
+      ],
+      "candidateNames": [
+        "图文档管理 > 图文档上传 > 图文档上传 > 根据模板创建图文档"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    },
+    {
+      "atomId": "AF-TPL-000023",
+      "atomName": "按当前图文档类型筛选模板分类",
+      "moduleId": "MOD-TPL",
+      "sheetRow": 104,
+      "candidateIds": [
+        "DF-BL-001746"
+      ],
+      "candidateNames": [
+        "图文档模板 > 图文档模板 > 图文档模板 > 图文档模板"
+      ],
+      "currentMappingStatus": "部分对应",
+      "reason": "确认候选上位细分功能是否足以承载；不足时再新增细分功能"
+    }
+  ],
+  "countsByModule": {
+    "MOD-TPL": 18
+  },
+  "styleInspection": "{\"kind\":\"computedStyle\",\"sheet\":\"映射待确认\",\"for\":\"A1\",\"style\":{\"fill\":{\"type\":3,\"color\":{\"type\":1,\"value\":\"2F6BFF\"},\"gradientStops\":[],\"pattern\":{\"patternType\":2},\"pictureEffects\":[]},\"font\":{\"bold\":true,\"fontSize\":11,\"typeface\":\"等线\",\"fill\":{\"type\":0,\"color\":{\"type\":1,\"value\":\"FFFFFF\"},\"gradientStops\":[],\"pictureEffects\":[]}},\"border\":{\"top\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"bottom\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"left\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"right\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}}},\"wrapText\":true,\"horizontalAlignment\":\"center\",\"styleId\":1}}\n{\"kind\":\"computedStyle\",\"sheet\":\"映射待确认\",\"for\":\"B1\",\"style\":{\"fill\":{\"type\":3,\"color\":{\"type\":1,\"value\":\"2F6BFF\"},\"gradientStops\":[],\"pattern\":{\"patternType\":2},\"pictureEffects\":[]},\"font\":{\"bold\":true,\"fontSize\":11,\"typeface\":\"等线\",\"fill\":{\"type\":0,\"color\":{\"type\":1,\"value\":\"FFFFFF\"},\"gradientStops\":[],\"pictureEffects\":[]}},\"border\":{\"top\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"bottom\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"left\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"right\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}}},\"wrapText\":true,\"horizontalAlignment\":\"center\",\"styleId\":1}}\n{\"kind\":\"computedStyle\",\"sheet\":\"映射待确认\",\"for\":\"C1\",\"style\":{\"fill\":{\"type\":3,\"color\":{\"type\":1,\"value\":\"2F6BFF\"},\"gradientStops\":[],\"pattern\":{\"patternType\":2},\"pictureEffects\":[]},\"font\":{\"bold\":true,\"fontSize\":11,\"typeface\":\"等线\",\"fill\":{\"type\":0,\"color\":{\"type\":1,\"value\":\"FFFFFF\"},\"gradientStops\":[],\"pictureEffects\":[]}},\"border\":{\"top\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"bottom\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"left\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"right\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}}},\"wrapText\":true,\"horizontalAlignment\":\"center\",\"styleId\":1}}\n{\"kind\":\"computedStyle\",\"sheet\":\"映射待确认\",\"for\":\"D1\",\"style\":{\"fill\":{\"type\":3,\"color\":{\"type\":1,\"value\":\"2F6BFF\"},\"gradientStops\":[],\"pattern\":{\"patternType\":2},\"pictureEffects\":[]},\"font\":{\"bold\":true,\"fontSize\":11,\"typeface\":\"等线\",\"fill\":{\"type\":0,\"color\":{\"type\":1,\"value\":\"FFFFFF\"},\"gradientStops\":[],\"pictureEffects\":[]}},\"border\":{\"top\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"bottom\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"left\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"right\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}}},\"wrapText\":true,\"horizontalAlignment\":\"center\",\"styleId\":1}}\n{\"kind\":\"computedStyle\",\"sheet\":\"映射待确认\",\"for\":\"E1\",\"style\":{\"fill\":{\"type\":3,\"color\":{\"type\":1,\"value\":\"2F6BFF\"},\"gradientStops\":[],\"pattern\":{\"patternType\":2},\"pictureEffects\":[]},\"font\":{\"bold\":true,\"fontSize\":11,\"typeface\":\"等线\",\"fill\":{\"type\":0,\"color\":{\"type\":1,\"value\":\"FFFFFF\"},\"gradientStops\":[],\"pictureEffects\":[]}},\"border\":{\"top\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"bottom\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"left\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}},\"right\":{\"style\":\"thin\",\"color\":{\"type\":1,\"value\":\"B8C5E5\"}}},\"wrapText\":true,\"horizontalAlignment\":\"center\",\"styleId\":1}}\n{\"kind\":\"notice\",\"message\":\"Truncated: omitted 59 lines. Increase maxChars, narrow range, or use tableMaxRows/tableMaxCols/tableMaxCellChars.\"}"
+}

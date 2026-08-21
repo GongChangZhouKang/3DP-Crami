@@ -1,0 +1,1159 @@
+[
+  {
+    "excelRow": 1,
+    "row": [
+      "序号",
+      "模块（2级）",
+      "细分功能（3级）",
+      null,
+      null,
+      "细分模块介绍",
+      "状态",
+      "备注"
+    ]
+  },
+  {
+    "excelRow": 20,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "导入",
+      "点击导入，打开导入弹出框，可按模板导入型谱结构树",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 21,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "导出",
+      "选择需导出的产品型谱节点，点击导出，可按模板导出型谱结构树",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 42,
+    "row": [
+      65,
+      "结构化需求",
+      "原始需求",
+      "原始需求列表",
+      "原始需求列表",
+      "原始需求列表：全部、我创建的、我负责的",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 44,
+    "row": [
+      null,
+      null,
+      null,
+      "原始需求操作",
+      "原始需求操作",
+      "原始需求新建",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 45,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求批量新建",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 46,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求编辑",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 47,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求删除",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 48,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求导入导出",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 49,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求提交、撤回、评审、关闭",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 50,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求转产品需求",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 51,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象授权",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 52,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求所有权转移",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 53,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 54,
+    "row": [
+      null,
+      null,
+      null,
+      "原始需求对象查看器",
+      "原始需求对象查看器",
+      "原始需求对象查看器-详情",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 55,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-文档",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 56,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-附件",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 57,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-关联需求",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 58,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-相关对象",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 59,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-历史，版本管理",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 60,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-权限",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 61,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "原始需求对象查看器-日志",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 62,
+    "row": [
+      null,
+      null,
+      null,
+      "工作台卡片",
+      "工作台卡片",
+      "原始需求工作台卡片",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 63,
+    "row": [
+      null,
+      null,
+      null,
+      "查询添加",
+      "查询添加",
+      "原始需求查询添加弹窗",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 64,
+    "row": [
+      null,
+      null,
+      "产品需求",
+      "产品需求分组",
+      "产品需求分组",
+      "需求分组新建、编辑、删除",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 65,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "需求分组对象查看器",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 67,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "需求分组管理员、团队配置",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 68,
+    "row": [
+      null,
+      null,
+      null,
+      "产品需求文件夹",
+      "产品需求文件夹",
+      "需求文件夹新建、编辑、删除",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 69,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "需求文件夹对象查看器",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 70,
+    "row": [
+      null,
+      null,
+      null,
+      "产品需求列表",
+      "产品需求列表",
+      "基于产品需求结构层级关系设置，搭建需求层级结构",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 73,
+    "row": [
+      null,
+      null,
+      null,
+      "产品需求操作",
+      "产品需求操作",
+      "产品需求新建",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 74,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求批量新建",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 75,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求execl导入",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 76,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 77,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 78,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求编辑",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 79,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求检入、检出、撤销检出",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 80,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求修订",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 81,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求发起流程",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 82,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求新建下级、添加下级、修改上级",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 83,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求另存为",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 84,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求移动",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 85,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象授权",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 86,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求所有权转移",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 87,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求派生",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 88,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求关注",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 89,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求评论",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 90,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求归档",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 91,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求删除",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 92,
+    "row": [
+      null,
+      null,
+      null,
+      "产品需求对象查看器",
+      "产品需求对象查看器",
+      "产品需求对象查看器-详情",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 93,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-结构，列表模式",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 94,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-结构，内容模式",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 95,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-结构，拖动排序",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 96,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-参数",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 97,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-文档",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 98,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-附件",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 99,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-关联需求",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 100,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-相关对象",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 101,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-测试",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 102,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-变更",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 103,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-历史",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 104,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-追溯",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 105,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "产品需求对象查看器-流程",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 106,
+    "row": [
+      null,
+      null,
+      null,
+      "工作台卡片",
+      "工作台卡片",
+      "产品需求工作台卡片",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 107,
+    "row": [
+      null,
+      null,
+      null,
+      "查询添加",
+      "查询添加",
+      "产品需求查询添加弹窗",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 108,
+    "row": [
+      null,
+      null,
+      "关联对象",
+      "关联对象对象查看器",
+      "关联对象对象查看器",
+      "关联需求页签",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 109,
+    "row": [
+      null,
+      null,
+      "描述组件",
+      "全选",
+      "全选",
+      "选择需求或注释中的所有文本。",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 140,
+    "row": [
+      null,
+      null,
+      "需求配置",
+      "业务定制",
+      "业务定制",
+      "需求子模型扩展",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 141,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "需求模型属性扩展、视图配置、对象查看器页签配置",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 142,
+    "row": [
+      null,
+      null,
+      null,
+      "需求结构",
+      "需求结构",
+      "需求上下级层级结构配置",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 143,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "需求支持自身类型构建上下级",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 144,
+    "row": [
+      null,
+      null,
+      null,
+      "需求相关插件",
+      "需求相关插件",
+      "流程审批人插件：需求负责人",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 145,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "流程事件插件：结构化需求状态修改",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 146,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "数据权限插件：需求负责人",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 147,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "数据权限插件：需求分组管理员、需求分组成员",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 158,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "新建分类",
+      "选择分组/抽象类右键新建分类，维护属性信息、分类类型抽象类/存储类，维护是否可裁剪",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 160,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "编辑分类",
+      "选择分类右键编辑分类",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 162,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "分类对象查看器（抽象类）",
+      "抽象类展示详情、下级列表和属性列表",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 163,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "分类对象查看器（存储类）",
+      "存储类展示详情、属性列表（支持继承抽象类属性和新增添加特性）和评审实例",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 164,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "分类对象查看器-下级列表",
+      "新建分类、编辑分类、删除分类、按照名称编号查询分类和导出",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 165,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "分类对象查看器-评审实例",
+      "新建评审要素、编辑评审要素、删除评审要素",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 176,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "任务对象查看器-评审要素",
+      "显示评审分类和评审要素以及评审结果",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 177,
+    "row": [
+      null,
+      null,
+      "项目",
+      "模板管理",
+      "项目计划模板",
+      "项目计划模板中增加评审任务、阶段任务，支持维护评审分类和评审要素",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 178,
+    "row": [
+      null,
+      null,
+      null,
+      "项目计划",
+      "项目计划",
+      "项目计划中增加评审任务、阶段任务，支持通过模板带入任务类型、评审分类和评审要素，并支持定义评审对象",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 186,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "评审要素",
+      "显示评审分类和评审要素以及评审结果",
+      "已实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 196,
+    "row": [
+      null,
+      null,
+      "评审库",
+      null,
+      null,
+      "按照评审类型进行系统内评审活动的分类展示",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 200,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      "全部评审活动分类",
+      "全部评审活动展示系统内目前已开展的评审活动数量，细分为正常数量（当前时间<计划结束时间）、延期数量(当前时间>计划结束时间)、提前完成数量（计划结束时间>实际结束时间）、正常完成（计划结束时间=实际结束时间按照天）、延期完成（计划时间<实际结束时间），所有的都可穿透显示统计的具体数据条目",
+      "部分实现",
+      "数据穿透还未实现"
+    ]
+  },
+  {
+    "excelRow": 267,
+    "row": [
+      null,
+      null,
+      null,
+      "对象查看器",
+      "对象查看器",
+      "基于现有型谱产品节点对象查看器，增加原始需求页签",
+      "未实现",
+      null
+    ]
+  },
+  {
+    "excelRow": 268,
+    "row": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      "基于现有型谱产品节点对象查看器，增加产品包需求页签",
+      "未实现",
+      null
+    ]
+  }
+]

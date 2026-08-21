@@ -1,0 +1,27 @@
+{
+  "name": "@3dplaza/vue-showroom",
+  "version": "2.2.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 51721 --strictPort",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "vite build",
+    "build:embed": "vite build --mode embed",
+    "build:requirements": "vite build --mode requirements-embed",
+    "preview": "vite preview --host 0.0.0.0 --port 41721"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "7.0.1",
+    "ant-design-vue": "4.2.6",
+    "echarts": "6.1.0",
+    "vue": "3.5.40",
+    "vue-router": "4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.0.8",
+    "typescript": "5.9.3",
+    "vite": "8.2.0",
+    "vue-tsc": "3.3.9"
+  }
+}

@@ -1,0 +1,5 @@
+﻿onlyBuiltDependencies:
+  - esbuild
+  - core-js
+  - vue-demi
+  - vue-global-config

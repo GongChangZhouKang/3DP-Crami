@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  font-family: SourceHanSansSC, "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  color: #444444;
+  background: #edeff2;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { min-width: 0; min-height: 100%; margin: 0; }
+.vue-foundation-mount { min-width: 0; min-height: 100vh; }
+.vue-foundation-mount[data-mount-error]::before {
+  display: block;
+  margin: 24px;
+  padding: 16px;
+  border: 1px solid #e63039;
+  color: #e63039;
+  background: #fff;
+  content: "Vue 原型基座资源加载失败：" attr(data-mount-error);
+}

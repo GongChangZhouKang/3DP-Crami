@@ -1,0 +1,165 @@
+{
+  "schema": "3dp-module-baseline-work-package",
+  "schemaVersion": "2.0.0",
+  "snapshot": {
+    "product": "3DP",
+    "version": "830",
+    "module": "<module>",
+    "owner": "<owner>",
+    "snapshotDate": "2026-08-04",
+    "status": "draft"
+  },
+  "policy": {
+    "menuIdAuthority": "current-menu-baseline-only",
+    "legacyMappingUse": "semantic-evidence-only",
+    "implementationStatusDoesNotImplyMenu": true,
+    "menuExistenceDoesNotImplyImplementation": true,
+    "genericControlsAreBaselineOnlyByDefault": true
+  },
+  "sourceRegister": [
+    {
+      "id": "SRC-BASELINE-001",
+      "type": "PLM 产品包 / 功能基线",
+      "title": "<baseline-workbook>",
+      "version": "<version-or-date>",
+      "location": "<workspace-path-or-link>",
+      "factLayer": "当前版本范围 / 来源自报状态",
+      "authority": "模块边界和能力抽象来源；状态不替代 UAT",
+      "limitations": "<known-limitations>"
+    },
+    {
+      "id": "SRC-PRD-001",
+      "type": "当前适用 PRD",
+      "title": "<prd-title>",
+      "version": "<prd-version>",
+      "location": "<workspace-path-or-link>",
+      "factLayer": "需求语义",
+      "authority": "原子功能与验收语义来源",
+      "limitations": "不能单独证明当前实现"
+    },
+    {
+      "id": "SRC-MENU-001",
+      "type": "当前菜单基线",
+      "title": "<current-menu-baseline>",
+      "version": "2026-08-04",
+      "location": "<workspace-path-or-link>",
+      "factLayer": "当前菜单口径",
+      "authority": "当前菜单 ID 与层级的权威来源",
+      "limitations": "历史映射只能提供语义证据"
+    }
+  ],
+  "productPackageBaseline": [
+    {
+      "moduleCategoryId": 1,
+      "moduleCategory": "<module-category>",
+      "functionModuleId": 1,
+      "functionModule": "<function-module>",
+      "in830Scope": true,
+      "owner": "<owner>"
+    }
+  ],
+  "functionBaseline": [
+    {
+      "id": "FB-01",
+      "functionModuleId": 1,
+      "module": "<function-module>",
+      "capability": "<stable-capability>",
+      "atomicPrefix": "MOD",
+      "sourceId": "SRC-BASELINE-001",
+      "sourceRange": "<sheet>!A1:K1",
+      "sourceRows": [1],
+      "atomicFeatureIds": ["MOD-001"]
+    }
+  ],
+  "atomicFeatures": [
+    {
+      "id": "MOD-001",
+      "category": "<function-module>",
+      "area": "<capability-area>",
+      "feature": "<atomic-feature>",
+      "prdRequirement": "<requirement>",
+      "prdSource": "SRC-PRD-001; <section>",
+      "prdDocumentUrl": "<url>",
+      "status": "待核对",
+      "actualResult": "",
+      "currentEntry": "",
+      "evidencePosition": "",
+      "verifiedAt": "2026-08-04",
+      "verifier": "<verifier>",
+      "functionBaselineIds": ["FB-01"],
+      "menuDisposition": {
+        "disposition": "specific-menu",
+        "note": "<why this disposition applies>"
+      },
+      "menuRelations": [
+        {
+          "featureId": "MOD-001",
+          "menuId": 1,
+          "relationType": "direct-action",
+          "primary": true,
+          "status": "candidate",
+          "source": "legacy-semantic-rebase",
+          "note": "<evidence and remaining confirmation>"
+        }
+      ]
+    }
+  ],
+  "menuBaseline": [
+    {
+      "id": 1,
+      "business": "<business>",
+      "level1": "<level1>",
+      "level2": "<level2>",
+      "level3": "",
+      "level4": "",
+      "operation": "<operation>",
+      "source": "<human-readable-source>",
+      "sourceId": "SRC-MENU-001",
+      "syncDate": "2026-08-04",
+      "menuKind": "business-action",
+      "relationState": "related",
+      "sourceAtomicFeatures": [
+        {
+          "featureId": "MOD-001",
+          "menuId": 1,
+          "relationType": "direct-action",
+          "primary": true,
+          "status": "candidate",
+          "source": "legacy-semantic-rebase",
+          "note": "<evidence and remaining confirmation>",
+          "featureName": "<atomic-feature>"
+        }
+      ]
+    }
+  ],
+  "featureMenuRelations": [
+    {
+      "featureId": "MOD-001",
+      "menuId": 1,
+      "relationType": "direct-action",
+      "primary": true,
+      "status": "candidate",
+      "source": "legacy-semantic-rebase",
+      "note": "<evidence and remaining confirmation>"
+    }
+  ],
+  "externalEntries": [],
+  "menuOnlyActionCandidates": [],
+  "unresolvedItems": [
+    {
+      "id": "UNRESOLVED-MOD-001",
+      "itemType": "atomic-feature",
+      "featureId": "MOD-001",
+      "featureName": "<atomic-feature>",
+      "issueTypes": ["missing-evidence-position"],
+      "menuDisposition": {
+        "disposition": "specific-menu",
+        "note": "<why this disposition applies>"
+      },
+      "currentEntry": null,
+      "actualResult": null,
+      "evidencePosition": null,
+      "resolutionGate": "产品负责人补充当前入口/证据或完成人工关系裁决"
+    }
+  ]
+}

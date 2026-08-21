@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "path": "src/prototypes/1030-requirement-statistics/.spec/reconstruction/sources/01-home-live.png",
+    "sha256": "dfe713310c9eb1bc06d4c4bedf9fb13e7aac647e45e35e6882f4986723668a85",
+    "width": 2550,
+    "height": 1435,
+    "viewport": {
+      "width": 2550,
+      "height": 1435,
+      "deviceScaleFactor": 1
+    }
+  },
+  "elements": [
+    {
+      "id": "home-global-header",
+      "name": "全局蓝色顶栏",
+      "kind": "layout",
+      "sourceBBox": {
+        "x": 0,
+        "y": 0,
+        "width": 2550,
+        "height": 60
+      },
+      "targetBBox": {
+        "x": 0,
+        "y": 0,
+        "width": 2550,
+        "height": 60
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-global-header",
+      "reactTarget": "FoundationHeader"
+    },
+    {
+      "id": "home-global-sidebar",
+      "name": "业务菜单侧栏",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 0,
+        "y": 60,
+        "width": 280,
+        "height": 1375
+      },
+      "targetBBox": {
+        "x": 0,
+        "y": 60,
+        "width": 280,
+        "height": 1375
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-global-sidebar",
+      "reactTarget": "FoundationSidebar"
+    },
+    {
+      "id": "home-workbench-tabs",
+      "name": "首页工作台页签",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 280,
+        "y": 60,
+        "width": 2270,
+        "height": 46
+      },
+      "targetBBox": {
+        "x": 280,
+        "y": 60,
+        "width": 2270,
+        "height": 46
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-workbench-tabs",
+      "reactTarget": "WorkbenchTabs"
+    },
+    {
+      "id": "home-recent-card",
+      "name": "最近访问的对象卡片",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 309,
+        "y": 135,
+        "width": 719,
+        "height": 604
+      },
+      "targetBBox": {
+        "x": 309,
+        "y": 135,
+        "width": 719,
+        "height": 346
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-recent-card",
+      "reactTarget": "RecentObjectsCard"
+    },
+    {
+      "id": "home-favorite-card",
+      "name": "收藏对象卡片",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 1057,
+        "y": 135,
+        "width": 719,
+        "height": 604
+      },
+      "targetBBox": {
+        "x": 1057,
+        "y": 135,
+        "width": 719,
+        "height": 346
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-favorite-card",
+      "reactTarget": "FavoriteObjectsCard"
+    },
+    {
+      "id": "home-project-progress-card",
+      "name": "项目进度总览卡片",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 1804,
+        "y": 135,
+        "width": 719,
+        "height": 498
+      },
+      "targetBBox": {
+        "x": 1804,
+        "y": 135,
+        "width": 719,
+        "height": 346
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-project-progress-card",
+      "reactTarget": "ProjectProgressCard"
+    },
+    {
+      "id": "home-requirement-work-card",
+      "name": "新增需求待办卡片",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 309,
+        "y": 769,
+        "width": 1467,
+        "height": 609
+      },
+      "targetBBox": {
+        "x": 309,
+        "y": 505,
+        "width": 1467,
+        "height": 470
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-requirement-work-card",
+      "reactTarget": "RequirementWorkCard"
+    },
+    {
+      "id": "home-pending-parts-card",
+      "name": "待发布的零组件卡片",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 1804,
+        "y": 666,
+        "width": 719,
+        "height": 604
+      },
+      "targetBBox": {
+        "x": 1804,
+        "y": 505,
+        "width": 719,
+        "height": 470
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-pending-parts-card",
+      "reactTarget": "PendingPartsCard"
+    },
+    {
+      "id": "home-workflow-card",
+      "name": "流程评审卡片",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 309,
+        "y": 769,
+        "width": 1467,
+        "height": 609
+      },
+      "targetBBox": {
+        "x": 309,
+        "y": 999,
+        "width": 2214,
+        "height": 394
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-workflow-card",
+      "reactTarget": "WorkflowReviewCard"
+    },
+    {
+      "id": "home-brand",
+      "name": "3DPlaza 标识",
+      "kind": "brand",
+      "sourceBBox": {
+        "x": 22,
+        "y": 13,
+        "width": 120,
+        "height": 34
+      },
+      "targetBBox": {
+        "x": 22,
+        "y": 13,
+        "width": 120,
+        "height": 34
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "home-brand",
+      "reactTarget": "BrandMark"
+    }
+  ]
+}

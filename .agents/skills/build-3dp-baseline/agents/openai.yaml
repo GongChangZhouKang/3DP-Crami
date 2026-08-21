@@ -1,0 +1,7 @@
+interface:
+  display_name: "建设 3DP 830 基线"
+  short_description: "生成可复用模块工作包，并组装可校验的全量 3DP 830 基线索引"
+  default_prompt: "使用 $build-3dp-baseline 整理指定模块，形成可追溯、可校验、可导出的模块工作包；需要全量 830 时同时更新模块登记与组合索引。"
+
+policy:
+  allow_implicit_invocation: true

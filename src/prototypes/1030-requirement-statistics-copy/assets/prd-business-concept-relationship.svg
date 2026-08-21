@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">需求对象业务概念关系</title>
+  <desc id="desc">当前用户以不同本人关系查看原始需求和产品需求；两个对象分别受独立配置驱动，并共同进入需求统计。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker>
+    <style>
+      .bg{fill:#f8fafc}.group{fill:#fff;stroke:#dbe3ee;stroke-width:2}.user{fill:#eff6ff;stroke:#60a5fa}.config{fill:#f5f3ff;stroke:#8b7be8}.raw{fill:#e8f2ff;stroke:#4f8ee8}.product{fill:#ecfdf5;stroke:#34a77b}.stats{fill:#fff7ed;stroke:#e7a550}.line{fill:none;stroke:#64748b;stroke-width:2;marker-end:url(#arrow)}.dash{stroke-dasharray:8 6}.title{font:700 24px "Microsoft YaHei","PingFang SC",sans-serif;fill:#0f172a}.label{font:600 18px "Microsoft YaHei","PingFang SC",sans-serif;fill:#0f172a}.small{font:400 15px "Microsoft YaHei","PingFang SC",sans-serif;fill:#475569}.caption{font:500 14px "Microsoft YaHei","PingFang SC",sans-serif;fill:#64748b}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="520" rx="20"/>
+  <text class="title" x="48" y="52">需求对象｜业务概念关系</text>
+  <text class="caption" x="48" y="80">只表达页面使用的业务概念，不定义数据库结构或正式关系基数。</text>
+
+  <rect class="group" x="40" y="116" width="274" height="338" rx="18"/>
+  <text class="caption" x="66" y="148">用户与配置</text>
+  <rect class="user" x="66" y="176" width="222" height="72" rx="12"/>
+  <text class="label" x="177" y="206" text-anchor="middle">当前用户</text>
+  <text class="small" x="177" y="230" text-anchor="middle">创建人 / 接收人</text>
+  <rect class="config" x="66" y="278" width="222" height="62" rx="12"/>
+  <text class="label" x="177" y="316" text-anchor="middle">原始需求配置</text>
+  <rect class="config" x="66" y="366" width="222" height="62" rx="12"/>
+  <text class="label" x="177" y="404" text-anchor="middle">产品需求配置</text>
+
+  <rect class="group" x="356" y="116" width="438" height="338" rx="18"/>
+  <text class="caption" x="382" y="148">两个独立基础类型对象</text>
+  <rect class="raw" x="392" y="186" width="366" height="88" rx="14"/>
+  <text class="label" x="575" y="220" text-anchor="middle">原始需求</text>
+  <text class="small" x="575" y="246" text-anchor="middle">独立需求类型 · 新建 / 已提交 / 已受理 / 已拒绝</text>
+  <rect class="product" x="392" y="322" width="366" height="96" rx="14"/>
+  <text class="label" x="575" y="354" text-anchor="middle">产品需求</text>
+  <text class="small" x="575" y="380" text-anchor="middle">独立需求类型 · 流程状态与需求状态分开</text>
+  <text class="small" x="575" y="402" text-anchor="middle">需求状态：新建 / 已受理 / 已实现</text>
+
+  <rect class="stats" x="852" y="214" width="306" height="142" rx="16"/>
+  <text class="label" x="1005" y="258" text-anchor="middle">需求统计</text>
+  <text class="small" x="1005" y="286" text-anchor="middle">统一筛选 · 指标 · 分布 · 趋势</text>
+  <text class="small" x="1005" y="314" text-anchor="middle">两类对象分别计算类型占比</text>
+
+  <path class="line" d="M288 208 C338 208 342 218 392 218"/>
+  <path class="line" d="M288 224 C330 224 342 354 392 354"/>
+  <path class="line" d="M288 309 L392 238"/>
+  <path class="line" d="M288 397 L392 382"/>
+  <path class="line dash" d="M575 274 L575 322"/>
+  <text class="caption" x="592" y="304">关联情况统计</text>
+  <path class="line" d="M758 230 C816 230 810 258 852 258"/>
+  <path class="line" d="M758 370 C816 370 810 316 852 316"/>
+</svg>

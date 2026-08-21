@@ -1,0 +1,1471 @@
+{
+  "valid": true,
+  "sourceHash": "0CAAE75EAEFAD6873952ACDB51D386AAFE1E0B62C9A52D2CB0DC32040220AFD8",
+  "sourceSupplementCount": 6,
+  "sourceSupplements": [
+    {
+      "id": "DF-PRD-000136",
+      "sheetRow": 369,
+      "name": "产品需求排期",
+      "path": "需求管理 > 产品需求 > 需求排期 > 产品需求排期",
+      "description": "为产品需求维护计划安排并用于需求排程。",
+      "sourceUrl": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WlFDdm43Xo8D3SxktnzcPe66nWg",
+      "note": "来源PRD原子功能：AF-REQ-000136；来源位置：功能性需求设计 > 迭代4 > 需求排期；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WlFDdm43Xo8D3SxktnzcPe66nWg。仅作为已确认的补充细分功能，不代表当前已实现。"
+    },
+    {
+      "id": "DF-PRD-000137",
+      "sheetRow": 370,
+      "name": "问题转产品需求",
+      "path": "需求管理 > 产品需求 > 问题转需求 > 问题转产品需求",
+      "description": "从问题对象生成产品需求并保留来源关联。",
+      "sourceUrl": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#T8SGdiH3JooWo3xUOLBcGlbJn2f",
+      "note": "来源PRD原子功能：AF-REQ-000137；来源位置：功能性需求设计 > 迭代4 > 问题转需求；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#T8SGdiH3JooWo3xUOLBcGlbJn2f。仅作为已确认的补充细分功能，不代表当前已实现。"
+    },
+    {
+      "id": "DF-PRD-000138",
+      "sheetRow": 371,
+      "name": "产品需求统计",
+      "path": "需求管理 > 产品需求 > 需求统计 > 产品需求统计",
+      "description": "按PRD定义的维度统计产品需求数据。",
+      "sourceUrl": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#R5K6dKdrrofvKgxlzBKc1xfFntb",
+      "note": "来源PRD原子功能：AF-REQ-000138；来源位置：功能性需求设计 > 迭代4 > 需求统计；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#R5K6dKdrrofvKgxlzBKc1xfFntb。仅作为已确认的补充细分功能，不代表当前已实现。"
+    },
+    {
+      "id": "DF-PRD-000140",
+      "sheetRow": 372,
+      "name": "原始需求评审消息通知",
+      "path": "需求管理 > 原始需求 > 消息通知 > 原始需求评审消息通知",
+      "description": "在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。",
+      "sourceUrl": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OBrFdYn2RoETBLxsQ7RcrtMpnwc",
+      "note": "来源PRD原子功能：AF-REQ-000140、AF-REQ-000141、AF-REQ-000142、AF-REQ-000143；来源位置：功能性需求设计 > 迭代2 > 需求配置 > 消息模板；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OBrFdYn2RoETBLxsQ7RcrtMpnwc。仅作为已确认的补充细分功能，不代表当前已实现。"
+    },
+    {
+      "id": "DF-PRD-000148",
+      "sheetRow": 373,
+      "name": "产品需求任务交付物查看",
+      "path": "需求管理 > 产品需求 > 交付物 > 产品需求任务交付物查看",
+      "description": "在产品需求中只读查看由关联任务带回的交付物。",
+      "sourceUrl": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I5ANd2qGoo97bDxZiHDcvJAgnzd",
+      "note": "来源PRD原子功能：AF-REQ-000148；来源位置：功能性需求设计 > 需求小版本迭代 > 需求对象查看器【交付物】页签；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I5ANd2qGoo97bDxZiHDcvJAgnzd。仅作为已确认的补充细分功能，不代表当前已实现。"
+    },
+    {
+      "id": "DF-PRD-000149",
+      "sheetRow": 374,
+      "name": "任务关联需求反向查看",
+      "path": "需求管理 > 产品需求 > 任务关联 > 任务关联需求反向查看",
+      "description": "在任务对象查看器中反向查看与任务关联的需求。",
+      "sourceUrl": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Mw7MdC5jboQuTSx7TSPccfIQn1D",
+      "note": "来源PRD原子功能：AF-REQ-000149；来源位置：功能性需求设计 > 需求小版本迭代 > 任务对象查看器【需求】页签；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Mw7MdC5jboQuTSx7TSPccfIQn1D。仅作为已确认的补充细分功能，不代表当前已实现。"
+    }
+  ],
+  "baselineSheetSourceMarkedRowCount": 0,
+  "supplementSheet": {
+    "name": "2026年新增部分",
+    "rowCount": 316,
+    "columnCount": 18,
+    "header": [
+      "序号",
+      "模块（2级）",
+      "细分功能（3级）",
+      null,
+      null,
+      "细分模块介绍",
+      "状态",
+      "备注",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "lastNonEmptyRow": 288,
+    "maxSequence": 135,
+    "relevantRows": [
+      {
+        "sheetRow": 42,
+        "nonEmpty": [
+          {
+            "column": 1,
+            "value": 65
+          },
+          {
+            "column": 2,
+            "value": "结构化需求"
+          },
+          {
+            "column": 3,
+            "value": "原始需求"
+          },
+          {
+            "column": 4,
+            "value": "原始需求列表"
+          },
+          {
+            "column": 5,
+            "value": "原始需求列表"
+          },
+          {
+            "column": 6,
+            "value": "原始需求列表：全部、我创建的、我负责的"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 44,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "原始需求操作"
+          },
+          {
+            "column": 5,
+            "value": "原始需求操作"
+          },
+          {
+            "column": 6,
+            "value": "原始需求新建"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 45,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求批量新建"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 46,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求编辑"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 47,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求删除"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 48,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求导入导出"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 49,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求提交、撤回、评审、关闭"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 50,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求转产品需求"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 51,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象授权"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 52,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求所有权转移"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 53,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 54,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "原始需求对象查看器"
+          },
+          {
+            "column": 5,
+            "value": "原始需求对象查看器"
+          },
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-详情"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 55,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-文档"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 56,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-附件"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 57,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-关联需求"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 58,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-相关对象"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 59,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-历史，版本管理"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 60,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-权限"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 61,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "原始需求对象查看器-日志"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 62,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "工作台卡片"
+          },
+          {
+            "column": 5,
+            "value": "工作台卡片"
+          },
+          {
+            "column": 6,
+            "value": "原始需求工作台卡片"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 63,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "查询添加"
+          },
+          {
+            "column": 5,
+            "value": "查询添加"
+          },
+          {
+            "column": 6,
+            "value": "原始需求查询添加弹窗"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 64,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "产品需求"
+          },
+          {
+            "column": 4,
+            "value": "产品需求分组"
+          },
+          {
+            "column": 5,
+            "value": "产品需求分组"
+          },
+          {
+            "column": 6,
+            "value": "需求分组新建、编辑、删除"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 68,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "产品需求文件夹"
+          },
+          {
+            "column": 5,
+            "value": "产品需求文件夹"
+          },
+          {
+            "column": 6,
+            "value": "需求文件夹新建、编辑、删除"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 70,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "产品需求列表"
+          },
+          {
+            "column": 5,
+            "value": "产品需求列表"
+          },
+          {
+            "column": 6,
+            "value": "基于产品需求结构层级关系设置，搭建需求层级结构"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 73,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "产品需求操作"
+          },
+          {
+            "column": 5,
+            "value": "产品需求操作"
+          },
+          {
+            "column": 6,
+            "value": "产品需求新建"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 74,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求批量新建"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 75,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求execl导入"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 76,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求word导入，按照映射配置实现一份word文档导入生成结构化需求"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 77,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求word导出，将本需求及所有下级需求中的需求描述按照层级拼接成word文档"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 78,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求编辑"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 79,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求检入、检出、撤销检出"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 80,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求修订"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 81,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求发起流程"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 82,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求新建下级、添加下级、修改上级"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 83,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求另存为"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 84,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求移动"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 85,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象授权"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 86,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求所有权转移"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 87,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求派生"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 88,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求关注"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 89,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求评论"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 90,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求归档"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 91,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求删除"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 92,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "产品需求对象查看器"
+          },
+          {
+            "column": 5,
+            "value": "产品需求对象查看器"
+          },
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-详情"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 93,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-结构，列表模式"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 94,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-结构，内容模式"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 95,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-结构，拖动排序"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 96,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-参数"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 97,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-文档"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 98,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-附件"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 99,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-关联需求"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 100,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-相关对象"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 101,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-测试"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 102,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-变更"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 103,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-历史"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 104,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-追溯"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 105,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "产品需求对象查看器-流程"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 106,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "工作台卡片"
+          },
+          {
+            "column": 5,
+            "value": "工作台卡片"
+          },
+          {
+            "column": 6,
+            "value": "产品需求工作台卡片"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 107,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "查询添加"
+          },
+          {
+            "column": 5,
+            "value": "查询添加"
+          },
+          {
+            "column": 6,
+            "value": "产品需求查询添加弹窗"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 174,
+        "nonEmpty": [
+          {
+            "column": 5,
+            "value": "任务对象查看器-评审对象"
+          },
+          {
+            "column": 6,
+            "value": "支持显示任务相关的评审对象，支持新建零组件、新建图文档、添加、添加项目交付物、移除等操作"
+          },
+          {
+            "column": 7,
+            "value": "已实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 267,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "对象查看器"
+          },
+          {
+            "column": 5,
+            "value": "对象查看器"
+          },
+          {
+            "column": 6,
+            "value": "基于现有型谱产品节点对象查看器，增加原始需求页签"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 283,
+        "nonEmpty": [
+          {
+            "column": 1,
+            "value": 135
+          },
+          {
+            "column": 2,
+            "value": "需求管理"
+          },
+          {
+            "column": 3,
+            "value": "产品需求"
+          },
+          {
+            "column": 4,
+            "value": "需求排期"
+          },
+          {
+            "column": 5,
+            "value": "产品需求排期"
+          },
+          {
+            "column": 6,
+            "value": "为产品需求维护计划安排并用于需求排程。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000136；来源PRD原子功能：AF-REQ-000136；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WlFDdm43Xo8D3SxktnzcPe66nWg；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 284,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "问题转需求"
+          },
+          {
+            "column": 5,
+            "value": "问题转产品需求"
+          },
+          {
+            "column": 6,
+            "value": "从问题对象生成产品需求并保留来源关联。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000137；来源PRD原子功能：AF-REQ-000137；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#T8SGdiH3JooWo3xUOLBcGlbJn2f；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 285,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "需求统计"
+          },
+          {
+            "column": 5,
+            "value": "产品需求统计"
+          },
+          {
+            "column": 6,
+            "value": "按PRD定义的维度统计产品需求数据。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000138；来源PRD原子功能：AF-REQ-000138；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#R5K6dKdrrofvKgxlzBKc1xfFntb；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 286,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "原始需求"
+          },
+          {
+            "column": 4,
+            "value": "消息通知"
+          },
+          {
+            "column": 5,
+            "value": "原始需求评审消息通知"
+          },
+          {
+            "column": 6,
+            "value": "在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000140；来源PRD原子功能：AF-REQ-000140、AF-REQ-000141、AF-REQ-000142、AF-REQ-000143；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OBrFdYn2RoETBLxsQ7RcrtMpnwc；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 287,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "产品需求"
+          },
+          {
+            "column": 4,
+            "value": "交付物"
+          },
+          {
+            "column": 5,
+            "value": "产品需求任务交付物查看"
+          },
+          {
+            "column": 6,
+            "value": "在产品需求中只读查看由关联任务带回的交付物。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000148；来源PRD原子功能：AF-REQ-000148；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I5ANd2qGoo97bDxZiHDcvJAgnzd；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 288,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "任务关联"
+          },
+          {
+            "column": 5,
+            "value": "任务关联需求反向查看"
+          },
+          {
+            "column": 6,
+            "value": "在任务对象查看器中反向查看与任务关联的需求。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000149；来源PRD原子功能：AF-REQ-000149；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Mw7MdC5jboQuTSx7TSPccfIQn1D；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      }
+    ],
+    "tailNonEmptyRows": [
+      {
+        "sheetRow": 277,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "流程插件"
+          },
+          {
+            "column": 4,
+            "value": "对象关联重量级团队"
+          },
+          {
+            "column": 5,
+            "value": "对象关联重量级团队"
+          },
+          {
+            "column": 6,
+            "value": "对象关联重量级团队：基于对象匹配关联的重量级团队内全部成员"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 278,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "对象关联重量级团队（含上级）：基于对象匹配关联的重量级团队及其所有上级团队内全部成员"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 279,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "对象关联重量级团队角色"
+          },
+          {
+            "column": 5,
+            "value": "对象关联重量级团队角色"
+          },
+          {
+            "column": 6,
+            "value": "指定角色，匹配对象关联的重量级团队内对应角色成员"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 280,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "数据权限插件"
+          },
+          {
+            "column": 4,
+            "value": "对象关联重量级团队"
+          },
+          {
+            "column": 5,
+            "value": "对象关联重量级团队"
+          },
+          {
+            "column": 6,
+            "value": "对象关联重量级团队：基于对象匹配关联的重量级团队内全部成员"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 281,
+        "nonEmpty": [
+          {
+            "column": 6,
+            "value": "对象关联重量级团队（含上级）：基于对象匹配关联的重量级团队及其所有上级团队内全部成员"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 282,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "对象关联重量级团队角色"
+          },
+          {
+            "column": 5,
+            "value": "对象关联重量级团队角色"
+          },
+          {
+            "column": 6,
+            "value": "指定角色，匹配对象关联的重量级团队内对应角色成员"
+          },
+          {
+            "column": 7,
+            "value": "未实现"
+          }
+        ]
+      },
+      {
+        "sheetRow": 283,
+        "nonEmpty": [
+          {
+            "column": 1,
+            "value": 135
+          },
+          {
+            "column": 2,
+            "value": "需求管理"
+          },
+          {
+            "column": 3,
+            "value": "产品需求"
+          },
+          {
+            "column": 4,
+            "value": "需求排期"
+          },
+          {
+            "column": 5,
+            "value": "产品需求排期"
+          },
+          {
+            "column": 6,
+            "value": "为产品需求维护计划安排并用于需求排程。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000136；来源PRD原子功能：AF-REQ-000136；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WlFDdm43Xo8D3SxktnzcPe66nWg；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 284,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "问题转需求"
+          },
+          {
+            "column": 5,
+            "value": "问题转产品需求"
+          },
+          {
+            "column": 6,
+            "value": "从问题对象生成产品需求并保留来源关联。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000137；来源PRD原子功能：AF-REQ-000137；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#T8SGdiH3JooWo3xUOLBcGlbJn2f；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 285,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "需求统计"
+          },
+          {
+            "column": 5,
+            "value": "产品需求统计"
+          },
+          {
+            "column": 6,
+            "value": "按PRD定义的维度统计产品需求数据。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000138；来源PRD原子功能：AF-REQ-000138；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#R5K6dKdrrofvKgxlzBKc1xfFntb；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 286,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "原始需求"
+          },
+          {
+            "column": 4,
+            "value": "消息通知"
+          },
+          {
+            "column": 5,
+            "value": "原始需求评审消息通知"
+          },
+          {
+            "column": 6,
+            "value": "在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000140；来源PRD原子功能：AF-REQ-000140、AF-REQ-000141、AF-REQ-000142、AF-REQ-000143；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OBrFdYn2RoETBLxsQ7RcrtMpnwc；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 287,
+        "nonEmpty": [
+          {
+            "column": 3,
+            "value": "产品需求"
+          },
+          {
+            "column": 4,
+            "value": "交付物"
+          },
+          {
+            "column": 5,
+            "value": "产品需求任务交付物查看"
+          },
+          {
+            "column": 6,
+            "value": "在产品需求中只读查看由关联任务带回的交付物。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000148；来源PRD原子功能：AF-REQ-000148；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I5ANd2qGoo97bDxZiHDcvJAgnzd；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      },
+      {
+        "sheetRow": 288,
+        "nonEmpty": [
+          {
+            "column": 4,
+            "value": "任务关联"
+          },
+          {
+            "column": 5,
+            "value": "任务关联需求反向查看"
+          },
+          {
+            "column": 6,
+            "value": "在任务对象查看器中反向查看与任务关联的需求。"
+          },
+          {
+            "column": 7,
+            "value": "待核对"
+          },
+          {
+            "column": 8,
+            "value": "补充ID：DF-PRD-000149；来源PRD原子功能：AF-REQ-000149；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Mw7MdC5jboQuTSx7TSPccfIQn1D；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。"
+          }
+        ]
+      }
+    ],
+    "formulaCellCount": 0,
+    "tableCount": 0
+  },
+  "beforeRenderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/baseline-supplement-before-renders"
+}

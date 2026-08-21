@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 3,
+  "kind": "document-edit-comments",
+  "resource": {
+    "id": "30f844bc9842b52eb02c293aa99acf748d3b0b9c7b99ec46df850e297575ead0",
+    "targetPath": "src/resources/templates/prd-autoprd-copy.md",
+    "filePath": ".axhub/make/comments/30f844bc9842b52eb02c293aa99acf748d3b0b9c7b99ec46df850e297575ead0.json"
+  },
+  "comments": [],
+  "images": [],
+  "documentPath": "src/resources/templates/prd-autoprd-copy.md"
+}

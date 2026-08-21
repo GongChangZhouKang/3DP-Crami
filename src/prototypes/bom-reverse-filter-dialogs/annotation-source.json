@@ -1,0 +1,62 @@
+{
+  "documentVersion": 1,
+  "format": "axhub-annotation-source",
+  "presentation": {
+    "layerSelectors": [
+      ".modal-layer"
+    ]
+  },
+  "data": {
+    "version": 2,
+    "prototypeName": "bom-reverse-filter-dialogs",
+    "pageId": "batch-edit",
+    "updatedAt": 1787103813413,
+    "nodes": [
+      {
+        "id": "batch-search-title",
+        "index": 1,
+        "title": "查询用词统一",
+        "pageId": "batch-edit",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"batch-search-title\"]"
+          ],
+          "fingerprint": "h2|data-annotation-id=batch-search-title|text=查询",
+          "path": []
+        },
+        "aiPrompt": "说明批量修改 BOM 查询区域的产品统一用词。",
+        "annotationText": "产品统一项：此类弹窗左侧区域标题统一使用“查询”；同类页面中的旧文案需由产品侧同步修正。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1787103813413,
+        "updatedAt": 1787103813413
+      },
+      {
+        "id": "batch-query-actions",
+        "index": 2,
+        "title": "查询操作区样式统一",
+        "pageId": "batch-edit",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"batch-query-actions\"]"
+          ],
+          "fingerprint": "div|data-annotation-id=batch-query-actions|text=重置查询",
+          "path": []
+        },
+        "aiPrompt": "说明批量修改 BOM 查询操作区的产品统一样式。",
+        "annotationText": "产品统一项：左侧查询操作区样式与综合 BOM 汇总保持一致；同类页面需由产品侧同步修正。",
+        "hasMarkdown": false,
+        "color": "#2563EB",
+        "images": [],
+        "createdAt": 1787103813413,
+        "updatedAt": 1787103813413
+      }
+    ]
+  },
+  "markdownMap": {},
+  "assetMap": {},
+  "directory": {
+    "nodes": []
+  }
+}

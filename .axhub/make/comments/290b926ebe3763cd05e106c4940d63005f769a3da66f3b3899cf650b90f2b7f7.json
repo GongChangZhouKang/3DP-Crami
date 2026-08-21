@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "zhanghang-830-feature-workbench-copy-copy",
+    "targetPath": "prototypes/zhanghang-830-feature-workbench-copy-copy",
+    "filePath": ".axhub/make/comments/290b926ebe3763cd05e106c4940d63005f769a3da66f3b3899cf650b90f2b7f7.json"
+  },
+  "comments": [
+    {
+      "label": "article(\"A1提出工装设计需求TOOL-P01功能基线待核对在产品方案设计阶段识别需要新增或改制的工装，形成可下达的工装设计事项。责任角…\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(1) > div > article:nth-of-type(1)",
+          "#root div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(1) > div > article:nth-of-type(1)"
+        ],
+        "fingerprint": "article|class=scenario-task-row.is-compact|text=A1提出工装设计需求TOOL-P01功能基线待核对在产品方案设计",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 832.7272338867188,
+        "clientY": 250.90907287597656,
+        "documentX": 832.7272338867188,
+        "documentY": 615.7575225830078,
+        "xPercent": 35.89341525373788,
+        "y": 615.7575225830078,
+        "isFixed": false,
+        "offsetX": 83.52276611328125,
+        "offsetY": 8.1912841796875,
+        "dirtySince": 1785979507848
+      },
+      "id": "365cbe5b-ce6f-488c-827a-dc757d58b1c9",
+      "state": "completed",
+      "comment": "可以把那个业务场景里的图片也放进去。\n\n根据每一步分别填充到每一个环节里",
+      "pageScope": "/prototypes/zhanghang-830-feature-workbench-copy-copy",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "section(\"SCN-TOOLING · TOOLING LIFECYCLE工装设计与管理场景让产品方案或工艺设计阶段提出的工装需求，形成可…\")",
+      "locator": {
+        "selectors": [
+          ".tooling-scenario-header",
+          "body > div > div > main > div > section > div > section:nth-of-type(2)",
+          "#root div > main > div > section > div > section:nth-of-type(2)"
+        ],
+        "fingerprint": "section|class=tooling-scenario-header|text=SCN-TOOLING · TOOLING LIFECYCLE工",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 1418.9961547851562,
+        "clientY": 302.772705078125,
+        "documentX": 1418.9961547851562,
+        "documentY": 302.772705078125,
+        "xPercent": 61.16362736142915,
+        "y": 302.772705078125,
+        "isFixed": false,
+        "offsetX": 670.397705078125,
+        "offsetY": 18,
+        "dirtySince": 1785979674573
+      },
+      "id": "6ae1f67b-0672-43a8-9c8c-c6a0c3a757ec",
+      "state": "completed",
+      "comment": "这个业务场景里应该说明了工装设计的这个整体背景，业务从哪里来到哪里去，整体有一个说明。\n\n这里没有补充",
+      "pageScope": "/prototypes/zhanghang-830-feature-workbench-copy-copy",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "span(\"SCN-TOOLING · TOOLING LIFECYCLE\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > main > div > section > div > section:nth-of-type(2) > div:nth-of-type(1) > span",
+          "#root div > main > div > section > div > section:nth-of-type(2) > div:nth-of-type(1) > span"
+        ],
+        "fingerprint": "span|class=section-kicker|text=SCN-TOOLING · TOOLING LIFECYCLE",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 898.787841796875,
+        "clientY": 316.96966552734375,
+        "documentX": 898.787841796875,
+        "documentY": 316.96966552734375,
+        "xPercent": 38.740855249865305,
+        "y": 316.96966552734375,
+        "isFixed": false,
+        "offsetX": 129.5833740234375,
+        "offsetY": 1.164764404296875,
+        "dirtySince": 1785979706632
+      },
+      "id": "9f0dbd16-47f3-448b-b56b-3592b293ca13",
+      "state": "completed",
+      "comment": "目前这个整个系统里没有意义的英文都去掉。\n\n减少阅读的复杂性",
+      "pageScope": "/prototypes/zhanghang-830-feature-workbench-copy-copy",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "p(\"在产品方案设计阶段识别需要新增或改制的工装，形成可下达的工装设计事项。\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(1) > div > article:nth-of-type(1) > div:nth-of-type(1) > p",
+          "#root div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(1) > div > article:nth-of-type(1) > div:nth-of-type(1) > p"
+        ],
+        "fingerprint": "p|text=在产品方案设计阶段识别需要新增或改制的工装，形成可下达的工装设计",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 964.242431640625,
+        "clientY": 564.8485107421875,
+        "documentX": 964.242431640625,
+        "documentY": 655.7575988769531,
+        "xPercent": 41.56217377761315,
+        "y": 655.7575988769531,
+        "isFixed": false,
+        "offsetX": 157.0455322265625,
+        "offsetY": 9.20458984375,
+        "dirtySince": 1785979816756
+      },
+      "id": "35bc69b4-aa29-41c5-bd3a-b5f6e25ee416",
+      "state": "completed",
+      "comment": "应该是每一条最突出的部分不应该这么小",
+      "pageScope": "/prototypes/zhanghang-830-feature-workbench-copy-copy",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "img[alt=\"产品方案设计阶段的工装管理界面\"]",
+      "locator": {
+        "selectors": [
+          "[alt=\"产品方案设计阶段的工装管理界面\"]",
+          "body > div > div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(1) > div > article:nth-of-type(1) > figure > a > img",
+          "#root div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(1) > div > article:nth-of-type(1) > figure > a > img"
+        ],
+        "fingerprint": "img",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 1131.5150756835938,
+        "clientY": 958.7878112792969,
+        "documentX": 1131.5150756835938,
+        "documentY": 958.7878112792969,
+        "xPercent": 48.77220153808594,
+        "y": 958.7878112792969,
+        "isFixed": false,
+        "offsetX": 323.71209716796875,
+        "offsetY": 52.907196044921875,
+        "dirtySince": 1785984457420
+      },
+      "id": "955d478a-7abb-4275-9b1b-bae3f2436971",
+      "state": "completed",
+      "comment": "图片内部打开即可 ，不要打开新标签页",
+      "pageScope": "/prototypes/zhanghang-830-feature-workbench-copy-copy",
+      "provider": "api",
+      "requestId": "annotation-direct-1785985950967",
+      "sessionId": null,
+      "updatedAt": 1785985951178,
+      "message": "AI 修改失败",
+      "code": "EXTERNAL_EDITING_ERROR"
+    },
+    {
+      "label": "img[alt=\"工艺设计过程中发起工装申请的界面\"]",
+      "locator": {
+        "selectors": [
+          "[alt=\"工艺设计过程中发起工装申请的界面\"]",
+          "body > div > div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(2) > div > article:nth-of-type(1) > figure > a > img",
+          "#root div > main > div > section > div > section:nth-of-type(3) > div:nth-of-type(1) > section:nth-of-type(2) > div > article:nth-of-type(1) > figure > a > img"
+        ],
+        "fingerprint": "img",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 1676.9696044921875,
+        "clientY": 959.3938598632812,
+        "documentX": 1676.9696044921875,
+        "documentY": 959.3938598632812,
+        "xPercent": 72.28317260742188,
+        "y": 959.3938598632812,
+        "isFixed": false,
+        "offsetX": 199.375,
+        "offsetY": 53.51324462890625,
+        "dirtySince": 1785987278121
+      },
+      "id": "604a3db6-30f1-46c6-bf09-2a9be5d931e0",
+      "state": "completed",
+      "comment": "所有的图片打开用一套机制，最大化点击空白区域或者esc退出最大化即可",
+      "pageScope": "/prototypes/zhanghang-830-feature-workbench-copy-copy",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

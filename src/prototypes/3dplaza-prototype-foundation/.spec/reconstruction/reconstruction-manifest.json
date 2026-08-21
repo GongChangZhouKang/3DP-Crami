@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "path": "./sources/08-configurable-complex-layout.png",
+    "sha256": "7959dbacc56764bb90263532fc12c5da4d5913a9bdcffcf31ab6df189c58b4b6",
+    "width": 2048,
+    "height": 1163,
+    "viewport": {
+      "width": 2048,
+      "height": 1163,
+      "deviceScaleFactor": 1
+    }
+  },
+  "elements": [
+    {
+      "id": "config-layout-header",
+      "name": "全局顶栏",
+      "kind": "layout",
+      "sourceBBox": {
+        "x": 0,
+        "y": 0,
+        "width": 2048,
+        "height": 50
+      },
+      "targetBBox": {
+        "x": 0,
+        "y": 0,
+        "width": 2048,
+        "height": 50
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-header",
+      "reactTarget": "FoundationGlobalHeader"
+    },
+    {
+      "id": "config-layout-sidebar",
+      "name": "全局导航侧栏",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 0,
+        "y": 50,
+        "width": 224,
+        "height": 1113
+      },
+      "targetBBox": {
+        "x": 0,
+        "y": 50,
+        "width": 224,
+        "height": 1113
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-sidebar",
+      "reactTarget": "FoundationSidebar"
+    },
+    {
+      "id": "config-layout-workbench-tabs",
+      "name": "工作台页签",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 224,
+        "y": 50,
+        "width": 1824,
+        "height": 38
+      },
+      "targetBBox": {
+        "x": 224,
+        "y": 50,
+        "width": 1824,
+        "height": 38
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-workbench-tabs",
+      "reactTarget": "FoundationWorkbenchTabs"
+    },
+    {
+      "id": "config-layout-page-tabs",
+      "name": "页面级标签栏",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 224,
+        "y": 88,
+        "width": 1824,
+        "height": 56
+      },
+      "targetBBox": {
+        "x": 224,
+        "y": 88,
+        "width": 1824,
+        "height": 56
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-page-tabs",
+      "reactTarget": "ConfigurableLayoutPageTabs"
+    },
+    {
+      "id": "config-layout-node-panel",
+      "name": "节点面板",
+      "kind": "layout",
+      "sourceBBox": {
+        "x": 224,
+        "y": 144,
+        "width": 280,
+        "height": 1019
+      },
+      "targetBBox": {
+        "x": 224,
+        "y": 144,
+        "width": 280,
+        "height": 1019
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-node-panel",
+      "reactTarget": "ConfigurableNodePanel"
+    },
+    {
+      "id": "config-layout-node-title",
+      "name": "节点区域名称",
+      "kind": "text",
+      "sourceBBox": {
+        "x": 244,
+        "y": 155,
+        "width": 190,
+        "height": 38
+      },
+      "targetBBox": {
+        "x": 244,
+        "y": 155,
+        "width": 190,
+        "height": 38
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-node-title",
+      "reactTarget": "ConfigurableNodePanel"
+    },
+    {
+      "id": "config-layout-node-search",
+      "name": "节点查询输入框",
+      "kind": "control",
+      "sourceBBox": {
+        "x": 244,
+        "y": 210,
+        "width": 240,
+        "height": 35
+      },
+      "targetBBox": {
+        "x": 244,
+        "y": 210,
+        "width": 240,
+        "height": 35
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-node-search",
+      "reactTarget": "ConfigurableNodePanel"
+    },
+    {
+      "id": "config-layout-node-tree",
+      "name": "节点树",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 244,
+        "y": 253,
+        "width": 240,
+        "height": 640
+      },
+      "targetBBox": {
+        "x": 244,
+        "y": 253,
+        "width": 240,
+        "height": 640
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-node-tree",
+      "reactTarget": "ConfigurableNodePanel"
+    },
+    {
+      "id": "config-layout-content-tabs",
+      "name": "内容标签栏",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 527,
+        "y": 145,
+        "width": 1497,
+        "height": 40
+      },
+      "targetBBox": {
+        "x": 527,
+        "y": 145,
+        "width": 1497,
+        "height": 40
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-content-tabs",
+      "reactTarget": "ConfigurableContentTabs"
+    },
+    {
+      "id": "config-layout-query-panel",
+      "name": "查询条件区",
+      "kind": "form",
+      "sourceBBox": {
+        "x": 527,
+        "y": 185,
+        "width": 1497,
+        "height": 235
+      },
+      "targetBBox": {
+        "x": 527,
+        "y": 185,
+        "width": 1497,
+        "height": 235
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-query-panel",
+      "reactTarget": "ConfigurableQueryPanel"
+    },
+    {
+      "id": "config-layout-query-actions",
+      "name": "查询区操作",
+      "kind": "control",
+      "sourceBBox": {
+        "x": 1621,
+        "y": 374,
+        "width": 230,
+        "height": 42
+      },
+      "targetBBox": {
+        "x": 1621,
+        "y": 374,
+        "width": 230,
+        "height": 42
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-query-actions",
+      "reactTarget": "ConfigurableQueryPanel"
+    },
+    {
+      "id": "config-layout-list-heading",
+      "name": "列表标题",
+      "kind": "text",
+      "sourceBBox": {
+        "x": 527,
+        "y": 433,
+        "width": 126,
+        "height": 34
+      },
+      "targetBBox": {
+        "x": 527,
+        "y": 433,
+        "width": 126,
+        "height": 34
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-list-heading",
+      "reactTarget": "ConfigurableListHeader"
+    },
+    {
+      "id": "config-layout-linked-breadcrumb",
+      "name": "节点联动路径",
+      "kind": "navigation",
+      "sourceBBox": {
+        "x": 650,
+        "y": 433,
+        "width": 430,
+        "height": 34
+      },
+      "targetBBox": {
+        "x": 650,
+        "y": 433,
+        "width": 430,
+        "height": 34
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-linked-breadcrumb",
+      "reactTarget": "ConfigurableListHeader"
+    },
+    {
+      "id": "config-layout-list-toolbar",
+      "name": "列表工具栏",
+      "kind": "control",
+      "sourceBBox": {
+        "x": 1360,
+        "y": 424,
+        "width": 664,
+        "height": 50
+      },
+      "targetBBox": {
+        "x": 1360,
+        "y": 424,
+        "width": 664,
+        "height": 50
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-list-toolbar",
+      "reactTarget": "ConfigurableListToolbar"
+    },
+    {
+      "id": "config-layout-table",
+      "name": "数据表格",
+      "kind": "data",
+      "sourceBBox": {
+        "x": 527,
+        "y": 476,
+        "width": 1497,
+        "height": 290
+      },
+      "targetBBox": {
+        "x": 527,
+        "y": 476,
+        "width": 1497,
+        "height": 290
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-table",
+      "reactTarget": "ConfigurableDataTable"
+    },
+    {
+      "id": "config-layout-pagination",
+      "name": "分页器",
+      "kind": "control",
+      "sourceBBox": {
+        "x": 1640,
+        "y": 1098,
+        "width": 370,
+        "height": 45
+      },
+      "targetBBox": {
+        "x": 1640,
+        "y": 1098,
+        "width": 370,
+        "height": 45
+      },
+      "representation": "html",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-pagination",
+      "reactTarget": "FoundationPagination"
+    },
+    {
+      "id": "config-layout-brand",
+      "name": "3DPlaza 标识",
+      "kind": "brand",
+      "sourceBBox": {
+        "x": 19,
+        "y": 14,
+        "width": 94,
+        "height": 22
+      },
+      "targetBBox": {
+        "x": 19,
+        "y": 14,
+        "width": 94,
+        "height": 22
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-brand",
+      "reactTarget": "BrandMark"
+    },
+    {
+      "id": "config-layout-icons",
+      "name": "通用界面图标",
+      "kind": "icon-set",
+      "sourceBBox": {
+        "x": 1788,
+        "y": 11,
+        "width": 216,
+        "height": 28
+      },
+      "targetBBox": {
+        "x": 1788,
+        "y": 11,
+        "width": 216,
+        "height": 28
+      },
+      "representation": "svg",
+      "candidates": [],
+      "selectedCandidateId": null,
+      "specElementId": "config-layout-icons",
+      "reactTarget": "AntDesignIcons"
+    }
+  ]
+}

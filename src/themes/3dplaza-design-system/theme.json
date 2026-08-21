@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "sourceName": "3DPlaza Sketch export + real-system screenshots + current 3DPLAZA theme + user brief",
+    "originalDetailUrl": "https://www.figma.com/design/K3dQSMBgrs8js5JsJMzuvK/3DPLAZA-UI%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%8324-2-28-%E6%96%B0?m=auto&t=N0nFGDiy8TddDMPx-6",
+    "websiteUrl": ""
+  },
+  "identity": {
+    "id": "3dplaza-design-system",
+    "slug": "3dplaza-design-system",
+    "brand": "3DPlaza",
+    "titleZh": "3DPlaza Core UI 设计规范",
+    "titleEn": "3DPlaza Core UI Design System",
+    "descriptionZh": "基于本地 Sketch 结构化导出的独立基础规范，沉淀颜色、字体、密度、组件状态与桌面工作台约束。",
+    "descriptionEn": "An independent desktop-first UI foundation for 3DPlaza, derived from the local structured design export.",
+    "version": "0.1.0"
+  },
+  "tags": {
+    "sourceTags": ["sketch-export", "current-3dplaza-theme", "user-brief"],
+    "generatedTags": ["industrial-software", "plm", "desktop", "dense", "design-tokens"],
+    "designTags": ["neutral-surface", "blue-action", "compact-controls"],
+    "distributionTags": ["工业软件", "PLM", "桌面端", "高信息密度", "设计 Token"]
+  },
+  "assets": {
+    "designMd": { "path": "DESIGN.md" },
+    "tokens": { "path": "assets/tokens.json" },
+    "previewHtml": {
+      "type": "local-preview",
+      "path": "assets/source-preview.png",
+      "publicPath": "assets/source-preview.png",
+      "importPath": "./assets/source-preview.png?url"
+    }
+  },
+  "tokens": {
+    "palette": {
+      "blue600": "#135AE8",
+      "blue500": "#3B7FF5",
+      "blue700": "#063EC2",
+      "blue200": "#B8D9FF",
+      "shell": "#3979F9",
+      "shellGradientStart": "#3B7FF5",
+      "shellGradientEnd": "#135AE8",
+      "primaryDisabledBg": "#8FBFFF",
+      "primaryDisabledText": "#B8D9FF",
+      "primarySelected": "#E8F0FD",
+      "text900": "#333333",
+      "text800": "#444444",
+      "text700": "#666666",
+      "text500": "#999999",
+      "page": "#EDEFF2",
+      "surface0": "#FFFFFF",
+      "surface50": "#F5F5F7",
+      "surface25": "#FAFAFB",
+      "line100": "#E9E9E9",
+      "line200": "#E1E1E1",
+      "line300": "#EBECEE",
+      "lineSubtle": "#ECEFF2",
+      "disabledFill": "#DDDDDD",
+      "error": "#E63039",
+      "success": "#22A06B",
+      "warning": "#D99000",
+      "processing": "#7A5AF8",
+      "info": "#2F7FE5",
+      "completed": "#22A06B"
+    },
+    "scenarios": {
+      "classification": "#2563EB",
+      "product": "#0E7490",
+      "change": "#B7791F",
+      "project": "#0F766E",
+      "process": "#6D5BD0"
+    },
+    "typography": {
+      "fontFamily": "SourceHanSansSC, PingFang SC, Microsoft YaHei, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif",
+      "monoFamily": "ui-monospace, SFMono-Regular, Consolas, monospace",
+      "pageTitle": "24px/32px 600",
+      "objectTitle": "20px/28px 600",
+      "sectionTitle": "18px/26px 600",
+      "panelTitle": "16px/24px 500",
+      "body": "14px/22px 400",
+      "bodyEmphasis": "14px/22px 600",
+      "caption": "12px/18px 400",
+      "captionRelaxed": "12px/20px 400",
+      "mono": "12px/18px 400"
+    },
+    "spacing": {
+      "unit": "4px",
+      "scale": ["4px", "8px", "12px", "16px", "20px", "24px", "32px", "40px", "48px", "64px"],
+      "xs": "4px",
+      "sm": "8px",
+      "md": "12px",
+      "lg": "16px",
+      "xl": "20px",
+      "2xl": "24px",
+      "3xl": "32px",
+      "4xl": "40px",
+      "5xl": "48px",
+      "6xl": "64px"
+    },
+    "radius": { "control": "4px", "container": "4px", "overlay": "4px" },
+    "sizes": { "control": "32px", "controlCompact": "24px", "controlComfortable": "40px", "tableHeader": "36px", "tableRow": "40px", "treeNode": "32px", "topBar": "52px", "workbenchTabs": "40px", "sidebar": "248px", "workspaceTree": "300px", "detailPanel": "420px", "detailPanelMin": "360px" },
+    "borders": { "control": "1px solid #E1E1E1", "container": "1px solid #EBECEE", "divider": "1px solid #E9E9E9" },
+    "shadows": { "raisedCandidate": "0 2px 8px rgb(31 42 68 / 8%)", "overlayCandidate": "0 8px 24px rgb(31 42 68 / 12%)", "focusCandidate": "0 0 0 2px rgb(19 90 232 / 18%)" },
+    "motion": { "fast": "120ms", "normal": "180ms", "overlay": "220ms", "easing": "cubic-bezier(.2, 0, 0, 1)" }
+  },
+  "previewImages": [
+    { "type": "source-preview", "path": "assets/source-preview.png", "alt": "3DPlaza Sketch 设计资产预览" }
+  ],
+  "display": {
+    "brand": "3DPlaza Core UI",
+    "brandAlias": "3DPlaza",
+    "description": "一套独立、桌面优先、面向结构化工业软件的基础设计规范。",
+    "descriptionEn": "An independent, desktop-first foundation for structured industrial software.",
+    "variant": "dashboard",
+    "distributionTags": ["工业软件", "PLM", "桌面端", "高信息密度", "设计 Token"],
+    "fontStylesheets": [],
+    "palette": [
+      { "color": "#135AE8", "labelZh": "主蓝", "labelEn": "Primary Blue", "textColor": "#FFFFFF" },
+      { "color": "#3B7FF5", "labelZh": "悬停蓝", "labelEn": "Hover Blue", "textColor": "#FFFFFF" },
+      { "color": "#063EC2", "labelZh": "聚焦蓝", "labelEn": "Focus Blue", "textColor": "#FFFFFF" },
+      { "color": "#3979F9", "labelZh": "壳层蓝", "labelEn": "Shell Blue", "textColor": "#FFFFFF" },
+      { "color": "#E8F0FD", "labelZh": "选中表面", "labelEn": "Selected Surface", "textColor": "#333333" },
+      { "color": "#333333", "labelZh": "主文本", "labelEn": "Primary Text", "textColor": "#FFFFFF" },
+      { "color": "#444444", "labelZh": "基础正文", "labelEn": "Body Text", "textColor": "#FFFFFF" },
+      { "color": "#666666", "labelZh": "次文本", "labelEn": "Secondary Text", "textColor": "#FFFFFF" },
+      { "color": "#999999", "labelZh": "弱文本", "labelEn": "Muted Text", "textColor": "#FFFFFF" },
+      { "color": "#EDEFF2", "labelZh": "页面背景", "labelEn": "Page Background", "textColor": "#333333" },
+      { "color": "#F5F5F7", "labelZh": "次级表面", "labelEn": "Subtle Surface", "textColor": "#333333" },
+      { "color": "#FFFFFF", "labelZh": "内容表面", "labelEn": "Surface", "textColor": "#333333" },
+      { "color": "#E9E9E9", "labelZh": "分割线", "labelEn": "Divider", "textColor": "#333333" },
+      { "color": "#22A06B", "labelZh": "成功", "labelEn": "Success", "textColor": "#FFFFFF" },
+      { "color": "#D99000", "labelZh": "警告", "labelEn": "Warning", "textColor": "#FFFFFF" },
+      { "color": "#E63039", "labelZh": "错误", "labelEn": "Error", "textColor": "#FFFFFF" },
+      { "color": "#7A5AF8", "labelZh": "处理中", "labelEn": "Processing", "textColor": "#FFFFFF" },
+      { "color": "#2F7FE5", "labelZh": "信息", "labelEn": "Info", "textColor": "#FFFFFF" },
+      { "color": "#2563EB", "labelZh": "分类场景", "labelEn": "Classification", "textColor": "#FFFFFF" },
+      { "color": "#0E7490", "labelZh": "产品场景", "labelEn": "Product", "textColor": "#FFFFFF" },
+      { "color": "#B7791F", "labelZh": "变更场景", "labelEn": "Change", "textColor": "#FFFFFF" },
+      { "color": "#0F766E", "labelZh": "项目场景", "labelEn": "Project", "textColor": "#FFFFFF" },
+      { "color": "#6D5BD0", "labelZh": "工艺场景", "labelEn": "Process", "textColor": "#FFFFFF" }
+    ],
+    "typography": ["SourceHanSansSC", "SourceHanSansSC", "ui-monospace"],
+    "radius": { "control": "4px", "card": "4px", "preview": "4px", "source": "design-md" },
+    "spacing": { "unit": "4px", "scale": "4 / 8 / 12 / 16 / 20 / 24 / 32 / 40 / 48 / 64px" },
+    "borders": [
+      { "label": "控件边框", "value": "#E1E1E1", "cssValue": "#E1E1E1", "description": "输入框、选择器和普通控件" },
+      { "label": "容器边界", "value": "#EBECEE", "cssValue": "#EBECEE", "description": "表格、弹窗和内容容器" },
+      { "label": "分割线", "value": "#E9E9E9", "cssValue": "#E9E9E9", "description": "列表、分区与表头分隔" }
+    ],
+    "shadows": [
+      { "label": "轻量浮起（候选）", "value": "0 2px 8px rgb(31 42 68 / 8%)", "cssValue": "0 2px 8px rgb(31 42 68 / 8%)", "description": "仅用于需要与页面分离的浮层" },
+      { "label": "浮层（候选）", "value": "0 8px 24px rgb(31 42 68 / 12%)", "cssValue": "0 8px 24px rgb(31 42 68 / 12%)", "description": "Dialog、Dropdown 或 Drawer" }
+    ],
+    "panels": [
+      { "eyebrow": "FOUNDATION", "title": "主蓝与中性层级", "body": "#135AE8 负责动作与选中，#333/#666/#999 负责信息层级。" },
+      { "eyebrow": "TYPE", "title": "SourceHanSansSC 14/22", "body": "SourceHanSansSC 为首选中文字体，PingFang SC 作为回退；正文、菜单和表格共享 14px/22px 节奏。" },
+      { "eyebrow": "DENSITY", "title": "4px 间距与 32px 控件", "body": "稳定尺寸服务于高信息密度桌面工作台，宽表保留横向滚动。" }
+    ],
+    "usageGuidance": {
+      "do": [
+        "先声明对象、作用域和状态，再选择基础组件。",
+        "使用 4px 间距标尺、32px 控件、36px 表头与 40px 默认表格行。",
+        "让状态同时有文字、图标或数值，不把颜色当作唯一信息。",
+        "将业务组件组合在基础组件之上，保持同一套边框、圆角和焦点规则。"
+      ],
+      "dont": [
+        "不要在页面内硬编码第二套颜色、间距或圆角。",
+        "不要使用渐变、玻璃拟态、重阴影或大面积彩色背景。",
+        "不要把复杂宽表退化成卡片流，也不要虚构来源未确认的业务规则。",
+        "不要用颜色单独表达生命周期、错误、权限或进度状态。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 3,
+  "kind": "document-edit-comments",
+  "resource": {
+    "id": "1ce4eb966579c29acc06962f78bc95643b1c03de5a482dbbc3b8ae8fb8c11bf9",
+    "targetPath": "src/prototypes/bom-multi-view-builder/.spec/spec.html",
+    "filePath": ".axhub/make/comments/1ce4eb966579c29acc06962f78bc95643b1c03de5a482dbbc3b8ae8fb8c11bf9.json"
+  },
+  "comments": [],
+  "images": [],
+  "documentPath": "src/prototypes/bom-multi-view-builder/.spec/spec.html"
+}

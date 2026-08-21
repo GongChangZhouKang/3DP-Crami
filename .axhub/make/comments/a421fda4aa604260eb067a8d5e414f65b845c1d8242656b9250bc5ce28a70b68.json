@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "1030-requirement-statistics",
+    "targetPath": "prototypes/1030-requirement-statistics",
+    "filePath": ".axhub/make/comments/a421fda4aa604260eb067a8d5e414f65b845c1d8242656b9250bc5ce28a70b68.json"
+  },
+  "comments": [
+    {
+      "label": "section(\"所属部门分布按当前筛选当前合计236按需求归属部门统计维度占比数量产品部7833.1%研发部6427.1%市场部5222.0%…\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > div > div > section > main > main > section:nth-of-type(6) > section:nth-of-type(1)",
+          "#root div > div > div > section > main > main > section:nth-of-type(6) > section:nth-of-type(1)"
+        ],
+        "fingerprint": "section|class=rq-portal-card|text=所属部门分布按当前筛选当前合计236按需求归属部门统计维度占比数",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          5,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 314.3999938964844,
+        "clientY": 517.6000366210938,
+        "documentX": 314.3999938964844,
+        "documentY": 517.6000366210938,
+        "xPercent": 15.411764406690413,
+        "y": 517.6000366210938,
+        "isFixed": false,
+        "offsetX": 70.39999389648438,
+        "offsetY": 18.60003662109375,
+        "dirtySince": 1786597474017
+      },
+      "id": "ee13fe7c-1b40-4859-8660-31524bb2f208",
+      "state": "idle",
+      "comment": "所属部门分布 优先级分布 需求来源能构成 需求关闭率都剖不要了",
+      "pageScope": "prototypes/1030-requirement-statistics::page::statistics",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "section(\"需求新增趋势原始需求新增产品需求新增本期新增438月较上期-2.3%新增合计环比周期峰值447月2月3月4月5月6月7月8月统…\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > div > div > section > main > main > section:nth-of-type(5) > section:nth-of-type(2)",
+          "#root div > div > div > section > main > main > section:nth-of-type(5) > section:nth-of-type(2)"
+        ],
+        "fingerprint": "section|class=rq-portal-card|text=需求新增趋势原始需求新增产品需求新增本期新增438月较上期-2.",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          4,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 833.6000366210938,
+        "clientY": 611.2000122070312,
+        "documentX": 833.6000366210938,
+        "documentY": 611.2000122070312,
+        "xPercent": 40.862746893190874,
+        "y": 611.2000122070312,
+        "isFixed": false,
+        "offsetX": 18.35003662109375,
+        "offsetY": 13.20001220703125,
+        "dirtySince": 1786598229092
+      },
+      "id": "b198bd3f-7fda-4564-b96d-c0a7d3a719ff",
+      "state": "idle",
+      "comment": "需求新增趋势，展示折线图+柱状图，折线展示每个时间周期的新增，柱状图",
+      "pageScope": "prototypes/1030-requirement-statistics::page::statistics",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

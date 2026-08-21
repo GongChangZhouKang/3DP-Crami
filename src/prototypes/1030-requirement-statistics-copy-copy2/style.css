@@ -1,0 +1,175 @@
+.requirements-portal-mount {
+  width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #edeff2;
+}
+
+/* The shared logo bitmap already contains the production-blue backdrop. */
+.requirements-portal-mount .rq-brand img {
+  filter: none !important;
+}
+
+.requirements-portal-mount[data-mount-error]::before {
+  display: block;
+  margin: 24px;
+  padding: 16px;
+  border-left: 3px solid #e63039;
+  color: #a12a35;
+  background: #ffe7ea;
+  content: "需求门户加载失败：" attr(data-mount-error);
+  font: 14px/22px "Microsoft YaHei", sans-serif;
+}
+
+/* Keep ECharts measurable even when the long-lived Make preview still has an older embed stylesheet cached. */
+.requirements-portal-mount .rq-echart {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+}
+
+.requirements-portal-mount .rq-donut-chart {
+  height: 100%;
+  padding: 0;
+}
+
+.requirements-portal-mount .rq-chart-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.requirements-portal-mount .rq-statistics-page .rq-stat-analysis {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.requirements-portal-mount .rq-statistics-page .rq-stat-analysis > .rq-portal-card:last-child {
+  grid-column: span 2;
+}
+
+.requirements-portal-mount .rq-chart-grid > .rq-portal-card,
+.requirements-portal-mount .rq-stat-analysis > .rq-portal-card {
+  height: 400px;
+  min-height: 400px;
+  border-color: #d9d9d9;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.requirements-portal-mount .rq-card-head {
+  flex-basis: 48px;
+  padding: 0 24px;
+}
+
+.requirements-portal-mount .rq-card-title {
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.requirements-portal-mount .rq-card-title > i {
+  flex-basis: 2px;
+  width: 2px;
+  height: 16px;
+  margin-right: 8px;
+  background: #f58c36;
+}
+
+.requirements-portal-mount .rq-config-badge {
+  display: none;
+}
+
+.requirements-portal-mount .rq-card-tools {
+  gap: 16px;
+}
+
+.requirements-portal-mount .rq-card-tools button {
+  width: 16px;
+  height: 16px;
+  color: #9a9da3;
+  font-size: 16px;
+}
+
+.requirements-portal-mount .rq-card-tools button:hover {
+  color: #1762e8;
+  background: #f4f6f8;
+}
+
+.requirements-portal-mount .rq-chart-grid > .rq-portal-card .rq-card-content,
+.requirements-portal-mount .rq-stat-analysis > .rq-portal-card .rq-card-content {
+  overflow: hidden;
+  padding: 0 24px 13px;
+}
+
+.requirements-portal-mount .rq-type-chart {
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  padding: 0;
+}
+
+.requirements-portal-mount .rq-trend-simple {
+  height: 100%;
+  padding: 0;
+}
+
+.requirements-portal-mount .rq-trend-simple .rq-trend-chart {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+@media (max-width: 1600px) {
+  .requirements-portal-mount .rq-chart-grid,
+  .requirements-portal-mount .rq-statistics-page .rq-stat-analysis { grid-template-columns: 1fr; }
+
+  .requirements-portal-mount .rq-statistics-page .rq-stat-analysis > .rq-portal-card:last-child {
+    grid-column: auto;
+  }
+}
+
+@media (min-width: 1601px) and (max-width: 1900px) {
+  .requirements-portal-mount .rq-chart-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .requirements-portal-mount .rq-statistics-page .rq-stat-analysis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* PRD reader: use the available canvas width and keep short table labels readable. */
+.axhub-annotation-directory-reader__body {
+  padding-inline: clamp(24px, 3vw, 48px) !important;
+}
+
+.axhub-annotation-directory-reader__surface {
+  max-width: 1280px !important;
+}
+
+.axhub-annotation-directory-reader__article {
+  width: 980px !important;
+  max-width: calc(100% - 250px) !important;
+}
+
+.axhub-annotation-directory-reader__toc {
+  width: 250px !important;
+  flex-basis: 250px !important;
+}
+
+.axhub-annotation-directory-reader .axhub-annotation-markdown table {
+  display: table !important;
+  table-layout: auto !important;
+  min-width: 100% !important;
+}
+
+.axhub-annotation-directory-reader .axhub-annotation-markdown th:first-child,
+.axhub-annotation-directory-reader .axhub-annotation-markdown td:first-child {
+  min-width: 132px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1180px) {
+  .axhub-annotation-directory-reader__article {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .axhub-annotation-directory-reader__toc {
+    display: none;
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "documentVersion": 1,
+  "format": "axhub-annotation-source",
+  "presentation": {
+    "layerSelectors": [
+      ".ant-modal-wrap .ant-modal",
+      ".ant-drawer-content-wrapper"
+    ]
+  },
+  "data": {
+    "version": 2,
+    "prototypeName": "1030-requirement-statistics-copy",
+    "pageId": "home",
+    "updatedAt": 1786932912035,
+    "nodes": [
+      {
+        "id": "prototype-shell-state",
+        "index": 1,
+        "title": "页面与壳层状态",
+        "pageId": ["home", "statistics"],
+        "locator": {
+          "selectors": ["[data-annotation-id=\"requirements-global-sidebar\"]"],
+          "fingerprint": "aside|data-annotation-id=requirements-global-sidebar",
+          "path": []
+        },
+        "aiPrompt": "说明首页、统计门户和侧栏状态的导航关系。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#2563EB",
+        "images": [],
+        "controls": [
+          {
+            "type": "segmented",
+            "attributeId": "prototype_page",
+            "displayName": "当前页面",
+            "info": "在首页与统计门户之间切换，并同步运行页面。",
+            "options": [
+              { "label": "首页", "value": "home" },
+              { "label": "统计门户", "value": "statistics" }
+            ]
+          },
+          {
+            "type": "switch",
+            "attributeId": "prototype_sidebar_collapsed",
+            "displayName": "折叠侧栏",
+            "info": "切换产品侧栏的展开与折叠状态。"
+          }
+        ],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786701600000
+      },
+      {
+        "id": "requirements-home-page-overview",
+        "index": 2,
+        "title": "首页需求工作台",
+        "pageId": "home",
+        "locator": {
+          "selectors": ["[data-annotation-id=\"requirements-home-page\"]"],
+          "fingerprint": "main|data-annotation-id=requirements-home-page",
+          "path": []
+        },
+        "aiPrompt": "说明首页需求卡片、设置模式和页面边界。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786701600000
+      },
+      {
+        "id": "home-raw-requirements-card",
+        "index": 3,
+        "title": "我的原始需求",
+        "pageId": "home",
+        "locator": {
+          "selectors": ["[data-annotation-id=\"home-raw-requirements-card\"]"],
+          "fingerprint": "section|data-annotation-id=home-raw-requirements-card",
+          "path": []
+        },
+        "aiPrompt": "说明我的原始需求的本人关系、需求状态、数据与空数据、排序、大数据和行点击行为。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#059669",
+        "images": [],
+        "controls": [
+          {
+            "type": "segmented",
+            "attributeId": "prototype_raw_requirements_data_state",
+            "displayName": "数据状态",
+            "info": "切换我的原始需求列表的有数据与空数据展示。",
+            "initialValue": "data",
+            "options": [
+              { "label": "有数据", "value": "data" },
+              { "label": "空数据", "value": "empty" }
+            ]
+          }
+        ],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786932182394
+      },
+      {
+        "id": "product-requirement-lifecycle-flow-note",
+        "index": 4,
+        "title": "产品需求状态补充",
+        "pageId": "home",
+        "locator": {
+          "selectors": ["[data-annotation-id=\"product-requirement-lifecycle-flow-note\"]"],
+          "fingerprint": "section|data-annotation-id=product-requirement-lifecycle-flow-note",
+          "path": []
+        },
+        "aiPrompt": "说明产品需求状态的界面命名、旧状态映射，以及已受理到已实现的业务驱动边界。",
+        "annotationText": "首页面向用户统一将生命周期字段显示为“需求状态”，与原始需求保持一致；产品需求的“流程状态”仍是独立维度。当前需求状态为“新建、已受理、已实现”，原“未处理”映射为“新建”，原“已审批”映射为“已受理”。“已受理 → 已实现”可由配置了状态转换约定的流程驱动。该能力本期仅作业务补充说明，不在首页卡片提供“发起实现流程”操作入口。需求来源为 IPD 需求 7795，可从标注面板“资料链接”目录打开。下方数据状态控件用于切换我的产品需求列表的有数据与空数据展示。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "controls": [
+          {
+            "type": "segmented",
+            "attributeId": "prototype_product_requirements_data_state",
+            "displayName": "数据状态",
+            "info": "切换我的产品需求列表的有数据与空数据展示。",
+            "initialValue": "data",
+            "options": [
+              { "label": "有数据", "value": "data" },
+              { "label": "空数据", "value": "empty" }
+            ]
+          }
+        ],
+        "createdAt": 1786550400000,
+        "updatedAt": 1786932912035
+      },
+      {
+        "id": "home-product-requirements-card",
+        "index": 5,
+        "title": "我的产品需求",
+        "pageId": "home",
+        "locator": {
+          "selectors": ["[aria-label=\"我的产品需求列表\"]"],
+          "fingerprint": "div|role=table|aria-label=我的产品需求列表",
+          "path": []
+        },
+        "aiPrompt": "说明我的产品需求的流程分组、需求状态、数据与空数据、排序、大数据和卡片联动。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786932182394
+      },
+      {
+        "id": "requirements-statistics-page-overview",
+        "index": 6,
+        "title": "统计门户总览",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": ["[data-annotation-id=\"requirements-statistics-page\"]"],
+          "fingerprint": "main|data-annotation-id=requirements-statistics-page",
+          "path": []
+        },
+        "aiPrompt": "说明统计门户的查询、指标、图表和钻取范围。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786701600000
+      },
+      {
+        "id": "statistics-filter-scope",
+        "index": 7,
+        "title": "统计查询条件",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": ["[aria-label=\"需求统计筛选\"]"],
+          "fingerprint": "section|aria-label=需求统计筛选",
+          "path": []
+        },
+        "aiPrompt": "说明统计筛选字段、查询重置和筛选联动。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#2563EB",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786701600000
+      },
+      {
+        "id": "statistics-requirement-type-scope-note",
+        "index": 8,
+        "title": "全部需求的需求类型口径",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": ["[data-annotation-id=\"statistics-requirement-type-scope-note\"]"],
+          "fingerprint": "label|data-annotation-id=statistics-requirement-type-scope-note",
+          "path": []
+        },
+        "aiPrompt": "说明全部需求口径下两类对象的需求类型统计方式。",
+        "annotationText": "当需求对象为“全部需求”时，原始需求与产品需求使用各自独立的需求类型体系分别统计，不共享类型分母或筛选选项；选择具体需求对象后，才可筛选该对象的需求类型。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1786622855763,
+        "updatedAt": 1786622855763
+      },
+      {
+        "id": "statistics-core-metrics",
+        "index": 9,
+        "title": "需求核心指标",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": ["[aria-label=\"需求核心指标\"]"],
+          "fingerprint": "section|aria-label=需求核心指标",
+          "path": []
+        },
+        "aiPrompt": "说明九项核心指标和钻取边界。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786701600000
+      },
+      {
+        "id": "statistics-configuration-sync-note",
+        "index": 10,
+        "title": "需求配置同步说明",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": ["[data-annotation-id=\"statistics-configuration-sync-note\"]"],
+          "fingerprint": "section|data-annotation-id=statistics-configuration-sync-note",
+          "path": []
+        },
+        "aiPrompt": "说明需求类型与生命周期随对象配置同步的边界。",
+        "annotationText": "需求类型选项和生命周期状态均随所属对象的配置同步；页面中的示例名称、颜色和顺序只用于原型演示，不固化为不可配置枚举。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1786622855763,
+        "updatedAt": 1786622855763
+      },
+      {
+        "id": "statistics-analysis-charts",
+        "index": 11,
+        "title": "需求类型与新增趋势",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": ["[aria-label=\"需求类型与新增趋势分析\"]"],
+          "fingerprint": "section|aria-label=需求类型与新增趋势分析",
+          "path": []
+        },
+        "aiPrompt": "说明类型分布、月度新增趋势和图表钻取口径。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#7C3AED",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1786701600000
+      }
+    ]
+  },
+  "markdownMap": {
+    "prototype-shell-state": "# 页面与壳层状态\n\n- **首页**是默认第一个工作台页签，不进入产品侧栏。\n- **统计门户**是产品侧栏中唯一保留的需求统计入口。\n- Axhub Make 页面目录、iframe hash、工作台页签和产品侧栏应保持同步。\n\n下方状态控件用于验收页面切换和侧栏折叠。页面内主动导航后，控件值也会同步为当前运行状态。",
+    "requirements-home-page-overview": "# 首页需求工作台\n\n首页在现有工作台卡片体系中补充两张独立需求卡：**我的原始需求**和**我的产品需求**。两类对象分别使用自己的需求类型与状态配置，不共享筛选项。\n\n设置模式用于调整卡片显隐，并配置“我的产品需求 → 流程评审”的内容联动。取消只撤销本次草稿，保存后按原型约定持久化。\n\n> 本期不在首页重复实现完整需求库、对象查看器或“待转产品需求”。",
+    "home-raw-requirements-card": "# 我的原始需求\n\n下方“数据状态”控件可直接切换**有数据 / 空数据**展示；空数据时关系数量归零并显示列表空状态。\n\n## 列表规则\n\n- 按“我创建的 / 我接收的”切换本人关系视角。\n- 使用原始需求自己的单层需求类型和**需求状态**筛选；当前预设状态为新建、已提交、已受理、已拒绝。\n- 有数据时按更新时间倒序展示，最新更新的需求排在最前。\n- 当前关系视角、类型、状态和关键字组合后无匹配结果时，显示“当前视角暂无匹配原始需求”的空数据状态。\n- 列表不显示表头；行悬浮使用浅蓝选中表面。\n- 点击行或动作时，提示进入“我的原始需求”详情并定位当前编码。\n\n## 大量数据\n\n首页卡片是工作预览，不替代完整需求库。正式接入时每次按需加载 20 条，切换关系视角或筛选条件后回到第一页；数量显示全量结果，列表只渲染当前页，后续数据通过翻页或继续加载获取。当前原型使用少量脱敏本地夹具演示规则。",
+    "home-product-requirements-card": "# 我的产品需求\n\n产品需求状态补充标注中的“数据状态”控件可直接切换**有数据 / 空数据**展示；空数据时受理分组数量归零并显示列表空状态。\n\n## 列表规则\n\n- 按“待受理 / 已受理”组织我创建的产品需求：待受理仅包含需求状态“新建”，已受理包含“已受理、已实现”。\n- 使用产品需求自己的单层需求类型和**需求状态**筛选；条件显示为“全部状态”，选项来自产品需求生命周期“新建 / 已受理 / 已实现”。\n- 有数据时按更新时间倒序展示，最新更新的需求排在最前。\n- 当前受理分组、类型、需求状态和关键字组合后无匹配结果时，显示空数据状态。\n- “编辑”和“发起流程”使用左右并排的蓝色文字操作；点击需求行仍可进入详情并保留流程评审联动选中状态。\n\n## 大量数据\n\n“已受理”可能包含大量记录。正式接入时每次按需加载 20 条，切换受理分组或筛选条件后回到第一页；分组数量显示全量结果，列表只渲染当前页，后续数据通过翻页或继续加载获取。当前原型使用少量脱敏本地夹具演示规则。\n\n当前预设需求状态为新建、已受理、已实现；原“未处理”映射为“新建”，原“已审批”映射为“已受理”。名称、颜色和顺序应由正式对象配置提供。\n\n**需求来源：** [IPD 需求 7795](http://ipd.hoteamsoft.com/story-view-7795-0--story.html#app=product)。",
+    "requirements-statistics-page-overview": "# 统计门户总览\n\n统计门户用于从企业视角查看原始需求和产品需求。页面由对象入口、统一查询条件、9 项核心指标、4 张状态分布图、2 张需求类型分布图和需求新增趋势组成。\n\n所有统计内容受当前查询条件控制；图表点击用于打开明细钻取说明，不在本期重复实现原始需求库或产品需求库。\n\n> 页面数量与趋势为脱敏本地夹具，不代表测试或生产环境真实数据。",
+    "statistics-filter-scope": "# 统计查询条件\n\n基础条件包括需求对象、需求类型和创建时间；展开后增加编码/名称、提出人、创建人、所属部门和优先级。查询后统一刷新指标与图表，重置恢复默认条件。\n\n图表工具栏打开的是 768px 居中设置弹窗，复用同一套筛选字段；弹窗支持全屏、关闭、查询和重置。\n\n“全部需求”时两类对象的需求类型体系不同，因此需求类型不可筛选；选择单一对象后只显示该对象的类型选项。",
+    "statistics-core-metrics": "# 需求核心指标\n\n当前共 11 项：全部需求、原始需求、新建原始需求、已提交原始需求、已受理原始需求、已拒绝原始需求、产品需求、流程中产品需求、已发布产品需求、已受理产品需求、已实现产品需求。\n\n指标可点击并在右侧抽屉中说明目标页面及已应用的需求对象、需求类型和其他筛选条件；“新建原始需求”额外带入“生命周期=新建”。\n\n归档数据、权限和时间边界尚无正式接口证据，需产品与数据口径确认后接入。",
+    "statistics-analysis-charts": "# 需求类型与新增趋势\n\n分析区固定为“原始需求类型分布”“产品需求类型分布”和“需求新增趋势”三张独立卡片，宽屏下三列等宽展示。选择单一需求对象时，只保留对应对象的类型分布卡片和新增趋势卡片。\n\n- **原始需求类型分布 / 产品需求类型分布**：两类需求按各自对象内总量计算占比，不使用共同分母；移除图表上方重复的对象名称、总量和“对象内占比”说明，每根柱子顶部直接显示“数量 + 对象内百分比”；点击类型只钻取明细，不改写整页筛选。\n- **需求新增趋势**：按创建月份展示原始需求新增与产品需求新增两条折线，图内文字统一为 12px。\n\n正式接入时需确认月份边界、时区、归档/删除数据是否计入，以及真实钻取路由和参数映射。"
+  },
+  "assetMap": {},
+  "directory": {
+    "nodes": [
+      {
+        "type": "folder",
+        "id": "directory-pages",
+        "title": "页面",
+        "defaultExpanded": true,
+        "children": [
+          { "type": "route", "id": "route-home", "title": "首页｜需求工作台", "route": "home" },
+          { "type": "route", "id": "route-statistics", "title": "统计门户｜需求统计", "route": "statistics" }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-documents",
+        "title": "需求文档",
+        "defaultExpanded": true,
+        "children": [
+          { "type": "markdown", "id": "requirement-prd", "title": "【3DPlaza】需求看板和统计需求规格说明书", "markdownPath": "docs/【3DPlaza】需求看板和统计需求规格说明书.md" },
+          { "type": "markdown", "id": "requirements-overview", "title": "需求标注总览", "markdownPath": "docs/requirements-overview.md" },
+          { "type": "markdown", "id": "verification-open-items", "title": "验收重点与待确认项", "markdownPath": "docs/verification-and-open-items.md" }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-test-cases",
+        "title": "测试用例",
+        "defaultExpanded": true,
+        "children": [
+          { "type": "markdown", "id": "requirement-test-document", "title": "【3DPlaza】需求看板和统计测试用例", "markdownPath": "docs/【3DPlaza】需求看板和统计测试用例.md" },
+          { "type": "link", "id": "requirement-test-cases-xlsx", "title": "表格用例（XLSX）", "href": "{{REQUIREMENT_TEST_CASES_XLSX_URL}}", "target": "blank" },
+          { "type": "link", "id": "requirement-test-cases-csv", "title": "禅道导入用例（CSV）", "href": "{{REQUIREMENT_TEST_CASES_CSV_URL}}", "target": "blank" }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-reference-links",
+        "title": "资料链接",
+        "defaultExpanded": true,
+        "children": [
+          { "type": "link", "id": "link-current-main-spec", "title": "当前原型主规格", "href": "/?projectId=3dplaza&p=1030-requirement-statistics-copy&spec=1", "target": "blank" },
+          { "type": "link", "id": "link-ipd-story-7795", "title": "需求来源｜IPD 需求 7795", "href": "http://ipd.hoteamsoft.com/story-view-7795-0--story.html#app=product", "target": "blank" },
+          { "type": "link", "id": "link-1030-version-scope", "title": "1030 版本范围", "href": "https://www.feishu.cn/sheets/ZMMJsv12chvLv3ttOhZcL1sunbb", "target": "blank" },
+          { "type": "link", "id": "link-requirement-spec", "title": "云PLM 需求管理功能规格", "href": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif", "target": "blank" },
+          { "type": "link", "id": "link-requirement-scenarios", "title": "需求管理业务场景", "href": "https://www.feishu.cn/docx/RAF1dnLmLoTXnCx5bivcyl3Unsg", "target": "blank" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "server": {
+    "host": "localhost",
+    "lanHost": "10.11.202.66",
+    "skipLanPreviewAuth": false,
+    "enableCommandAPI": false
+  },
+  "projectDefaults": {
+    "defaultTheme": null
+  },
+  "projectInfo": {
+    "description": null
+  },
+  "cloudPublishing": {
+    "vercel": {
+      "token": "",
+      "projectName": "",
+      "teamId": ""
+    },
+    "cloudflarePages": {
+      "apiToken": "",
+      "accountId": "",
+      "projectName": "",
+      "productionBranch": "main"
+    },
+    "githubPages": {
+      "repository": "",
+      "branch": "gh-pages",
+      "sourceDirectory": "/"
+    },
+    "publishSettings": {
+      "includeSource": false,
+      "visibleTargets": [
+        "axhub"
+      ]
+    }
+  }
+}

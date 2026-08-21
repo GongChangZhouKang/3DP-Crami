@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "3dplaza-prototype-foundation",
+    "targetPath": "prototypes/3dplaza-prototype-foundation",
+    "filePath": ".axhub/make/comments/0b3c69606f05b31ecb670febfa88b1853b18ebfc6a06b4c57c01aeafa9e893a0.json"
+  },
+  "comments": [
+    {
+      "label": "span(\"⌃\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > div > div > aside > nav > section:nth-of-type(1) > button > span:nth-of-type(3)",
+          "#root div > div > div > aside > nav > section:nth-of-type(1) > button > span:nth-of-type(3)"
+        ],
+        "fingerprint": "span|class=fd-nav-chevron|text=⌃",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      },
+      "marker": {
+        "clientX": 193.60000610351562,
+        "clientY": 112.80000305175781,
+        "documentX": 193.60000610351562,
+        "documentY": 112.80000305175781,
+        "xPercent": 9.490196377623315,
+        "y": 112.80000305175781,
+        "isFixed": true,
+        "offsetX": 6.600006103515625,
+        "offsetY": 16.800003051757812,
+        "dirtySince": 1786450597492
+      },
+      "id": "9ba1c029-b7ba-406a-bf9f-9dc914e5c795",
+      "state": "completed",
+      "comment": "这个箭头为什么很奇怪",
+      "pageScope": "/prototypes/3dplaza-prototype-foundation",
+      "provider": "codex",
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1786451098202,
+      "message": "AI 编辑完成",
+      "code": null
+    },
+    {
+      "label": "span(\"⌄\")",
+      "locator": {
+        "selectors": [
+          ".fd-tenant-chevron",
+          "body > div > div > div > header > div:nth-of-type(1) > button > span:nth-of-type(2)",
+          "#root div > div > header > div:nth-of-type(1) > button > span:nth-of-type(2)"
+        ],
+        "fingerprint": "span|class=fd-tenant-chevron|text=⌄",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 188.8000030517578,
+        "clientY": 29.600006103515625,
+        "documentX": 188.8000030517578,
+        "documentY": 29.600006103515625,
+        "xPercent": 9.254902110380286,
+        "y": 29.600006103515625,
+        "isFixed": true,
+        "offsetX": 4.8000030517578125,
+        "offsetY": 12.600006103515625,
+        "dirtySince": 1786450608883
+      },
+      "id": "566b8092-ded4-4331-832c-6da04daa9f67",
+      "state": "completed",
+      "comment": "这个下拉箭头也是",
+      "pageScope": "/prototypes/3dplaza-prototype-foundation",
+      "provider": "codex",
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1786451098202,
+      "message": "AI 编辑完成",
+      "code": null
+    },
+    {
+      "label": "button(\"布局配置\")",
+      "locator": {
+        "selectors": [
+          ".fd-layout-config-button",
+          ".fd-secondary-button.fd-layout-config-button",
+          "body > div > div > div > div > section > main > article > div > section > header > div:nth-of-type(2) > button:nth-of-type(6)",
+          "#root div > div > div > section > main > article > div > section > header > div:nth-of-type(2) > button:nth-of-type(6)"
+        ],
+        "fingerprint": "button|class=fd-secondary-button.fd-layout-config-button|text=布局配置",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          2,
+          1,
+          6
+        ]
+      },
+      "marker": {
+        "clientX": 2482.666748046875,
+        "clientY": 430.3333740234375,
+        "documentX": 2482.666748046875,
+        "documentY": 430.3333740234375,
+        "xPercent": 96.97916984558105,
+        "y": 430.3333740234375,
+        "isFixed": false,
+        "offsetX": 44,
+        "offsetY": 11.000030517578125,
+        "dirtySince": 1786517329599
+      },
+      "id": "76e32030-cd32-4e93-91f8-b3800be87c13",
+      "state": "completed",
+      "comment": "布局配置按钮放到整个标签页面右上角",
+      "pageScope": "prototypes/3dplaza-prototype-foundation::page::configurable-layout",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1786518117028,
+      "message": "AI 编辑完成",
+      "code": null
+    },
+    {
+      "label": "button(\"收起 ⌃\")",
+      "locator": {
+        "selectors": [
+          ".fd-text-button",
+          "body > div > div > div > div > section > main > article > div > section > section > div > button:nth-of-type(3)",
+          "#root div > div > div > section > main > article > div > section > section > div > button:nth-of-type(3)"
+        ],
+        "fingerprint": "button|class=fd-text-button|text=收起 ⌃",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          10,
+          2
+        ]
+      },
+      "marker": {
+        "clientX": 2033.3333740234375,
+        "clientY": 362.3333435058594,
+        "documentX": 2033.3333740234375,
+        "documentY": 362.3333435058594,
+        "xPercent": 79.42708492279053,
+        "y": 362.3333435058594,
+        "isFixed": false,
+        "offsetX": 30.2396240234375,
+        "offsetY": 1.333343505859375,
+        "dirtySince": 1786517279859
+      },
+      "id": "8860e739-fc4e-4a63-b380-501e4a3184ff",
+      "state": "completed",
+      "comment": "条件收起后应该只保留一行查询条件，并可再次展开",
+      "pageScope": "prototypes/3dplaza-prototype-foundation::page::configurable-layout",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1786518117028,
+      "message": "AI 编辑完成",
+      "code": null
+    },
+    {
+      "label": "label",
+      "locator": {
+        "selectors": [
+          ".fd-config-node-search",
+          ".fd-search-control.fd-config-node-search",
+          "body > div > div > div > div > section > main > article > div > aside > label",
+          "#root div > div > div > section > main > article > div > aside > label"
+        ],
+        "fingerprint": "label|class=fd-search-control.fd-config-node-search",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 437.3333435058594,
+        "clientY": 208.33334350585938,
+        "documentX": 437.3333435058594,
+        "documentY": 208.33334350585938,
+        "xPercent": 17.083333730697632,
+        "y": 208.33334350585938,
+        "isFixed": false,
+        "offsetX": 199.33334350585938,
+        "offsetY": 4.333343505859375,
+        "dirtySince": 1786517378121
+      },
+      "id": "11682a05-6f37-4eed-a299-7b7cd62a6e83",
+      "state": "completed",
+      "comment": "这个查询增加配置，点击查询按钮出这个，也可以配置常驻查询",
+      "pageScope": "prototypes/3dplaza-prototype-foundation::page::configurable-layout",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1786518117028,
+      "message": "AI 编辑完成",
+      "code": null
+    },
+    {
+      "label": "button[aria-label=\"打开布局配置\"]",
+      "locator": {
+        "selectors": [
+          "[aria-label=\"打开布局配置\"]",
+          ".fd-layout-config-float",
+          "body > div:nth-of-type(1) > div > div > div > section > main > article > button",
+          "#root div > div > div > section > main > article > button"
+        ],
+        "fingerprint": "button|class=fd-layout-config-float|text=布局配置",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ]
+      },
+      "marker": {
+        "clientX": 2021,
+        "clientY": 565,
+        "documentX": 2021,
+        "documentY": 565,
+        "xPercent": 99.0686274509804,
+        "y": 565,
+        "isFixed": false,
+        "offsetX": 19,
+        "offsetY": 18,
+        "dirtySince": 1786943088687
+      },
+      "id": "c0042c8d-e4be-4523-b1c7-3a39ab69c31d",
+      "state": "completed",
+      "comment": "样式有点怪，优化一下",
+      "pageScope": "prototypes/3dplaza-prototype-foundation::page::configurable-layout",
+      "provider": "codex",
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1786943331736,
+      "message": "AI 编辑完成",
+      "code": null
+    }
+  ],
+  "images": []
+}

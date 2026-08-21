@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "type": "derived-design-system",
+    "label": "3DPLAZA current screenshots x test01/UAT read-only audit x confirmed foundation and empty-state specs",
+    "urls": ["http://test01.3dplaza.cn/", "http://uat.3dplaza.cn/"],
+    "capturedAt": "2026-08-17",
+    "notes": "Current screenshots and test environments define the visible shell, page density, and empty-state presentation. Historical PRDs only supplement interaction rules. Credentials and real business data are never persisted."
+  },
+  "identity": {
+    "slug": "3dplaza-plm",
+    "title": "3DPLAZA Industrial UI V2.2.2",
+    "titleZh": "3DPLAZA 工业软件设计系统 V2.2.2",
+    "description": "A screenshot-aligned desktop PLM interface system for four confirmed page layouts.",
+    "descriptionZh": "严格依据现网壳层与页面密度，服务通用列表、树表工作区、对象查看器和新建/编辑弹窗四类布局。",
+    "version": "2.2.2"
+  },
+  "tags": {
+    "industry": ["industrial-software", "plm", "enterprise"],
+    "style": ["dense", "screenshot-aligned", "desktop", "data-heavy"],
+    "color": ["blue", "neutral"],
+    "language": ["zh-CN"]
+  },
+  "assets": {
+    "designMd": { "path": "DESIGN.md" },
+    "tokens": { "path": "assets/tokens.json" },
+    "cover": { "path": "assets/cover.svg" }
+  },
+  "tokens": {
+    "palette": {
+      "shell": "#3979F9",
+      "shellGradientStart": "#3B7FF5",
+      "shellGradientEnd": "#135AE8",
+      "primary": "#135AE8",
+      "primaryHover": "#3B7FF5",
+      "primaryActive": "#063EC2",
+      "primaryDisabledBg": "#8FBFFF",
+      "primaryDisabledText": "#B8D9FF",
+      "primarySelected": "#E8F0FD",
+      "textStrong": "#333333",
+      "text": "#444444",
+      "textSecondary": "#666666",
+      "textMuted": "#999999",
+      "emptyIcon": "#D9D9D9",
+      "emptyIconSubtle": "#F5F5F5",
+      "emptyText": "#BFBFBF",
+      "page": "#EDEFF2",
+      "surface": "#FFFFFF",
+      "header": "#F5F5F7",
+      "subtle": "#FAFAFB",
+      "border": "#E1E1E1",
+      "borderStrong": "#EBECEE",
+      "divider": "#E9E9E9",
+      "borderSubtle": "#ECEFF2",
+      "success": "#22A06B",
+      "warning": "#D99000",
+      "error": "#E63039",
+      "processing": "#7A5AF8",
+      "submitted": "#2F7FE5",
+      "completed": "#22A06B"
+    },
+    "typography": {
+      "fontFamily": "SourceHanSansSC, \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Arial, sans-serif",
+      "monoFamily": "ui-monospace, SFMono-Regular, Consolas, monospace",
+      "bodySize": "14px",
+      "bodyLineHeight": "22px",
+      "objectTitle": "16px/24px",
+      "localTitle": "16px/24px",
+      "groupTitle": "16px/24px",
+      "caption": "12px/20px"
+    },
+    "emptyState": {
+      "text": "#BFBFBF",
+      "icon": "#D9D9D9",
+      "iconSubtle": "#F5F5F5",
+      "cardIconSize": "64px",
+      "tableIconSize": "40px",
+      "gap": "8px",
+      "cardTopOffset": "64px"
+    },
+    "spacing": ["4px", "8px", "12px", "16px", "20px", "24px", "32px", "40px", "48px", "64px"],
+    "radius": { "control": "4px", "overlay": "4px" },
+    "sizes": {
+      "control": "32px",
+      "dialogControl": "40px",
+      "tableHeader": "40px",
+      "tableRow": "40px",
+      "treeNode": "40px",
+      "workbenchTabs": "40px",
+      "globalHeader": "48px",
+      "sidebar": "224px",
+      "sidebarCollapsed": "60px",
+      "objectHeader": "56px",
+      "scopeToolbar": "44px",
+      "localTree": "282px",
+      "dialogTree": "320px",
+      "dialogTitle": "48px",
+      "businessPageInset": "0px"
+    },
+    "borders": {
+      "default": "1px solid #E1E1E1",
+      "container": "1px solid #EBECEE",
+      "divider": "1px solid #E9E9E9"
+    },
+    "shadows": {
+      "raised": "0 2px 8px rgb(31 42 68 / 8%)",
+      "overlay": "0 8px 24px rgb(31 42 68 / 12%)",
+      "focus": "0 0 0 2px rgb(19 90 232 / 18%)"
+    }
+  },
+  "previewImages": [
+    { "src": "assets/cover.svg", "alt": "3DPLAZA V2.2.2 现网页面布局与空状态规范预览", "kind": "cover" }
+  ],
+  "display": {
+    "variant": "industrial-workspace-current",
+    "distributionTags": ["工业软件", "PLM", "现网忠实", "高密度", "Vue"],
+    "palette": [
+      { "name": "Shell start", "value": "#3B7FF5", "usage": "48px全局顶栏渐变起点" },
+      { "name": "Shell end", "value": "#135AE8", "usage": "全局顶栏渐变终点" },
+      { "name": "Primary", "value": "#135AE8", "usage": "主操作、链接、焦点与活动页签" },
+      { "name": "Selected", "value": "#E8F0FD", "usage": "菜单、树与表格选中底" },
+      { "name": "Surface", "value": "#FFFFFF", "usage": "连续业务工作区" },
+      { "name": "Header", "value": "#F5F5F7", "usage": "40px表头" },
+      { "name": "Text", "value": "#444444", "usage": "正文、菜单与表格" },
+      { "name": "Error", "value": "#E63039", "usage": "错误、延期与危险动作" }
+    ],
+    "typography": [
+      { "name": "正文", "sample": "对象编号、版本、状态与操作", "size": "14px", "lineHeight": "22px", "weight": 400 },
+      { "name": "对象身份", "sample": "动力模块总成 A.001", "size": "16px", "lineHeight": "24px", "weight": 600 },
+      { "name": "分组标题", "sample": "基本属性", "size": "16px", "lineHeight": "24px", "weight": 600 }
+    ],
+    "radius": [{ "name": "控件与浮层", "value": "4px" }],
+    "spacing": ["4", "8", "12", "16", "20", "24", "32", "40", "48", "64"],
+    "borders": [
+      { "name": "Control", "value": "1px solid #E1E1E1" },
+      { "name": "Workspace", "value": "1px solid #EBECEE" }
+    ],
+    "shadows": [
+      { "name": "Raised", "value": "0 2px 8px rgb(31 42 68 / 8%)" },
+      { "name": "Overlay", "value": "0 8px 24px rgb(31 42 68 / 12%)" }
+    ],
+    "usageGuidance": [
+      "业务页面固定使用48px渐变顶栏、224px侧栏和40px工作台页签；侧栏只由用户主动折叠。",
+      "只从通用列表、树表工作区、对象查看器、新建/编辑弹窗四种已确认布局中选择。",
+      "长期只以DESIGN.md和3dplaza-prototype-foundation为两个核心参考资产；先由DESIGN.md裁决，再从基座页面示例和分组规范菜单定位页面骨架、组件状态及截图说明。",
+      "组件实现优先查阅src/resources/process/3dplaza-ui-audit/10-make-design-vue-component-map.md；映射表用于跨层对照，不表示需要将Make项目全量迁移到Vue。",
+      "独立单页展厅的长滚动结构、五类历史场景模式和展厅应用壳不再作为核心资产或新原型模板。",
+      "业务工作区不增加24px大标题、卡片式筛选区或1440px居中容器。",
+      "宽表在内容区内部滚动；右侧快速预览只在页面规格明确时启用。",
+      "卡片无数据使用上部居中的64px空状态；表格无数据保留表头、滚动和分页，并在数据视口居中使用40px空状态。",
+      "使用脱敏合成数据，历史PRD只补充规则，当前环境与截图优先。"
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "3dplaza-ui-showroom",
+    "targetPath": "prototypes/3dplaza-ui-showroom",
+    "filePath": ".axhub/make/comments/873b5be69026b8b754b277ba6567278e75386d35454a21d836bce5d2022f2e5e.json"
+  },
+  "comments": [
+    {
+      "label": "span(\"3D\")",
+      "locator": {
+        "selectors": [
+          "[data-annotation-id=\"showroom-brand-mark\"]",
+          ".dp-brand-mark",
+          "body > div > div > div > header > a > span:nth-of-type(1)",
+          "#root div > div > header > a > span:nth-of-type(1)"
+        ],
+        "fingerprint": "span|class=dp-brand-mark|text=3D",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 44,
+        "clientY": 24,
+        "documentX": 44,
+        "documentY": 24,
+        "xPercent": 2.156862745098039,
+        "y": 24,
+        "isFixed": false,
+        "offsetX": 20,
+        "offsetY": 14,
+        "dirtySince": 1786441335562
+      },
+      "id": "6dd53eea-9a93-471e-831e-3dfa09f0df93",
+      "state": "completed",
+      "comment": "改为3DP",
+      "pageScope": "prototypes/3dplaza-ui-showroom::page::overview",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "div(\"默认\")",
+      "locator": {
+        "selectors": [
+          "body > div > div > div > header > div:nth-of-type(2) > div > div > label:nth-of-type(2) > div",
+          "#root div > div > header > div:nth-of-type(2) > div > div > label:nth-of-type(2) > div"
+        ],
+        "fingerprint": "div|class=ant-segmented-item-label|text=默认",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 1596.800048828125,
+        "clientY": 17.600006103515625,
+        "documentX": 1596.800048828125,
+        "documentY": 17.600006103515625,
+        "xPercent": 88.71111382378473,
+        "y": 17.600006103515625,
+        "isFixed": false,
+        "offsetX": 14.4000244140625,
+        "offsetY": 3.600006103515625,
+        "dirtySince": 1786441409361
+      },
+      "id": "fad4cdbb-80f0-43fe-a457-a54d7a8b8a79",
+      "state": "completed",
+      "comment": "紧凑 宽松 没用就去掉",
+      "pageScope": "prototypes/3dplaza-ui-showroom::page::overview",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "h1(\"桌面 PLM 设计规范展厅\")",
+      "locator": {
+        "selectors": [
+          "[data-annotation-id=\"showroom-overview-title\"]",
+          "body > div > div > div > main > article > header > div > h1",
+          "#root div > div > main > article > header > div > h1"
+        ],
+        "fingerprint": "h1|text=桌面 PLM 设计规范展厅",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 230.40000915527344,
+        "clientY": 225.60000610351562,
+        "documentX": 230.40000915527344,
+        "documentY": 225.60000610351562,
+        "xPercent": 12.800000508626303,
+        "y": 225.60000610351562,
+        "isFixed": false,
+        "offsetX": 26.400009155273438,
+        "offsetY": 14.600006103515625,
+        "dirtySince": 1786441441762
+      },
+      "id": "95ac5fd9-12b3-4fbd-88f0-cdb51ac774ad",
+      "state": "completed",
+      "comment": "云PLM 3DPlaza 设计规范和UI展厅。增加设计规范版本展示",
+      "pageScope": "prototypes/3dplaza-ui-showroom::page::overview",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "h2(\"色彩 Tokens\")",
+      "locator": {
+        "selectors": [
+          "[data-annotation-id=\"showroom-color-tokens\"]",
+          "body > div > div > div > main > article > section:nth-of-type(1) > header > div > h2",
+          "#color header > div > h2"
+        ],
+        "fingerprint": "h2|text=色彩 Tokens",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 285.6000671386719,
+        "clientY": 386.3999938964844,
+        "documentX": 285.6000671386719,
+        "documentY": 386.3999938964844,
+        "xPercent": 15.866670396592882,
+        "y": 386.3999938964844,
+        "isFixed": false,
+        "offsetX": 33.600067138671875,
+        "offsetY": 12.5999755859375,
+        "dirtySince": 1786441511304
+      },
+      "id": "8d110ee9-2af8-4e3f-ba90-7905ea8a57f5",
+      "state": "completed",
+      "comment": "色彩体系 Design Tokens",
+      "pageScope": "prototypes/3dplaza-ui-showroom::page::overview",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "h2(\"字体与数字\")",
+      "locator": {
+        "selectors": [
+          "[data-annotation-id=\"showroom-typography\"]",
+          "body > div > div > div > main > article > section:nth-of-type(2) > header > div > h2",
+          "#typography header > div > h2"
+        ],
+        "fingerprint": "h2|text=字体与数字",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 311.20001220703125,
+        "clientY": 282.3999938964844,
+        "documentX": 311.20001220703125,
+        "documentY": 1382.3999938964844,
+        "xPercent": 17.288889567057293,
+        "y": 1382.3999938964844,
+        "isFixed": false,
+        "offsetX": 59.20001220703125,
+        "offsetY": 17,
+        "dirtySince": 1786441584074
+      },
+      "id": "5ea99a5e-fe9b-4f7c-b6f4-75333fcd7141",
+      "state": "completed",
+      "comment": "字体与排版，如列表文字排版统一靠左，表单lable与输入框上下排布",
+      "pageScope": "prototypes/3dplaza-ui-showroom::page::overview",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">需求看板和统计整体流程</title>
+  <desc id="desc">用户进入三维广场后，可在首页处理本人需求，或在统计门户查询、查看指标图表并钻取明细。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker>
+    <style>
+      .bg{fill:#f8fafc}.lane{fill:#fff;stroke:#dbe3ee;stroke-width:2}.start{fill:#2563eb;stroke:#1d4ed8}.home{fill:#eff6ff;stroke:#60a5fa}.stats{fill:#ecfdf5;stroke:#34a77b}.decision{fill:#fff7ed;stroke:#e7a550}.success{fill:#eefbf4;stroke:#54ad81}.empty{fill:#fff7ed;stroke:#e7a550}.line{fill:none;stroke:#64748b;stroke-width:2;marker-end:url(#arrow)}.dash{stroke-dasharray:7 6}.title{font:700 24px "Microsoft YaHei","PingFang SC",sans-serif;fill:#0f172a}.laneTitle{font:700 19px "Microsoft YaHei","PingFang SC",sans-serif;fill:#0f172a}.label{font:600 16px "Microsoft YaHei","PingFang SC",sans-serif;fill:#0f172a}.small{font:400 14px "Microsoft YaHei","PingFang SC",sans-serif;fill:#475569}.white{fill:#fff}.caption{font:500 14px "Microsoft YaHei","PingFang SC",sans-serif;fill:#64748b}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="760" rx="20"/>
+  <text class="title" x="48" y="52">需求看板和统计｜整体流程</text>
+  <text class="caption" x="48" y="80">两条路径共享对象配置与权限边界，但完成不同任务：个人处理与企业观察。</text>
+
+  <rect class="start" x="475" y="102" width="330" height="58" rx="14"/>
+  <text class="label white" x="640" y="138" text-anchor="middle">进入 3DPlaza</text>
+  <path class="line" d="M640 160 L640 194"/>
+  <path class="decision" d="M640 194 L755 242 L640 290 L525 242 Z"/>
+  <text class="label" x="640" y="238" text-anchor="middle">选择入口</text>
+  <text class="small" x="640" y="259" text-anchor="middle">首页或统计门户</text>
+
+  <rect class="lane" x="40" y="320" width="578" height="386" rx="18"/>
+  <rect class="lane" x="662" y="320" width="578" height="386" rx="18"/>
+  <text class="laneTitle" x="68" y="356">路径 A｜首页 · 个人需求工作</text>
+  <text class="laneTitle" x="690" y="356">路径 B｜统计门户 · 企业需求观察</text>
+  <path class="line" d="M565 270 C500 300 330 292 330 386"/>
+  <path class="line" d="M715 270 C780 300 950 292 950 386"/>
+
+  <rect class="home" x="76" y="386" width="210" height="64" rx="12"/>
+  <text class="label" x="181" y="412" text-anchor="middle">查看两张需求卡</text>
+  <text class="small" x="181" y="435" text-anchor="middle">原始需求 / 产品需求</text>
+  <rect class="home" x="330" y="386" width="244" height="64" rx="12"/>
+  <text class="label" x="452" y="412" text-anchor="middle">切换工作视角</text>
+  <text class="small" x="452" y="435" text-anchor="middle">本人关系 / 受理分组</text>
+  <rect class="home" x="76" y="488" width="210" height="64" rx="12"/>
+  <text class="label" x="181" y="514" text-anchor="middle">组合筛选</text>
+  <text class="small" x="181" y="537" text-anchor="middle">类型 · 状态 · 关键字</text>
+  <path class="decision" d="M452 478 L550 520 L452 562 L354 520 Z"/>
+  <text class="label" x="452" y="516" text-anchor="middle">有匹配数据？</text>
+  <rect class="success" x="76" y="604" width="210" height="64" rx="12"/>
+  <text class="label" x="181" y="630" text-anchor="middle">查看并处理</text>
+  <text class="small" x="181" y="653" text-anchor="middle">倒序列表 · 行级操作</text>
+  <rect class="empty" x="354" y="604" width="198" height="64" rx="12"/>
+  <text class="label" x="453" y="630" text-anchor="middle">显示空状态</text>
+  <text class="small" x="453" y="653" text-anchor="middle">无数据 / 无匹配</text>
+  <path class="line" d="M286 418 L330 418"/>
+  <path class="line" d="M452 450 C452 470 181 466 181 488"/>
+  <path class="line" d="M286 520 L354 520"/>
+  <path class="line" d="M410 552 C380 580 286 584 248 604"/>
+  <path class="line" d="M494 552 C512 576 490 584 476 604"/>
+  <text class="caption" x="334" y="578">是</text>
+  <text class="caption" x="514" y="578">否</text>
+
+  <rect class="stats" x="698" y="386" width="220" height="64" rx="12"/>
+  <text class="label" x="808" y="412" text-anchor="middle">设置查询条件</text>
+  <text class="small" x="808" y="435" text-anchor="middle">对象 · 类型 · 时间 · 扩展项</text>
+  <rect class="stats" x="966" y="386" width="238" height="64" rx="12"/>
+  <text class="label" x="1085" y="425" text-anchor="middle">执行查询</text>
+  <rect class="stats" x="698" y="488" width="220" height="64" rx="12"/>
+  <text class="label" x="808" y="514" text-anchor="middle">统一刷新</text>
+  <text class="small" x="808" y="537" text-anchor="middle">指标 · 分布 · 趋势</text>
+  <rect class="stats" x="966" y="488" width="238" height="64" rx="12"/>
+  <text class="label" x="1085" y="514" text-anchor="middle">点击指标或图形</text>
+  <text class="small" x="1085" y="537" text-anchor="middle">保留当前查询条件</text>
+  <rect class="success" x="826" y="604" width="250" height="64" rx="12"/>
+  <text class="label" x="951" y="630" text-anchor="middle">查看目标与带入条件</text>
+  <text class="small" x="951" y="653" text-anchor="middle">原始需求库 / 产品需求库</text>
+  <path class="line" d="M918 418 L966 418"/>
+  <path class="line" d="M1085 450 C1085 472 808 466 808 488"/>
+  <path class="line" d="M918 520 L966 520"/>
+  <path class="line" d="M1085 552 C1085 580 1012 584 1000 604"/>
+  <path class="line dash" d="M826 636 C740 636 710 546 698 520"/>
+  <text class="caption" x="720" y="646">返回调整条件</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "sourcePath": "E:/需求规划/20260830/云PLM原子功能.xlsx",
+  "sourceHash": "3B78AF1C61C5AA09D506CEBAA8336D3AF8204CBABE645601FE052691C7F0B42F",
+  "outputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM原子功能-需求管理映射确认.xlsx",
+  "requirement": {
+    "atoms": 151,
+    "confirmed": 52,
+    "confirmedExisting": 43,
+    "confirmedSupplement": 9,
+    "supplementalDetails": 6,
+    "supplementalMappings": 9,
+    "exactFeishuLinks": 151,
+    "pending": 0
+  },
+  "totals": {
+    "atoms": 324,
+    "queue": 157,
+    "unresolved": 18,
+    "index": 373,
+    "mappings": 408,
+    "nfr": 76
+  },
+  "renderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/final-renders"
+}

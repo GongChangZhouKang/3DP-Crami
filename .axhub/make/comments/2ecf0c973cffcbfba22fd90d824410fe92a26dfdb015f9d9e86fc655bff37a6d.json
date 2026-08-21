@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "ai-product-rd-command-center",
+    "targetPath": "prototypes/ai-product-rd-command-center",
+    "filePath": ".axhub/make/comments/2ecf0c973cffcbfba22fd90d824410fe92a26dfdb015f9d9e86fc655bff37a6d.json"
+  },
+  "comments": [
+    {
+      "label": "nav[aria-label=\"主视图切换\"]",
+      "locator": {
+        "selectors": [
+          "[aria-label=\"主视图切换\"]",
+          ".view-switcher",
+          "body > div > div > main > nav",
+          "#root div > main > nav"
+        ],
+        "fingerprint": "nav|class=view-switcher|text=链路蓝图全景 · 下钻作战计划进度 · SOP · 资产",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 493.6000061035156,
+        "clientY": 352.8000183105469,
+        "documentX": 493.6000061035156,
+        "documentY": 352.8000183105469,
+        "xPercent": 24.19607873056449,
+        "y": 352.8000183105469,
+        "isFixed": false,
+        "offsetX": 193.60000610351562,
+        "offsetY": 2.050018310546875,
+        "dirtySince": 1787101038642
+      },
+      "id": "75d2cd2f-69a0-4a00-a196-7df8725ef94a",
+      "state": "idle",
+      "comment": "切换 不上下跳动",
+      "pageScope": "prototypes/ai-product-rd-command-center::page::overview",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

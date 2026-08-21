@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-11T13:20:00+08:00",
+  "browser": "Google Chrome extension session",
+  "status": "runtime-implemented-and-passed",
+  "pages": [
+    {
+      "page": "home",
+      "capture": "./render-home.jpg",
+      "width": 2550,
+      "height": 1435,
+      "sha256": "0571535f79bf5da8a03da7c824ed18744e197af89e95f07ae6abd64f9cc277dd",
+      "checks": {
+        "sourceViewportMatched": true,
+        "fullCanvasVisible": true,
+        "requirementCardInFirstScreen": true,
+        "unrelatedExistingModulesPreserved": true
+      }
+    },
+    {
+      "page": "statistics",
+      "capture": "./render-statistics.jpg",
+      "width": 2048,
+      "height": 1146,
+      "sha256": "3d3054dabd418f52fb061e57bd54d586033301414856e6d88c56f774b399c4ca",
+      "sourceStage": { "width": 2550, "height": 1435 },
+      "fitScale": 0.7986062718,
+      "checks": {
+        "fullCanvasVisible": true,
+        "horizontalOverflow": false,
+        "allEightObjectCardsVisible": true,
+        "rawAndProductDimensionsSeparated": true
+      }
+    }
+  ],
+  "runtimeChecks": {
+    "specLoadedInMake": true,
+    "homeNavigation": true,
+    "statisticsNavigation": true,
+    "homeCoreInteractions": true,
+    "statisticsCoreInteractions": true,
+    "responsive1920x1080": true,
+    "responsive1440x900": true,
+    "pageHorizontalOverflow": false,
+    "captureConsoleErrors": 0,
+    "captureConsoleWarnings": 0,
+    "report": "./visual-check/runtime-validation.json"
+  },
+  "gate": "主规格已确认，Vue + Ant Design Vue 运行态已实现并验收通过"
+}

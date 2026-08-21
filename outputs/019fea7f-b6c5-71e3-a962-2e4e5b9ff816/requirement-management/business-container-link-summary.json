@@ -1,0 +1,43 @@
+{
+  "valid": true,
+  "sourceHashes": {
+    "atomic": "E8E3C80FE0E52765D8BBCF65B550C6E327A402C0A9F36C5B914997FD229ECD7B",
+    "baseline": "1022E426C4DD6A4368A58CA22BC04D2DFB89FE4B615C7BCD22ABD75DDB73BB42"
+  },
+  "outputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM功能基线-业务容器三项精确链接.xlsx",
+  "formalPath": "E:/需求规划/20260830/云PLM功能基线.xlsx",
+  "backupPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM功能基线-业务容器三项链接补充前备份.xlsx",
+  "outputHash": "750BEE3C729EFE373C7DEB4BBA00894DC19C4584CA1D05DBFB38ECD0784EACD8",
+  "formalHash": "750BEE3C729EFE373C7DEB4BBA00894DC19C4584CA1D05DBFB38ECD0784EACD8",
+  "updatedRows": [
+    {
+      "row": 2807,
+      "atomId": "CF-092",
+      "detailId": "DF-BL-002807",
+      "path": "模板管理 > 模板管理 > 产品库模板 > 模板启停",
+      "sourceLink": "https://www.feishu.cn/docx/Pdyydm4Ewo3lXjx1eAaclj4ynNb#doxcnO9oCIluCMv6bIj7nTvlLSe",
+      "anchorTag": "li",
+      "anchorText": "模板启停按钮：切换模板为启用或停用状态"
+    },
+    {
+      "row": 2808,
+      "atomId": "CF-106",
+      "detailId": "DF-BL-002808",
+      "path": "模板管理 > 模板管理 > 知识库模板 > 模板启停",
+      "sourceLink": "https://www.feishu.cn/docx/Pdyydm4Ewo3lXjx1eAaclj4ynNb#doxcnLhIv9VuYtxHDdnkFiw2pje",
+      "anchorTag": "li",
+      "anchorText": "模板启停按钮：切换模板为启用或停用状态"
+    },
+    {
+      "row": 2809,
+      "atomId": "CF-117",
+      "detailId": "DF-BL-002809",
+      "path": "知识库 > 知识库 > 存储库 > 存储库启停",
+      "sourceLink": "https://www.feishu.cn/docx/Pdyydm4Ewo3lXjx1eAaclj4ynNb#doxcnyZ1Ed0WzJKDdDJ8cVtf2Ke",
+      "anchorTag": "p",
+      "anchorText": "点击启停，切换为对象的启用或停用状态。"
+    }
+  ],
+  "unchangedFields": "A:N and P preserved for rows 2807:2809",
+  "renderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/business-container-link-final-renders"
+}

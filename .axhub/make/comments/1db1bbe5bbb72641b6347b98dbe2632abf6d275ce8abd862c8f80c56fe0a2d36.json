@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "touch-and-talk-annotation-demo",
+    "targetPath": "prototypes/touch-and-talk-annotation-demo",
+    "filePath": ".axhub/make/comments/1db1bbe5bbb72641b6347b98dbe2632abf6d275ce8abd862c8f80c56fe0a2d36.json"
+  },
+  "comments": [
+    {
+      "locator": {
+        "selectors": [
+          "body > div > main > div > article > section > div:nth-of-type(1) > p:nth-of-type(2)",
+          "#root main > div > article > section > div:nth-of-type(1) > p:nth-of-type(2)"
+        ],
+        "fingerprint": "p|text=23123",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      "textChange": {
+        "before": "除了语音以外，还有这些辅助使用方式。",
+        "after": "23123"
+      },
+      "label": "p(\"23123\")",
+      "marker": {
+        "clientX": 848.7999877929688,
+        "clientY": 405.6000671386719,
+        "documentX": 848.7999877929688,
+        "documentY": 405.6000671386719,
+        "xPercent": 41.60784253887101,
+        "y": 405.6000671386719,
+        "isFixed": false,
+        "offsetX": 176,
+        "offsetY": 22.9500732421875,
+        "dirtySince": 1786443121290
+      },
+      "id": "c65553b8-7058-49bb-b9dd-ec9234f00403",
+      "state": "idle",
+      "pageScope": "prototypes/touch-and-talk-annotation-demo::page::common-tips",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "p(\"除了语音以外，还有这些辅助使用方式。\")",
+      "locator": {
+        "selectors": [
+          "body > div > main > div > article > section > div:nth-of-type(1) > p:nth-of-type(2)",
+          "#root main > div > article > section > div:nth-of-type(1) > p:nth-of-type(2)"
+        ],
+        "fingerprint": "p|text=除了语音以外，还有这些辅助使用方式。",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      "marker": {
+        "clientX": 956.7999877929688,
+        "clientY": 398.3999938964844,
+        "documentX": 956.7999877929688,
+        "documentY": 398.3999938964844,
+        "xPercent": 46.901960185929845,
+        "y": 398.3999938964844,
+        "isFixed": false,
+        "offsetX": 284,
+        "offsetY": 15.75,
+        "dirtySince": 1786443099203
+      },
+      "id": "58fb859c-9ad2-44e7-8331-d1633ac03724",
+      "state": "idle",
+      "comment": "123",
+      "pageScope": "prototypes/touch-and-talk-annotation-demo::page::common-tips",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,2177 @@
+[
+  {
+    "row": 713,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-原始需求",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 714,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-原始需求",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 715,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-原始需求",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 716,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-原始需求",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 717,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-原始需求",
+      "添加",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 718,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-原始需求",
+      "移除",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 719,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 720,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 721,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 722,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 723,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 724,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "添加",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 725,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "编辑",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 726,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-需求规格书",
+      "移除",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 727,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 728,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 729,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 730,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 731,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 732,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "添加",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 733,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-相关项目",
+      "移除",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 734,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 735,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 736,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 737,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 738,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 739,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "添加",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 740,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "编辑",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 741,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-产品任务书",
+      "移除",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 742,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 743,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "列表控件：导出",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 744,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 745,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 746,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 747,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 748,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "下发",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 749,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "取消",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 750,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "删除",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 751,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "批量编辑",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 752,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-任务",
+      "移除",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 753,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-交付物",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 754,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-交付物",
+      "列表控件：导出",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 755,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-交付物",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 756,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-交付物",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 757,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-交付物",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 758,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-附件",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 759,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-附件",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 760,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-附件",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 761,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-附件",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 762,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-流程",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 763,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-流程",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 764,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-流程",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 765,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-流程",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 766,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-权限",
+      "成员查询",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 767,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-权限",
+      "任职信息查询",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 768,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-权限",
+      "刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 769,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-日志",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 770,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-日志",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 771,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-日志",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 772,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "个人工作区",
+      "我的产品需求",
+      null,
+      "产品需求对象查看器-日志",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 773,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "列表控件：查询",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 774,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "列表控件：筛选",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 775,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 776,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 777,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 778,
+    "before": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 779,
+    "before": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      "原始需求库",
+      "列表控件：查询",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 780,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "列表控件：筛选",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "原始需求库",
+      null,
+      null,
+      "导出",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 781,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "列表控件：查询",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 782,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "列表控件：筛选",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 783,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "列表控件：刷新",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 784,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "列表控件：设置",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 785,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "列表控件：保存布局",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 786,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      "导出",
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "列表控件：全屏",
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "row": 787,
+    "before": [
+      null,
+      "PDM",
+      null,
+      null,
+      null,
+      "原始需求库",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "after": [
+      null,
+      "PDM",
+      "产品数据管理",
+      "产品需求库",
+      null,
+      null,
+      "新建",
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

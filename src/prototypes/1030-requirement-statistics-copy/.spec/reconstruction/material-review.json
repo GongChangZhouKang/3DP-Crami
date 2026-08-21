@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "prototype": "1030-requirement-statistics",
+  "sourceImages": [
+    {
+      "id": "home-live",
+      "path": "./sources/01-home-live.png",
+      "role": "首页结构、卡片位置和视觉密度的一等证据"
+    },
+    {
+      "id": "statistics-live",
+      "path": "./sources/02-statistics-live.png",
+      "role": "统计门户对象入口、筛选、指标和图表排布的一等证据"
+    }
+  ],
+  "decisions": [
+    {
+      "element": "3DPlaza 标识",
+      "representation": "svg",
+      "reason": "品牌字标以矢量/文本重建，保证不同视口清晰，不复制截图水印。"
+    },
+    {
+      "element": "全局壳层、卡片、表格与控件",
+      "representation": "html",
+      "reason": "均为可交互 UI，使用 HTML/CSS 重建，后续由 Vue + Ant Design Vue 实现。"
+    },
+    {
+      "element": "环图、趋势图与分类条形图",
+      "representation": "svg",
+      "reason": "统计图形使用 CSS/SVG 表达，不把源截图中的图表扁平化成位图。"
+    },
+    {
+      "element": "源截图",
+      "representation": "flatten-in-page",
+      "reason": "仅在主规格的来源对比区展示，不进入运行态页面。"
+    }
+  ],
+  "generatedRasterAssets": [],
+  "note": "本期无需新增生成式位图素材；所有新增需求内容均为业务 UI 和数据图形。"
+}

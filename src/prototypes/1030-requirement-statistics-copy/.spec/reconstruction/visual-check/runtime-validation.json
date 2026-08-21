@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "validatedAt": "2026-08-12",
+  "runtime": {
+    "home": "#page=home",
+    "statistics": "#page=statistics",
+    "framework": "Vue 3.5 + Ant Design Vue 4.2",
+    "host": "Axhub Make React wrapper with compiled Vue ES module"
+  },
+  "build": {
+    "vueTypecheck": "passed",
+    "requirementsEmbedBuild": "passed",
+    "rootTypeScriptDirect": "passed",
+    "axhubSingleEntryBuild": "passed",
+    "appReady": "passed"
+  },
+  "interaction": {
+    "navigation": {
+      "makePageDirectory": [
+        "统计门户"
+      ],
+      "standaloneHomeNavigationCount": 0,
+      "prototypeTitleReturnsHome": "passed",
+      "firstWorkbenchTabReturnsHome": "passed",
+      "statisticsMenuNavigation": "passed",
+      "outerPageAndIframeHashSynchronization": "passed"
+    },
+    "homeBucketRows": 2,
+    "homeCreatedRows": 5,
+    "homeSearchRows": 1,
+    "homeRowActionMessage": "passed",
+    "homeMaximizeRestore": "passed",
+    "statisticsRawFilter": {
+      "total": 148,
+      "raw": 148,
+      "product": 0
+    },
+    "statisticsResetTotal": 236,
+    "statisticsCategoryFilter": {
+      "category": "性能需求",
+      "total": 69,
+      "raw": 43,
+      "product": 26
+    },
+    "statisticsLegendToggle": "passed",
+    "statisticsMaximizeRestore": "passed",
+    "statisticsDrilldownTarget": "产品数据管理 / 原始需求库"
+  },
+  "responsive": [
+    {
+      "viewport": "1920x1080",
+      "pageHorizontalOverflow": 0,
+      "businessPageHorizontalOverflow": 0,
+      "homeRequirementCardTop": 500,
+      "homeRequirementCardBottom": 970,
+      "homeRequirementCardVisibleInFirstScreen": true
+    },
+    {
+      "viewport": "1440x900",
+      "pageHorizontalOverflow": 0,
+      "businessPageHorizontalOverflow": 0,
+      "homeColumns": 2,
+      "statisticsObjectColumns": 4,
+      "statisticsKpiColumns": 3
+    }
+  ],
+  "console": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "screenshots": [
+    "runtime-home-2048x1146.jpg",
+    "runtime-statistics-2048x1146.jpg",
+    "runtime-statistics-1440x900.jpg"
+  ]
+}

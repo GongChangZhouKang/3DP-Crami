@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "1030-requirement-statistics-copy",
+    "targetPath": "prototypes/1030-requirement-statistics-copy",
+    "filePath": ".axhub/make/comments/b4c962cb6ee6e042e0edb45647842028f50e697d4bd313b9f7acd26cf6402b17.json"
+  },
+  "comments": [
+    {
+      "label": "label(\"提出人\")",
+      "locator": {
+        "selectors": [
+          "body > div:nth-of-type(1) > div > div > div > section > main > main > section:nth-of-type(2) > div:nth-of-type(1) > label:nth-of-type(2)",
+          "#root div > div > div > section > main > main > section:nth-of-type(2) > div:nth-of-type(1) > label:nth-of-type(2)"
+        ],
+        "fingerprint": "label|text=提出人",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 625.3333740234375,
+        "clientY": 280,
+        "documentX": 625.3333740234375,
+        "documentY": 280,
+        "xPercent": 33.35111328125,
+        "y": 280,
+        "isFixed": false,
+        "offsetX": 57.3333740234375,
+        "offsetY": 24.333328247070312,
+        "dirtySince": 1787281430534
+      },
+      "id": "76772a29-8219-4a68-844f-d16919d9a19f",
+      "state": "completed",
+      "comment": "去掉，非共有的内置基本属性",
+      "pageScope": "prototypes/1030-requirement-statistics-copy::page::statistics",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "div(\"需求编码/名称创建人所属部门全部部门\")",
+      "locator": {
+        "selectors": [
+          ".is-advanced",
+          ".rq-filter-row.is-advanced",
+          "body > div > div > div > div > section > main > main > section:nth-of-type(2) > div:nth-of-type(1)",
+          "#root div > div > div > section > main > main > section:nth-of-type(2) > div:nth-of-type(1)"
+        ],
+        "fingerprint": "div|class=rq-filter-row.is-advanced|text=需求编码/名称创建人所属部门全部部门",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 264,
+        "clientY": 252.66668701171875,
+        "documentX": 264,
+        "documentY": 252.66668701171875,
+        "xPercent": 14.08,
+        "y": 252.66668701171875,
+        "isFixed": false,
+        "offsetX": 20,
+        "offsetY": 12.66668701171875,
+        "dirtySince": 1787281856451
+      },
+      "id": "d6b30ba3-517b-4be1-95d8-f4f0a71959af",
+      "state": "completed",
+      "comment": "条件减少后，布局优化",
+      "pageScope": "prototypes/1030-requirement-statistics-copy::page::statistics",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "div#__axhub_annotation_host__ >> td(\"1030 需求看板和需求统计\")",
+      "locator": {
+        "selectors": [
+          "[data-axhub-annotation-comment-target-id=\"directory-markdown-requirement-prd-markdown-2-row-4-1\"]",
+          "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > div > div > div > table:nth-of-type(1) > tbody > tr:nth-of-type(5) > td:nth-of-type(2)",
+          "[data-axhub-annotation-comment-target-id=\"directory-markdown-requirement-prd-markdown-2\"] tbody > tr:nth-of-type(5) > td:nth-of-type(2)"
+        ],
+        "fingerprint": "td|text=1030 需求看板和需求统计",
+        "path": [
+          25,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          4,
+          1
+        ],
+        "shadowHostChain": [
+          "#__axhub_annotation_host__"
+        ]
+      },
+      "marker": {
+        "clientX": 909.6000366210938,
+        "clientY": 423.20001220703125,
+        "documentX": 909.6000366210938,
+        "documentY": 423.20001220703125,
+        "xPercent": 44.5882370892693,
+        "y": 423.20001220703125,
+        "isFixed": true,
+        "offsetX": 281.22503662109375,
+        "offsetY": 31.899993896484375,
+        "dirtySince": 1787291433947
+      },
+      "id": "f965f6ed-1cc7-45be-9a36-87fe8812faa0",
+      "state": "completed",
+      "comment": "改成相对路径，否则发布后跳转错误",
+      "pageScope": "prototypes/1030-requirement-statistics-copy::page::home",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "div#__axhub_annotation_host__ >> td(\"原型主规格\")",
+      "locator": {
+        "selectors": [
+          "[data-axhub-annotation-comment-target-id=\"directory-markdown-requirement-prd-markdown-2-row-5-1\"]",
+          "div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > div > div > div > table:nth-of-type(1) > tbody > tr:nth-of-type(6) > td:nth-of-type(2)",
+          "[data-axhub-annotation-comment-target-id=\"directory-markdown-requirement-prd-markdown-2\"] tbody > tr:nth-of-type(6) > td:nth-of-type(2)"
+        ],
+        "fingerprint": "td|text=原型主规格",
+        "path": [
+          25,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          5,
+          1
+        ],
+        "shadowHostChain": [
+          "#__axhub_annotation_host__"
+        ]
+      },
+      "marker": {
+        "clientX": 766.4000244140625,
+        "clientY": 464,
+        "documentX": 766.4000244140625,
+        "documentY": 464,
+        "xPercent": 37.568628647748156,
+        "y": 464,
+        "isFixed": true,
+        "offsetX": 138.0250244140625,
+        "offsetY": 28.899993896484375,
+        "dirtySince": 1787291703429
+      },
+      "id": "90afbbc2-9488-4bc5-be6f-e44b4f1546ca",
+      "state": "completed",
+      "comment": "改成相对路径，否则发布后跳转错误",
+      "pageScope": "prototypes/1030-requirement-statistics-copy::page::home",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

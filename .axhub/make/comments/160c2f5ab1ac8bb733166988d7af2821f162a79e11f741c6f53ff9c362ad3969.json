@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 3,
+  "kind": "document-edit-comments",
+  "resource": {
+    "id": "160c2f5ab1ac8bb733166988d7af2821f162a79e11f741c6f53ff9c362ad3969",
+    "targetPath": "src/prototypes/bom-reverse-filter-dialogs/.spec/spec.html",
+    "filePath": ".axhub/make/comments/160c2f5ab1ac8bb733166988d7af2821f162a79e11f741c6f53ff9c362ad3969.json"
+  },
+  "comments": [
+    {
+      "label": "td(\"直接父级、完整上游链路\")",
+      "locator": {
+        "selectors": [
+          "body > main > table:nth-of-type(2) > tbody > tr:nth-of-type(4) > td:nth-of-type(2)"
+        ],
+        "fingerprint": "td|text=直接父级、完整上游链路",
+        "path": [
+          0,
+          1,
+          0,
+          17,
+          1,
+          3,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 589,
+        "clientY": 393,
+        "documentX": 589,
+        "documentY": 1593,
+        "xPercent": 30.805439330543933,
+        "y": 1593,
+        "isFixed": false,
+        "offsetX": 104.40625,
+        "offsetY": 20,
+        "dirtySince": 1787128467120
+      },
+      "id": "214f0059-313c-4479-859e-1cd55687ea70",
+      "state": "completed",
+      "comment": "这里结果页签做合并，显示一个",
+      "pageScope": "/api/projects/3dplaza/prototypes/bom-reverse-filter-dialogs/spec/content?path=spec.html",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "td(\"子件编码/名称、版本、起点 BOM 视图、有效状态、查询/重置\")",
+      "locator": {
+        "selectors": [
+          "body > main > table:nth-of-type(2) > tbody > tr:nth-of-type(2) > td:nth-of-type(2)"
+        ],
+        "fingerprint": "td|text=子件编码/名称、版本、起点 BOM 视图、有效状态、查询/重置",
+        "path": [
+          0,
+          1,
+          0,
+          17,
+          1,
+          1,
+          1
+        ]
+      },
+      "marker": {
+        "clientX": 745,
+        "clientY": 305,
+        "documentX": 745,
+        "documentY": 1505,
+        "xPercent": 38.96443514644351,
+        "y": 1505,
+        "isFixed": false,
+        "offsetX": 260.40625,
+        "offsetY": 17.59375,
+        "dirtySince": 1787128537261
+      },
+      "id": "a70c2565-0155-488b-950d-fb4daad208b8",
+      "state": "completed",
+      "comment": "这里追加引用范围：直接引用、全部上游、向上 N 层",
+      "pageScope": "/api/projects/3dplaza/prototypes/bom-reverse-filter-dialogs/spec/content?path=spec.html",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "h2(\"七步批量替换向导\")",
+      "locator": {
+        "selectors": [
+          "body > main > h2:nth-of-type(6)"
+        ],
+        "fingerprint": "h2|text=七步批量替换向导",
+        "path": [
+          0,
+          1,
+          0,
+          22
+        ]
+      },
+      "marker": {
+        "clientX": 484,
+        "clientY": 301,
+        "documentX": 484,
+        "documentY": 2101,
+        "xPercent": 25.313807531380757,
+        "y": 2101,
+        "isFixed": false,
+        "offsetX": 84.5,
+        "offsetY": 12.9375,
+        "dirtySince": 1787128618042
+      },
+      "id": "7ec37711-53e8-43ae-908b-2275904447f5",
+      "state": "completed",
+      "comment": "这里不需要，本次只做查询过程优化，不做更改相关的内容处理",
+      "pageScope": "/api/projects/3dplaza/prototypes/bom-reverse-filter-dialogs/spec/content?path=spec.html",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": [],
+  "documentPath": "src/prototypes/bom-reverse-filter-dialogs/.spec/spec.html"
+}

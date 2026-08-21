@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 3,
+  "kind": "prototype-edit-comments",
+  "resource": {
+    "id": "bom-reverse-filter-dialogs",
+    "targetPath": "prototypes/bom-reverse-filter-dialogs",
+    "filePath": ".axhub/make/comments/f03bef3923d6e6da01b9eabfb336a8d61c5a332c1c68c8a45f2105987b33fcbe.json"
+  },
+  "comments": [
+    {
+      "label": "span(\"二次过滤\")",
+      "locator": {
+        "selectors": [
+          ".filter-caption",
+          "body > div > main > div:nth-of-type(3) > div > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(2) > span",
+          "#root main > div:nth-of-type(3) > div > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(2) > span"
+        ],
+        "fingerprint": "span|class=filter-caption|text=二次过滤",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 1333.5999755859375,
+        "clientY": 262.3999938964844,
+        "documentX": 1333.5999755859375,
+        "documentY": 262.3999938964844,
+        "xPercent": 65.37254782284008,
+        "y": 262.3999938964844,
+        "isFixed": false,
+        "offsetX": 45.39990234375,
+        "offsetY": 11.599990844726562,
+        "dirtySince": 1787103716556
+      },
+      "id": "db98f71d-3435-441b-adb2-a7879f5dedc2",
+      "state": "completed",
+      "comment": "去掉",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "button(\"查询\")",
+      "locator": {
+        "selectors": [
+          ".compact",
+          ".button.compact",
+          ".primary.compact",
+          "body > div > main > div:nth-of-type(3) > div > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)",
+          "#root main > div:nth-of-type(3) > div > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)"
+        ],
+        "fingerprint": "button|class=button.primary.compact|text=查询",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          3
+        ]
+      },
+      "marker": {
+        "clientX": 1652.800048828125,
+        "clientY": 257.6000061035156,
+        "documentX": 1652.800048828125,
+        "documentY": 257.6000061035156,
+        "xPercent": 81.01961023667279,
+        "y": 257.6000061035156,
+        "isFixed": false,
+        "offsetX": 34.5999755859375,
+        "offsetY": 6.8000030517578125,
+        "dirtySince": 1787103627069
+      },
+      "id": "34fd5e38-8d2c-4689-bf43-b90308dc8c48",
+      "state": "completed",
+      "comment": "同反向查询，筛选后直接变化，不需要点击查询",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "span(\"选择 BOM 行后可继续关联变更\")",
+      "locator": {
+        "selectors": [
+          ".selection-hint",
+          "body > div > main > div:nth-of-type(3) > div > footer > span",
+          "#root main > div:nth-of-type(3) > div > footer > span"
+        ],
+        "fingerprint": "span|class=selection-hint|text=选择 BOM 行后可继续关联变更",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 420,
+        "clientY": 901.6000366210938,
+        "documentX": 420,
+        "documentY": 901.6000366210938,
+        "xPercent": 20.588235294117645,
+        "y": 901.6000366210938,
+        "isFixed": false,
+        "offsetX": 98.19998168945312,
+        "offsetY": 9.5,
+        "dirtySince": 1787103641808
+      },
+      "id": "5d55daa1-50b0-4478-83b4-a947a949a1c2",
+      "state": "completed",
+      "comment": "同反向BOM修改",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "div(\"重置查询\")",
+      "locator": {
+        "selectors": [
+          ".query-actions",
+          "body > div > main > div:nth-of-type(3) > div > div:nth-of-type(1) > aside > div:nth-of-type(2)",
+          "#root main > div:nth-of-type(3) > div > div:nth-of-type(1) > aside > div:nth-of-type(2)"
+        ],
+        "fingerprint": "div|class=query-actions|text=重置查询",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      "marker": {
+        "clientX": 540,
+        "clientY": 492,
+        "documentX": 540,
+        "documentY": 492,
+        "xPercent": 26.47058823529412,
+        "y": 492,
+        "isFixed": false,
+        "offsetX": 236.19998168945312,
+        "offsetY": 9.199981689453125,
+        "dirtySince": 1787103676951
+      },
+      "id": "ad433f50-52ff-4e42-9674-bdfa24fca377",
+      "state": "completed",
+      "comment": "同反向BOM，同步标注产品待同步修改的样式统一问题",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "h2(\"搜索\")",
+      "locator": {
+        "selectors": [
+          "body > div > main > div:nth-of-type(3) > div > div:nth-of-type(1) > aside > h2",
+          "#root main > div:nth-of-type(3) > div > div:nth-of-type(1) > aside > h2"
+        ],
+        "fingerprint": "h2|class=panel-title|text=搜索",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 340.8000183105469,
+        "clientY": 250.40000915527344,
+        "documentX": 340.8000183105469,
+        "documentY": 250.40000915527344,
+        "xPercent": 16.705883250517005,
+        "y": 250.40000915527344,
+        "isFixed": false,
+        "offsetX": 21,
+        "offsetY": 11.600006103515625,
+        "dirtySince": 1787103706148
+      },
+      "id": "2965c212-10e7-498d-9b26-de706de78803",
+      "state": "completed",
+      "comment": "改为查询，同步对此对象标注，产品需统一该类弹窗统一语言",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": 1787104240733,
+      "code": null,
+      "message": "待处理"
+    },
+    {
+      "label": "button(\"综合BOM汇总\")",
+      "locator": {
+        "selectors": [
+          "body > div > main > div:nth-of-type(3) > div > div:nth-of-type(2) > button:nth-of-type(1)",
+          "#root main > div:nth-of-type(3) > div > div:nth-of-type(2) > button:nth-of-type(1)"
+        ],
+        "fingerprint": "button|text=综合BOM汇总",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 972,
+        "clientY": 196,
+        "documentX": 972,
+        "documentY": 196,
+        "xPercent": 47.647058823529406,
+        "y": 196,
+        "isFixed": false,
+        "offsetX": 48.0374755859375,
+        "offsetY": 5.399993896484375,
+        "dirtySince": 1787104287230
+      },
+      "id": "b727715b-a8ab-464c-94b1-fa72a4821b6d",
+      "state": "completed",
+      "comment": "这个切换放到顶部 显现出来，悬浮展示，但明确为非实现部分，仅作切换使用",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "div(\"批量修改BOM搜索*编号名称重置查询BOM列表3 条结果视图类型DesignProcess层次全部层级直接上级指定层级重置BO…\")",
+      "locator": {
+        "selectors": [
+          ".dialog",
+          ".batch-dialog",
+          ".dialog.batch-dialog",
+          "body > div > main > div:nth-of-type(3) > div",
+          "#root main > div:nth-of-type(3) > div"
+        ],
+        "fingerprint": "div|class=dialog.batch-dialog|text=批量修改BOM搜索*编号名称重置查询BOM列表3 条结果视图类型",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 1020,
+        "clientY": 200,
+        "documentX": 1020,
+        "documentY": 200,
+        "xPercent": 50,
+        "y": 200,
+        "isFixed": false,
+        "offsetX": 717,
+        "offsetY": 18,
+        "dirtySince": 1787104229926
+      },
+      "id": "6052635b-c140-4f55-915d-9b4eab691f01",
+      "state": "completed",
+      "comment": "应统一为查询，",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=batch-edit",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    },
+    {
+      "label": "select[aria-label=\"规则\"]",
+      "locator": {
+        "selectors": [
+          "[aria-label=\"规则\"]",
+          "body > div > main > div:nth-of-type(3) > div > div:nth-of-type(1) > aside > div:nth-of-type(1) > label:nth-of-type(3) > span:nth-of-type(2) > select",
+          "#root main > div:nth-of-type(3) > div > div:nth-of-type(1) > aside > div:nth-of-type(1) > label:nth-of-type(3) > span:nth-of-type(2) > select"
+        ],
+        "fingerprint": "select|text=最新全部版本",
+        "path": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      "marker": {
+        "clientX": 468,
+        "clientY": 476,
+        "documentX": 468,
+        "documentY": 476,
+        "xPercent": 22.941176470588236,
+        "y": 476,
+        "isFixed": false,
+        "offsetX": 145.39999389648438,
+        "offsetY": 16.399993896484375,
+        "dirtySince": 1787104523661
+      },
+      "id": "1cd6e985-6ce3-43f0-8d19-ca223f265297",
+      "state": "idle",
+      "comment": "全部版本改为最新版本",
+      "pageScope": "/prototypes/bom-reverse-filter-dialogs#view=summary",
+      "provider": null,
+      "requestId": null,
+      "sessionId": null,
+      "updatedAt": null,
+      "message": null,
+      "code": null
+    }
+  ],
+  "images": []
+}

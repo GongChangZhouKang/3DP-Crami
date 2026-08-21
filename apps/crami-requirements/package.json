@@ -1,0 +1,33 @@
+{
+  "name": "@3dplaza/crami-requirements",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 51722 --strictPort",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "vite build",
+    "build:embed": "vite build --mode embed",
+    "sync:prototype": "node ./scripts/sync-prototype.mjs",
+    "preview": "vite preview --host 0.0.0.0 --port 41722"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "6.1.0",
+    "@crami/ui": "2.0.542-beta.27",
+    "@crami/ui-types": "2.0.186-beta.5",
+    "echarts": "5.5.1",
+    "vue": "3.2.37"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "4.6.2",
+    "less": "^4.9.0",
+    "typescript": "5.4.5",
+    "vite": "5.4.21",
+    "vue-tsc": "1.8.27"
+  },
+  "pnpm": {
+    "overrides": {
+      "vue": "3.2.37"
+    }
+  }
+}

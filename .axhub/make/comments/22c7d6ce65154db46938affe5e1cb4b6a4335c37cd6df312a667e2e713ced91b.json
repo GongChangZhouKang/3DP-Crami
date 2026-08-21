@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 3,
+  "kind": "document-edit-comments",
+  "resource": {
+    "id": "22c7d6ce65154db46938affe5e1cb4b6a4335c37cd6df312a667e2e713ced91b",
+    "targetPath": "src/prototypes/ai-product-rd-command-center/.spec/spec.md",
+    "filePath": ".axhub/make/comments/22c7d6ce65154db46938affe5e1cb4b6a4335c37cd6df312a667e2e713ced91b.json"
+  },
+  "comments": [],
+  "images": [],
+  "documentPath": "src/prototypes/ai-product-rd-command-center/.spec/spec.md"
+}

@@ -1,0 +1,48 @@
+{
+  "valid": true,
+  "outputPath": "E:\\需求规划\\20260830\\云PLM原子功能.xlsx",
+  "sourceHashes": {
+    "sourceHash": "0DC80B0B905729F2C4815BB98ADD9B21640F116CB2BD4EACD8220F04F8A2F4B0",
+    "baselineFormalHash": "C6BFA855395FEFD1961EB5810380A06B01AFA366313C0AC5BEB433C3573B26AC",
+    "baselineSnapshotHash": "C6BFA855395FEFD1961EB5810380A06B01AFA366313C0AC5BEB433C3573B26AC",
+    "menuFormalHash": "A18C32E8F6823E3DC118D10D1F6AFC5163BD9BA67AFA8FA3BD857647EEFDB905",
+    "menuSnapshotHash": "A18C32E8F6823E3DC118D10D1F6AFC5163BD9BA67AFA8FA3BD857647EEFDB905"
+  },
+  "statusCounts": {
+    "明确对应": 99,
+    "跨模块对应": 0,
+    "部分对应": 42,
+    "待确认": 1,
+    "无对应": 9
+  },
+  "totals": {
+    "atoms": 324,
+    "queue": 157,
+    "unresolved": 94,
+    "index": 367,
+    "mappings": 399,
+    "nfr": 76
+  },
+  "newRecords": {
+    "atoms": 151,
+    "clear": 99,
+    "partial": 42,
+    "pending": 1,
+    "unmapped": 9,
+    "queue": 52,
+    "index": 261,
+    "mappings": 224,
+    "nfr": 8,
+    "baselineRowsAdded": 0
+  },
+  "changedSheets": [
+    "README",
+    "模块清单",
+    "原子功能",
+    "映射待确认",
+    "细分功能索引",
+    "原子细分映射",
+    "非功能要求"
+  ],
+  "renderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/after-renders"
+}

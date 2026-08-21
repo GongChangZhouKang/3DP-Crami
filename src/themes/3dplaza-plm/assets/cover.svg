@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">3DPLAZA 工业 UI 设计系统 V2.2.1</title>
+  <desc id="desc">按当前系统还原的应用壳与通用列表、树表工作区、对象查看器、新建编辑弹窗四类页面。</desc>
+  <defs>
+    <linearGradient id="shell" x1="0" x2="1"><stop stop-color="#3B7FF5"/><stop offset="1" stop-color="#135AE8"/></linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="#EDEFF2"/>
+  <rect width="1440" height="48" fill="url(#shell)"/>
+  <text x="20" y="32" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="24" font-weight="700">3DPlaza</text>
+  <text x="136" y="30" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="12">演示租户</text>
+  <circle cx="1332" cy="24" r="14" fill="#FFFFFF" fill-opacity=".95"/><text x="1328" y="29" fill="#135AE8" font-family="Arial,sans-serif" font-size="12">A</text>
+  <text x="1354" y="29" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13">演示用户</text>
+  <rect y="48" width="224" height="852" fill="#FFFFFF"/>
+  <path d="M224 48V900" stroke="#EBECEE"/>
+  <rect x="14" y="62" width="196" height="32" rx="4" fill="#FFFFFF" stroke="#E1E1E1"/>
+  <text x="28" y="83" fill="#999999" font-family="Arial,sans-serif" font-size="12">导航搜索</text>
+  <g font-family="Arial,sans-serif" font-size="14">
+    <text x="18" y="130" fill="#666666" font-weight="700">基座页面</text>
+    <rect x="14" y="145" width="196" height="40" rx="4" fill="#E8F0FD"/><text x="50" y="170" fill="#135AE8">通用列表</text><rect x="26" y="157" width="16" height="16" rx="3" fill="#3B7FF5"/>
+    <text x="50" y="214" fill="#666666">树表工作区</text><rect x="26" y="201" width="16" height="16" rx="3" fill="#3B7FF5"/>
+    <text x="50" y="258" fill="#666666">对象查看器</text><rect x="26" y="245" width="16" height="16" rx="3" fill="#3B7FF5"/>
+    <text x="50" y="302" fill="#666666">新建/编辑弹窗</text><rect x="26" y="289" width="16" height="16" rx="3" fill="#3B7FF5"/>
+  </g>
+  <rect x="224" y="48" width="1216" height="40" fill="#EAF1FF"/>
+  <rect x="236" y="54" width="112" height="34" rx="4" fill="#FFFFFF"/><text x="260" y="77" fill="#135AE8" font-family="Arial,sans-serif" font-size="13">通用列表</text>
+  <g transform="translate(248 112)" font-family="Arial,sans-serif">
+    <text x="0" y="24" fill="#333333" font-size="22" font-weight="700">现网页面驱动 · 四类稳定布局</text>
+    <text x="0" y="50" fill="#666666" font-size="13">连续白色工作区、紧凑工具栏、40px宽表和明确对象上下文</text>
+    <g transform="translate(0 82)">
+      <g><rect width="556" height="244" fill="#FFFFFF" stroke="#EBECEE"/><rect x="0" y="0" width="150" height="244" fill="#FFFFFF" stroke="#EBECEE"/><text x="18" y="30" fill="#333333" font-size="15" font-weight="700">通用列表</text><rect x="168" y="16" width="210" height="32" rx="4" fill="#FFFFFF" stroke="#E1E1E1"/><rect x="390" y="16" width="64" height="32" rx="4" fill="#135AE8"/><rect x="168" y="62" width="370" height="40" fill="#F5F5F7"/><path d="M168 142H538M168 182H538M168 222H538" stroke="#E9E9E9"/><rect x="178" y="116" width="8" height="8" rx="4" fill="#135AE8"/><rect x="198" y="116" width="160" height="8" rx="4" fill="#E8F0FD"/></g>
+      <g transform="translate(580 0)"><rect width="556" height="244" fill="#FFFFFF" stroke="#EBECEE"/><rect width="170" height="244" fill="#FFFFFF" stroke="#EBECEE"/><text x="18" y="30" fill="#333333" font-size="15" font-weight="700">树表工作区</text><g fill="#E8F0FD"><rect x="12" y="52" width="146" height="34" rx="4"/></g><g stroke="#E9E9E9"><path d="M190 102H538M190 142H538M190 182H538M190 222H538"/></g><rect x="190" y="62" width="348" height="40" fill="#F5F5F7"/><text x="206" y="87" fill="#666666" font-size="12">对象类型　编号　名称　版本　状态　操作</text></g>
+    </g>
+    <g transform="translate(0 350)">
+      <g><rect width="556" height="244" fill="#FFFFFF" stroke="#EBECEE"/><text x="18" y="30" fill="#333333" font-size="15" font-weight="700">对象查看器</text><text x="18" y="58" fill="#444444" font-size="13">[PRT-240018] 动力模块总成 A.001</text><rect x="420" y="18" width="56" height="30" rx="4" fill="#135AE8"/><path d="M0 78H556" stroke="#E9E9E9"/><g fill="#666666" font-size="12"><text x="18" y="103">详情</text><text x="74" y="103" fill="#135AE8">结构</text><text x="130" y="103">文档</text><text x="186" y="103">相关对象</text><text x="266" y="103">可视化</text></g><rect y="118" width="556" height="40" fill="#F5F5F7"/><path d="M0 198H556M0 238H556" stroke="#E9E9E9"/></g>
+      <g transform="translate(580 0)"><rect width="556" height="244" fill="#FFFFFF" stroke="#EBECEE"/><rect width="556" height="40" fill="#135AE8"/><text x="16" y="26" fill="#FFFFFF" font-size="15">新建零组件</text><rect y="40" width="170" height="204" fill="#FFFFFF" stroke="#EBECEE"/><text x="18" y="72" fill="#999999" font-size="12">请输入查询</text><text x="190" y="76" fill="#333333" font-size="15" font-weight="700">基本属性</text><rect x="190" y="94" width="160" height="36" rx="4" fill="#FFFFFF" stroke="#E1E1E1"/><rect x="370" y="94" width="166" height="36" rx="4" fill="#FFFFFF" stroke="#E1E1E1"/><rect x="190" y="148" width="160" height="36" rx="4" fill="#FFFFFF" stroke="#E1E1E1"/><rect x="370" y="148" width="166" height="36" rx="4" fill="#FFFFFF" stroke="#E1E1E1"/><rect x="478" y="204" width="58" height="30" rx="4" fill="#135AE8"/></g>
+    </g>
+  </g>
+</svg>

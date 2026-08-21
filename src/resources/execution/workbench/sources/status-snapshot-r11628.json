@@ -1,0 +1,6825 @@
+{
+  "revision": 11628,
+  "capturedAt": "2026-08-18",
+  "spreadsheetToken": "E6gIs2yTrhDML3tINX1cLCcNnqd",
+  "sourceUrl": "https://hoteamsoft.feishu.cn/sheets/E6gIs2yTrhDML3tINX1cLCcNnqd",
+  "packageSheet": {
+    "name": "PLM产品包（模块大类、功能模块）",
+    "sheetId": "qGAMcq"
+  },
+  "featureSheet": {
+    "name": "PLM功能基线",
+    "sheetId": "93f69b"
+  },
+  "disclaimer": "来源：飞书产品包/功能基线 revision 11628，自报，非核验。空值保持未知。不是 UAT，不是正式 04 产品事实。最多两级：1级=产品包功能模块，2级=功能基线「细分功能」列。",
+  "packageMetrics": {
+    "categoryCount": 40,
+    "moduleCount": 137,
+    "in830": 62,
+    "out830": 47,
+    "scopeUnknown": 28,
+    "reqYes": 55,
+    "reqNo": 22,
+    "reqUnknown": 60
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "登录&主框架"
+    },
+    {
+      "id": 2,
+      "name": "系统配置"
+    },
+    {
+      "id": 3,
+      "name": "首页工作台"
+    },
+    {
+      "id": 4,
+      "name": "个人工作区"
+    },
+    {
+      "id": 5,
+      "name": "项目管理"
+    },
+    {
+      "id": 6,
+      "name": "任务管理"
+    },
+    {
+      "id": 7,
+      "name": "容器管理"
+    },
+    {
+      "id": 8,
+      "name": "需求管理"
+    },
+    {
+      "id": 9,
+      "name": "图文档管理"
+    },
+    {
+      "id": 10,
+      "name": "产品、零部件及BOM管理"
+    },
+    {
+      "id": 11,
+      "name": "产品型谱管理"
+    },
+    {
+      "id": 12,
+      "name": "产品配置管理"
+    },
+    {
+      "id": 13,
+      "name": "分类管理"
+    },
+    {
+      "id": 14,
+      "name": "问题管理"
+    },
+    {
+      "id": 15,
+      "name": "变更管理"
+    },
+    {
+      "id": 16,
+      "name": "模板管理"
+    },
+    {
+      "id": 17,
+      "name": "设计工艺协同管理"
+    },
+    {
+      "id": 18,
+      "name": "工艺路线管理"
+    },
+    {
+      "id": 19,
+      "name": "卡片工艺管理"
+    },
+    {
+      "id": 20,
+      "name": "结构化工艺管理"
+    },
+    {
+      "id": 21,
+      "name": "参数化工艺"
+    },
+    {
+      "id": 22,
+      "name": "三维工艺集成"
+    },
+    {
+      "id": 23,
+      "name": "知识图谱集成"
+    },
+    {
+      "id": 24,
+      "name": "工装管理"
+    },
+    {
+      "id": 25,
+      "name": "材料定额管理"
+    },
+    {
+      "id": 26,
+      "name": "工时定额管理"
+    },
+    {
+      "id": 27,
+      "name": "公式管理"
+    },
+    {
+      "id": 28,
+      "name": "工厂结构"
+    },
+    {
+      "id": 29,
+      "name": "工艺资源"
+    },
+    {
+      "id": 30,
+      "name": "结构化的质量体系文件管理"
+    },
+    {
+      "id": 31,
+      "name": "sview三维轻量化"
+    },
+    {
+      "id": 32,
+      "name": "CAD集成"
+    },
+    {
+      "id": 33,
+      "name": "ERP集成"
+    },
+    {
+      "id": 34,
+      "name": "OA集成"
+    },
+    {
+      "id": 35,
+      "name": "移动端"
+    },
+    {
+      "id": 36,
+      "name": "供应商协同"
+    },
+    {
+      "id": 37,
+      "name": "三维对比"
+    },
+    {
+      "id": 38,
+      "name": "社区"
+    },
+    {
+      "id": 39,
+      "name": "结构化评审"
+    },
+    {
+      "id": 40,
+      "name": "PBI"
+    }
+  ],
+  "modules": [
+    {
+      "id": "FM-1",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 1,
+      "name": "用户登录",
+      "description": "提供常规用户名、密码登录，支持集成单点登录、支持验证码校验。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 2
+    },
+    {
+      "id": "FM-2",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 2,
+      "name": "身份切换",
+      "description": "当用户属于多个租户时，可切换租户信息；当用户在租户内存在多个任职身份时，可切换当前任职身份信息",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 3
+    },
+    {
+      "id": "FM-3",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 3,
+      "name": "消息通知",
+      "description": "业务消息提醒、查看，支持标记已读/未读",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 4
+    },
+    {
+      "id": "FM-4",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 4,
+      "name": "全局搜索",
+      "description": "基于模型对象和关键字，实现业务数据的全局搜索",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 5
+    },
+    {
+      "id": "FM-5",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 5,
+      "name": "语言切换",
+      "description": "提供多语言切换",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 6
+    },
+    {
+      "id": "FM-6",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 6,
+      "name": "帮助中心",
+      "description": "新手引导、帮助手册、关于系统入口",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 7
+    },
+    {
+      "id": "FM-7",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 7,
+      "name": "个人设置",
+      "description": "设置用户个人基础信息，修改密码，设置用户个人级别偏好的首选项；",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 8
+    },
+    {
+      "id": "FM-8",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 8,
+      "name": "我的下载",
+      "description": "提供系统常用客户端插件下载；",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 9
+    },
+    {
+      "id": "FM-9",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 9,
+      "name": "管理后台",
+      "description": "管理员进入管理后台入口",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 10
+    },
+    {
+      "id": "FM-10",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 10,
+      "name": "页面加载",
+      "description": "支持多tab页签加载菜单，支持跨应用和第三方系统微应用加载",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 11
+    },
+    {
+      "id": "FM-11",
+      "categoryId": 1,
+      "category": "登录&主框架",
+      "moduleId": 11,
+      "name": "退出登录",
+      "description": "注销登录，退出到登录页面；",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 12
+    },
+    {
+      "id": "FM-12",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 12,
+      "name": "组织机构",
+      "description": "提供组织单元、部门、岗位层级定义，通过上下级关系构建企业组织架构体系。系统用户维护支持定义基本信息、任职信息，支持用户状态修改、密级设定、密码重置等能力，提供用户签名维护；",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 13
+    },
+    {
+      "id": "FM-13",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 13,
+      "name": "权限管理",
+      "description": "提供功能权限访问控制和数据权限访问控制，可控制导航目录、页面、按钮级权限，同时利用相关业务对象的属性作为授权基础来实现控制数据权限，结合流程权限和对象授权，实现完整的权限控制。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 14
+    },
+    {
+      "id": "FM-14",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 14,
+      "name": "流程管理",
+      "description": "提供可视化流程设计工具，可通过拖拽节点、设置连接线等方式快速构建流程，支持基于灵活的条件激活分支路由，以实现复杂业务场景下的流程审批业务。流程评审支持通过、加签、转签、退回、代理等常见流程评审操作，同时提供流程跟踪和调整功能，管理员可以查看流程的当前状态、历史执行记录，可跳转节点、修改执行人等方式调整流程。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 15
+    },
+    {
+      "id": "FM-15",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 15,
+      "name": "编码管理",
+      "description": "提供规范的产品编码体系，预防产品编号被误用、乱用，对系统中的业务对象、基础资料进行编码，实现对业务对象编号的统一管理。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 16
+    },
+    {
+      "id": "FM-16",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 16,
+      "name": "生命周期",
+      "description": "支持对零组件、图文档等对象生命周期的状态进行管理，定义业务对象的生命周期构成及演进规则。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 17
+    },
+    {
+      "id": "FM-17",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 17,
+      "name": "消息管理",
+      "description": "支持消息渠道、消息类型、消息模板定义，支持消息接收查看、发送。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 18
+    },
+    {
+      "id": "FM-18",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 18,
+      "name": "查询服务",
+      "description": "通用查询配置、全局检索配置，以及列表查询视图方案和查询能力",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 19
+    },
+    {
+      "id": "FM-19",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 19,
+      "name": "文件服务",
+      "description": "支持文件的统一管理，提供统一的上传和下载API接口，支持附件批量上传、超大附件上传、打包下载、附件审查、文件预览等功能。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 20
+    },
+    {
+      "id": "FM-20",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 20,
+      "name": "导入导出",
+      "description": "提供通用导入导出模板，支持导入导出格式、导入导出方式、布局模板、导入导出规则等个性化配置。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 21
+    },
+    {
+      "id": "FM-21",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 21,
+      "name": "枚举字典",
+      "description": "支持枚举、枚举值的定义，支持枚举值与多组织关联，实现组织级字典值定义。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 22
+    },
+    {
+      "id": "FM-22",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 22,
+      "name": "安全设置",
+      "description": "提供密码管控策略、密级管控、涉密对象管理、保密代码配置等安全配置，支持密码复杂度规则配置，允许通过一定验证手段重设自己的密码或使用系统管理功能重设密码，可定义用户定期重设密码期限，支持配置无操作时长、会话过期登录模式配置，支持定义涉密对象和相关保密代码等安全配置以及系统水印配置。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 23
+    },
+    {
+      "id": "FM-23",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 23,
+      "name": "首选项",
+      "description": "支持定义业务参数项，实施、运维人员根据项目的实际情况进行参数配置，提供符合业务场景的定制化服务。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 24
+    },
+    {
+      "id": "FM-24",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 24,
+      "name": "企业风格",
+      "description": "提供登录页、浏览器Title、主框架图标、slogan等个性化配置",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 25
+    },
+    {
+      "id": "FM-25",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 25,
+      "name": "在线用户",
+      "description": "提供平台在线用户监控和强制离线功能，能够帮助系统管理员及时发现和防范安全风险，保护用户的账号安全、隐私信息以及平台的整体安全。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 26
+    },
+    {
+      "id": "FM-26",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 26,
+      "name": "日志管理",
+      "description": "提供系统运行日志、接口日志、链路日志的查看，登录日志、操作日志、异常日志的收集和查看。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 27
+    },
+    {
+      "id": "FM-27",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 27,
+      "name": "业务定制",
+      "description": "提供基于属性库的业务扩展建模，支持业务基于实际场景扩展模型属性。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 28
+    },
+    {
+      "id": "FM-28",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 28,
+      "name": "自定义表单",
+      "description": "支持枚举、枚举值的定义，支持枚举值与多组织关联，实现组织级字典值定义。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 29
+    },
+    {
+      "id": "FM-29",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 29,
+      "name": "国际化",
+      "description": "支持国际化多语言、多时区、计量单位等管理配置",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 30
+    },
+    {
+      "id": "FM-30",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 30,
+      "name": "集团化",
+      "description": "支持按照组织维度分级管理相关后台配置，支持按多厂区多场景部署；",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 31
+    },
+    {
+      "id": "FM-31",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 31,
+      "name": "三员管理",
+      "description": "支持系统管理员、安全管理员、安全审计员的管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 32
+    },
+    {
+      "id": "FM-32",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 32,
+      "name": "密级管理",
+      "description": "支持人员密级、数据密级的管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 33
+    },
+    {
+      "id": "FM-33",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 33,
+      "name": "规则订阅",
+      "description": "规则订阅",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 34
+    },
+    {
+      "id": "FM-34",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 34,
+      "name": "定时服务",
+      "description": "定时服务，xxl配置嵌入集成",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 35
+    },
+    {
+      "id": "FM-35",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 35,
+      "name": "消息队列",
+      "description": "消息队列查看、管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 36
+    },
+    {
+      "id": "FM-36",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 36,
+      "name": "开放平台",
+      "description": "开放平台，openAPI",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 37
+    },
+    {
+      "id": "FM-37",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 37,
+      "name": "集成配置",
+      "description": "集成平台",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 38
+    },
+    {
+      "id": "FM-38",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 38,
+      "name": "报表集成",
+      "description": "积木报表集成",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 39
+    },
+    {
+      "id": "FM-39",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 39,
+      "name": "租户管理",
+      "description": "租户注册、授权管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 40
+    },
+    {
+      "id": "FM-40",
+      "categoryId": 2,
+      "category": "系统配置",
+      "moduleId": 40,
+      "name": "License",
+      "description": "提供License授权管理能力",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@张猛",
+      "sourceRow": 41
+    },
+    {
+      "id": "FM-41",
+      "categoryId": 3,
+      "category": "首页工作台",
+      "moduleId": 41,
+      "name": "首页工作台",
+      "description": "提供用户简单可配置的首页工作台，提供常用导航、流程审批、我的收藏、最近访问、我的检出、变更通知、待发布图文档、待发布零组件、项目统计、项目进度、项目状态、任务总体进展、本周任务进展、关键任务进展等业务卡片，支持基于项目需求卡片扩展、自定义。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张猛",
+      "sourceRow": 42
+    },
+    {
+      "id": "FM-42",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 42,
+      "name": "我的消息",
+      "description": "查看我收到的各类消息通知",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@张猛",
+      "sourceRow": 43
+    },
+    {
+      "id": "FM-43",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 43,
+      "name": "我的流程",
+      "description": "查看和我相关的流程，包括待办流程、抄送我的、我发起的、我转交的、已评审的流程",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@张猛",
+      "sourceRow": 44
+    },
+    {
+      "id": "FM-44",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 44,
+      "name": "我的项目",
+      "description": "查看和我相关的项目，包括我负责的、我创建的、我参与的、我关注的、已结束的项目",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 45
+    },
+    {
+      "id": "FM-45",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 45,
+      "name": "我的任务",
+      "description": "查看和我相关的任务，包括待办任务、待审核任务、下发的任务、管理的任务、关注的任务、已结束的任务",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 46
+    },
+    {
+      "id": "FM-46",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 46,
+      "name": "我的风险",
+      "description": "查看和我相关的问题，包括我创建的、待处理的、我关注的、处理完成的",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 47
+    },
+    {
+      "id": "FM-47",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 47,
+      "name": "我的问题",
+      "description": "查看和我相关的问题，包括我创建的、我处理的、我关注的、已关闭的问题",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 48
+    },
+    {
+      "id": "FM-48",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 48,
+      "name": "我的原始需求",
+      "description": "",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 49
+    },
+    {
+      "id": "FM-49",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 49,
+      "name": "我的产品需求",
+      "description": "",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 50
+    },
+    {
+      "id": "FM-49",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 49,
+      "name": "我的检出",
+      "description": "查看我检出的各类对象，进行撤销检出、检入",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 51
+    },
+    {
+      "id": "FM-50",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 50,
+      "name": "我的订阅",
+      "description": "查看我订阅的各类对象，进行取消订阅",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 52
+    },
+    {
+      "id": "FM-51",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 51,
+      "name": "我的收藏",
+      "description": "提供全局收藏夹，可收藏系统业务对象，实现收藏数据快速访问。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 53
+    },
+    {
+      "id": "FM-52",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 52,
+      "name": "最近访问",
+      "description": "支持基于访问记录的业务数据查看，可快速查看最近的历史访问记录。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 54
+    },
+    {
+      "id": "FM-53",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 53,
+      "name": "工作汇报",
+      "description": "支持工作汇报的填报、查询、审核",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 55
+    },
+    {
+      "id": "FM-54",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 54,
+      "name": "分类查询",
+      "description": "根据分类管理模块，通过分类特性等条件查询结果（在全局搜索中实现，不做单独功能模块）",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 56
+    },
+    {
+      "id": "FM-55",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 55,
+      "name": "通用查询",
+      "description": "根据通用查询配置配置且当前用户具有权限的查询配置项目，用户在配置查询条件范围内自定义组织查询条件，查询对应业务数据",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 57
+    },
+    {
+      "id": "FM-56",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 56,
+      "name": "统计门户",
+      "description": "提供全局数据统计，包括项目、零组件、变更、图文档、任务、问题，支持统计条件筛选和图表展示",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 58
+    },
+    {
+      "id": "FM-57",
+      "categoryId": 4,
+      "category": "个人工作区",
+      "moduleId": 57,
+      "name": "流程代理",
+      "description": "提供流程代理配置，支持用户选择全部或部分流程在指定日期内代理给其他用户处理",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@张猛",
+      "sourceRow": 59
+    },
+    {
+      "id": "FM-58",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 58,
+      "name": "我的项目",
+      "description": "支持和我相关的项目的整个生命周过程的管理。可将我负责或我参与的产品研发按照项目管控的方式，管理研发计划、研发任务，监控研发进度。在门户中预置项目看板，对项目计划、进度、绩效的情况进行查看与监控。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈占鑫",
+      "sourceRow": 60
+    },
+    {
+      "id": "FM-59",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 59,
+      "name": "项目中心",
+      "description": "支持整个企业中所有项目的管控，按照项目类型、部门设置项目的查看权限，并支持所有项目的进展总览",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 61
+    },
+    {
+      "id": "FM-60",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 60,
+      "name": "项目模板",
+      "description": "支持项目计划模板、项目文件夹模板的定义，快速创建项目计划和项目交付物的数据组织结构",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 62
+    },
+    {
+      "id": "FM-61",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 61,
+      "name": "项目计划管理",
+      "description": "提供项目计划编制工具，在线快速编制项目计划。支持项目任务列表、甘特图的方式查看项目计划。支持项目计划的生命周期管控与变更管理。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 63
+    },
+    {
+      "id": "FM-62",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 62,
+      "name": "项目资源管理",
+      "description": "提供项目资源管理，可管理项目团队成员，以及团队成员中的负荷，查看人员的闲忙时。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 64
+    },
+    {
+      "id": "FM-63",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 63,
+      "name": "项目风险管理",
+      "description": "支持项目风险的全过程管控，从风险的提报，到风险的跟踪、规避，以及风险升级为问题的管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 65
+    },
+    {
+      "id": "FM-64",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 64,
+      "name": "项目问题管理",
+      "description": "支持项目问题的闭环管理，从问题的提报，到问题的解决、关闭整个闭环过程的管控。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈占鑫",
+      "sourceRow": 66
+    },
+    {
+      "id": "FM-65",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 65,
+      "name": "项目会议管理",
+      "description": "针对研发项目中的各种沟通汇报会议，提供从会议发起-会议纪要-会议决议-决议执行跟踪的闭环管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 67
+    },
+    {
+      "id": "FM-66",
+      "categoryId": 5,
+      "category": "项目管理",
+      "moduleId": 66,
+      "name": "项目预算与成本管理",
+      "description": "可按照财务科目对项目的预算进行管理，以及对项目的实际成本进行管理。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 68
+    },
+    {
+      "id": "FM-67",
+      "categoryId": 6,
+      "category": "任务管理",
+      "moduleId": 67,
+      "name": "任务模板管理",
+      "description": "支持对任务模板进行定义，根据任务模板可快速生成任务。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 69
+    },
+    {
+      "id": "FM-68",
+      "categoryId": 6,
+      "category": "任务管理",
+      "moduleId": 68,
+      "name": "任务管理（研发设计、研发工艺）",
+      "description": "支持研发设计/工艺任务的管理，包括任务分发、任务报工、任务进度更新与监控。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "yes",
+      "owner": "@陈占鑫",
+      "sourceRow": 70
+    },
+    {
+      "id": "FM-69",
+      "categoryId": 7,
+      "category": "容器管理",
+      "moduleId": 69,
+      "name": "产品工作区",
+      "description": "管理团队协作产品数据以及个人私有数据",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 71
+    },
+    {
+      "id": "FM-70",
+      "categoryId": 7,
+      "category": "容器管理",
+      "moduleId": 70,
+      "name": "知识库",
+      "description": "在公共空间中管理公司公共研发数据，每个人都可查看。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 72
+    },
+    {
+      "id": "FM-71",
+      "categoryId": 8,
+      "category": "需求管理",
+      "moduleId": 71,
+      "name": "需求管理",
+      "description": "支持需求的新建、导入、审批等需求对象管理，并可将需求标准化到需求库中作为需求知识管理。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 73
+    },
+    {
+      "id": "FM-72",
+      "categoryId": 8,
+      "category": "需求管理",
+      "moduleId": 72,
+      "name": "结构化需求",
+      "description": "支持原始需求与产品需求的分级采集、分析、评审、验证全流程管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 74
+    },
+    {
+      "id": "FM-73",
+      "categoryId": 9,
+      "category": "图文档管理",
+      "moduleId": 73,
+      "name": "图文档模板管理",
+      "description": "支持图文档模板的分类定义。根据图文档模板可快速创建图文档。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 75
+    },
+    {
+      "id": "FM-74",
+      "categoryId": 9,
+      "category": "图文档管理",
+      "moduleId": 74,
+      "name": "图文档管理",
+      "description": "在工作空间中以文件夹分类管理图文档及其相关数据。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 76
+    },
+    {
+      "id": "FM-75",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 75,
+      "name": "物料管理",
+      "description": "在工作空间中以文件夹分类管理物料及其相关数据。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 77
+    },
+    {
+      "id": "FM-76",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 76,
+      "name": "BOM管理",
+      "description": "提供BOM结构编辑，设计BOM、工艺BOM管理，BOM导入导出，BOM有效性管理，BOM替代管理，BOM差异对比功能。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 78
+    },
+    {
+      "id": "FM-77",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 77,
+      "name": "电子元器件管理",
+      "description": "支持电子元器件的管理，可以关联零组件（CAD5.0，已开发完成）。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 79
+    },
+    {
+      "id": "FM-78",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 78,
+      "name": "软件管理",
+      "description": "支持在零组件下上传、下载软件程序包（图文档对象）。在软件程序包中包含软件版本号，不同的软件版本号需要上传不同的软件程序包。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 80
+    },
+    {
+      "id": "FM-79",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 79,
+      "name": "机电软协同设计",
+      "description": "通过零部件、BOM管理结构、硬件、软件程序包的关联。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 81
+    },
+    {
+      "id": "FM-80",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 80,
+      "name": "基线管理",
+      "description": "支持产品、零部件的基线管理，包括基线的创建、基线的查看。基线数据包括产品、零部件、BOM、图文档、工艺路线、工艺过程、工艺卡片。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 82
+    },
+    {
+      "id": "FM-81",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 81,
+      "name": "BOM有效性管理",
+      "description": "支持按照有效性规则查看某一时刻的BOM信息。BOM有效性规则包括零部件版本有效性、BOM结构有效性，零部件版本有效性包括时间有效性和单元号有效性。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "@姜鹏",
+      "sourceRow": 83
+    },
+    {
+      "id": "FM-82",
+      "categoryId": 10,
+      "category": "产品、零部件及BOM管理",
+      "moduleId": 82,
+      "name": "BOM有效性管理",
+      "description": "支持对产品使用的物料成本进行统计，包括自制件预估成本和采购件采购成本。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 84
+    },
+    {
+      "id": "FM-83",
+      "categoryId": 11,
+      "category": "产品型谱管理",
+      "moduleId": 83,
+      "name": "产品型谱管理",
+      "description": "支持平台、系列产品型谱的管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 85
+    },
+    {
+      "id": "FM-84",
+      "categoryId": 12,
+      "category": "产品配置管理",
+      "moduleId": 84,
+      "name": "配置变量定义",
+      "description": "支持定义变量及变量条件和约束。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "no",
+      "owner": "@张航",
+      "sourceRow": 86
+    },
+    {
+      "id": "FM-85",
+      "categoryId": 12,
+      "category": "产品配置管理",
+      "moduleId": 85,
+      "name": "产品配置管理",
+      "description": "支持单层变量选配，可按照选择的变量条件和约束关系，自动出具具体产品BOM。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "no",
+      "owner": "@张航",
+      "sourceRow": 87
+    },
+    {
+      "id": "FM-86",
+      "categoryId": 13,
+      "category": "分类管理",
+      "moduleId": 86,
+      "name": "分类设计",
+      "description": "提供分类的自定义，分类特性的自定义，以及分类视图的权限设置",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 88
+    },
+    {
+      "id": "FM-87",
+      "categoryId": 13,
+      "category": "分类管理",
+      "moduleId": 87,
+      "name": "分类应用",
+      "description": "提供分类数据归类及查看界面，可按照分类属性管理不同类型的零部件、产品、图文档，以便快捷查找和标准化管理。\n支持分类数据使用情况的统计汇总，以便分类数据的优化分析。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 89
+    },
+    {
+      "id": "FM-88",
+      "categoryId": 14,
+      "category": "问题管理",
+      "moduleId": 88,
+      "name": "问题管理",
+      "description": "支持项目问题、产品问题的闭环管理，从问题的提报，到问题的解决、关闭整个闭环过程的管控。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "no",
+      "owner": "@陈占鑫",
+      "sourceRow": 90
+    },
+    {
+      "id": "FM-89",
+      "categoryId": 15,
+      "category": "变更管理",
+      "moduleId": 89,
+      "name": "变更管理",
+      "description": "支持从问题报告、变更申请、变更设计、变更通知、变更生效反馈的整个过程的闭环管理。并支持变更对象关联零部件、图文档。支持变更影响分析。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 91
+    },
+    {
+      "id": "FM-90",
+      "categoryId": 16,
+      "category": "模板管理",
+      "moduleId": 90,
+      "name": "模板管理",
+      "description": "支持产品库、知识库、项目文件夹、图文档等对象模板配置",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@张航",
+      "sourceRow": 92
+    },
+    {
+      "id": "FM-91",
+      "categoryId": 17,
+      "category": "设计工艺协同管理",
+      "moduleId": 91,
+      "name": "同步工程过程及数据管理",
+      "description": "设计工艺审查过程的管理以及针对过程产生的对应审查数据及流程的闭环管理",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 93
+    },
+    {
+      "id": "FM-92",
+      "categoryId": 17,
+      "category": "设计工艺协同管理",
+      "moduleId": 92,
+      "name": "工艺性审查规则管理及规则定义",
+      "description": "能够定义和管理工艺审查规则并实现规则的应用分析",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 94
+    },
+    {
+      "id": "FM-93",
+      "categoryId": 18,
+      "category": "工艺路线管理",
+      "moduleId": 93,
+      "name": "典型路线库管理",
+      "description": "支持典型路线单元、典型路线库的维护",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 95
+    },
+    {
+      "id": "FM-94",
+      "categoryId": 18,
+      "category": "工艺路线管理",
+      "moduleId": 94,
+      "name": "工艺路线管理",
+      "description": "支持基于零部件或BOM创建/编辑工艺路线，支持工艺路线的优先级定义",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 96
+    },
+    {
+      "id": "FM-95",
+      "categoryId": 19,
+      "category": "卡片工艺管理",
+      "moduleId": 95,
+      "name": "工艺卡片模板定义",
+      "description": "提供可视化的工艺卡片模板定义工具，可自定义工艺卡片模板",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 97
+    },
+    {
+      "id": "FM-96",
+      "categoryId": 19,
+      "category": "卡片工艺管理",
+      "moduleId": 96,
+      "name": "典型卡片管理",
+      "description": "支持典型工艺卡片的创建/维护，以便快速创建工艺卡片。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 98
+    },
+    {
+      "id": "FM-97",
+      "categoryId": 19,
+      "category": "卡片工艺管理",
+      "moduleId": 97,
+      "name": "工艺卡片编制与设计",
+      "description": "提供所见即所得的工艺卡片编制工具，可在线编制工艺卡片，且可关联零组件、BOM、附图，包括自动继承零部件属性、调用工艺资源库、调用典型工艺、工序附图在线编制、装配点选、父子关联、质量策划（气泡图）、卡片打印的功能。\n支持结构化的工艺卡片数据存储，支持工艺卡片数据统计汇总及导出。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 99
+    },
+    {
+      "id": "FM-98",
+      "categoryId": 20,
+      "category": "结构化工艺管理",
+      "moduleId": 98,
+      "name": "工艺过程模型",
+      "description": "支持自定义各工种的工艺过程模型(包括工艺属性以及关联生产要素以及工艺过程输出格式的无代码配置)。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 100
+    },
+    {
+      "id": "FM-99",
+      "categoryId": 20,
+      "category": "结构化工艺管理",
+      "moduleId": 99,
+      "name": "典型工艺过程管理",
+      "description": "支持典型工艺过程的创建/维护，以便快速创建工艺过程。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 101
+    },
+    {
+      "id": "FM-100",
+      "categoryId": 20,
+      "category": "结构化工艺管理",
+      "moduleId": 100,
+      "name": "工艺过程管理",
+      "description": "支持工艺过程的创建/维护，以及工艺过程关联数据（如输入件、输出件、工艺过程件、工艺资源等）的维护。\n支持配置工艺过程数据与工艺卡片模板的关联实现提取工艺过程数据生成到工艺文件\n支持针对工艺过程对象、工艺过程关联对象新建工艺任务\n支持根据结构工艺以及紧前关系绘制工艺流程图\n支持工艺过程不同版本之间的差异比对\n支持一个页面查看所有的结构工艺数据，并支持流程审批中对结构工艺中的所有数据进行审批意见维护\n支持三员、集团化处理\n支持工艺过程数据的汇总以及导出。\n支持工艺过程的优化分析，包括线平衡优化分析、标准工时分析。\n支持工艺过程的有效性管理、技术状态管理",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 102
+    },
+    {
+      "id": "FM-101",
+      "categoryId": 21,
+      "category": "参数化工艺",
+      "moduleId": 101,
+      "name": "参数化工艺模型管理",
+      "description": "定义适用于参数化工艺设计的数据及规则模型",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 103
+    },
+    {
+      "id": "FM-102",
+      "categoryId": 21,
+      "category": "参数化工艺",
+      "moduleId": 102,
+      "name": "参数化工艺设计",
+      "description": "基于参数化工艺模型进行参数化工艺设计，创建工艺实例数据",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 104
+    },
+    {
+      "id": "FM-103",
+      "categoryId": 22,
+      "category": "三维工艺集成",
+      "moduleId": 103,
+      "name": "三维装配工艺工艺设计与集成管理",
+      "description": "与三维装配工艺设计工具集成，实现双向的数据交互和管理，并能够实现典型工艺和工艺资源的调用。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 105
+    },
+    {
+      "id": "FM-104",
+      "categoryId": 22,
+      "category": "三维工艺集成",
+      "moduleId": 104,
+      "name": "三维机加工艺设计与集成管理",
+      "description": "与三维积极按工艺设计工具集成，实现双向的数据交互，并能够实现典型工艺和工艺资源的调用。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 106
+    },
+    {
+      "id": "FM-105",
+      "categoryId": 23,
+      "category": "知识图谱集成",
+      "moduleId": 105,
+      "name": "知识图谱集成交互",
+      "description": "能够实现与知识管理系统的集成交互，工艺设计过程中可调用图谱",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 107
+    },
+    {
+      "id": "FM-106",
+      "categoryId": 24,
+      "category": "工装管理",
+      "moduleId": 106,
+      "name": "工装申请",
+      "description": "支持用户根据业务需求，结合零组件、工艺过程对象发起工装申请，以及工装申请对象的管理",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@杜兵兵",
+      "sourceRow": 108
+    },
+    {
+      "id": "FM-107",
+      "categoryId": 24,
+      "category": "工装管理",
+      "moduleId": 107,
+      "name": "工装设计数据管理",
+      "description": "支持工装设计数据的管理，可使用零部件、BOM、图文档模块结构化工艺工装设计数据，并且可使用CAD集成模块从图纸中自动提取工装设计数据到系统",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@杜兵兵",
+      "sourceRow": 109
+    },
+    {
+      "id": "FM-108",
+      "categoryId": 24,
+      "category": "工装管理",
+      "moduleId": 108,
+      "name": "工装入库",
+      "description": "支持工装与工艺资源库的关联配置，实现工装自动分类入库",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@杜兵兵",
+      "sourceRow": 110
+    },
+    {
+      "id": "FM-110",
+      "categoryId": 24,
+      "category": "工装管理",
+      "moduleId": 110,
+      "name": "工装归类",
+      "description": "支持将设计的工装零组件归类到分类库中，实现工装零组件的分类管理",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "yes",
+      "owner": "@杜兵兵",
+      "sourceRow": 111
+    },
+    {
+      "id": "FM-109",
+      "categoryId": 25,
+      "category": "材料定额管理",
+      "moduleId": 109,
+      "name": "材料定额标准库管理",
+      "description": "定义和管理可重用的企业材料定额计算标准",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 112
+    },
+    {
+      "id": "FM-110",
+      "categoryId": 25,
+      "category": "材料定额管理",
+      "moduleId": 110,
+      "name": "材料定额编辑",
+      "description": "支持在零部件属性上定义材料定额相关数据，并支持调用材料定额计算公式自动计算材料定额，以及材料定额的汇总。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 113
+    },
+    {
+      "id": "FM-111",
+      "categoryId": 26,
+      "category": "工时定额管理",
+      "moduleId": 111,
+      "name": "多维参数表管理",
+      "description": "管理用户的多维参数表，产品默认最多支持6维参数表（可通过配置扩展）",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 114
+    },
+    {
+      "id": "FM-112",
+      "categoryId": 26,
+      "category": "工时定额管理",
+      "moduleId": 112,
+      "name": "标准工时定额库管理",
+      "description": "支持根据各种分类维护标准工时定额库，每个工时定额定义中支持定义各种参数及运算公式",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 115
+    },
+    {
+      "id": "FM-113",
+      "categoryId": 26,
+      "category": "工时定额管理",
+      "moduleId": 113,
+      "name": "工时定额编制",
+      "description": "支持在工艺过程对象属性中定义工时定额相关数据，支持调用标准工时定额库进行工时定额编制",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 116
+    },
+    {
+      "id": "FM-114",
+      "categoryId": 27,
+      "category": "公式管理",
+      "moduleId": 114,
+      "name": "公式管理",
+      "description": "支持公式编辑，目前支持数学运算、函数运算、判断运算、查询运算，支持根据定义好的公式及参数值执行相应结果的自动计算",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 117
+    },
+    {
+      "id": "FM-115",
+      "categoryId": 28,
+      "category": "工厂结构",
+      "moduleId": 115,
+      "name": "工厂结构",
+      "description": "根据企业的实际情况搭建工厂结构，结构工艺设计时可以调用使用，并支持基于工厂结构，进行部分产品、图文档以及工艺资源的管理。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 118
+    },
+    {
+      "id": "FM-116",
+      "categoryId": 29,
+      "category": "工艺资源",
+      "moduleId": 116,
+      "name": "工艺资源",
+      "description": "支持定义资源使用的属性，支持定义资源库的分类，支持分类资源库下资源记录维护，并支持支持资源库的调用，可在零部件的属性、工艺卡片、工艺过程、CAD集成模块中实现资源功能",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 119
+    },
+    {
+      "id": "FM-117",
+      "categoryId": 30,
+      "category": "结构化的质量体系文件管理",
+      "moduleId": 117,
+      "name": "结构化质量体系文件模型定义",
+      "description": "可以根据主机厂、工种搭建质量体系模型",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 120
+    },
+    {
+      "id": "FM-118",
+      "categoryId": 30,
+      "category": "结构化的质量体系文件管理",
+      "moduleId": 118,
+      "name": "质量体系知识库管理",
+      "description": "维护各体系文件类型的知识库，比如过程流程图、过程FMEA、控制计划等",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 121
+    },
+    {
+      "id": "FM-119",
+      "categoryId": 30,
+      "category": "结构化的质量体系文件管理",
+      "moduleId": 119,
+      "name": "结构化质量体系文件编制",
+      "description": "提供所见即所得的质量体系文件编制功能，可基于零部件、工艺过程在线编制质量体系文件。\n支持结构化的质量体系文件数据存储，支持质量体系文件数据统计汇总及导出。",
+      "in830Scope": "unknown",
+      "hasRequirementDoc": "unknown",
+      "owner": "@陈慧",
+      "sourceRow": 122
+    },
+    {
+      "id": "FM-120",
+      "categoryId": 31,
+      "category": "sview三维轻量化",
+      "moduleId": 120,
+      "name": "sview三维轻量化（转换器、浏览器）",
+      "description": "支持三维模型的轻量化的自动转换及在线浏览。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "no",
+      "owner": "@陈爱爱",
+      "sourceRow": 123
+    },
+    {
+      "id": "FM-121",
+      "categoryId": 32,
+      "category": "CAD集成",
+      "moduleId": 121,
+      "name": "二维CAD集成",
+      "description": "提供CAD集成工具，支持二维CAD图纸中的数据到系统中，形成零部件、BOM，并上传对应图纸。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@杜兵兵",
+      "sourceRow": 124
+    },
+    {
+      "id": "FM-122",
+      "categoryId": 32,
+      "category": "CAD集成",
+      "moduleId": 122,
+      "name": "三维CAD集成",
+      "description": "提供CAD集成工具，支持三维CAD图纸中的数据到系统中，形成零部件、BOM，并上传对应模型及二维工程图。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@杜兵兵",
+      "sourceRow": 125
+    },
+    {
+      "id": "FM-123",
+      "categoryId": 32,
+      "category": "CAD集成",
+      "moduleId": 123,
+      "name": "ECAD集成",
+      "description": "提供CAD集成工具，支持ECAD的原理图/PCB图中的数据到系统中，形成电子物料BOM，并上传对应图纸。支持电子元器件库的集成，在原理图中可直接替换同规格的其他厂家电子元器件。",
+      "in830Scope": "yes",
+      "hasRequirementDoc": "unknown",
+      "owner": "@杜兵兵",
+      "sourceRow": 126
+    },
+    {
+      "id": "FM-124",
+      "categoryId": 33,
+      "category": "ERP集成",
+      "moduleId": 124,
+      "name": "与PDM集成",
+      "description": "通过标准中间表接口，实现与主流PDM（如TC、windchill、达索PDM系统）系统中的物料、BOM、图文档的数据集成，以及变更数据的集成。\n注：PDM开发下发数据到中间库的接口，Inforcenter开发读取中间库中数据的接口。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 127
+    },
+    {
+      "id": "FM-125",
+      "categoryId": 33,
+      "category": "ERP集成",
+      "moduleId": 125,
+      "name": "与ERP集成",
+      "description": "通过标准中间表接口，实现与主流ERP（如SAP、用友ERP、金蝶ERP、鼎捷ERP）系统中的物料、BOM、图文档、工艺路线、工序、工艺资源的数据集成，以及变更数据的集成。\n注：Inforcenter开发下发数据到中间库的接口，ERP方需开发读取中间库中数据的接口。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 128
+    },
+    {
+      "id": "FM-126",
+      "categoryId": 33,
+      "category": "ERP集成",
+      "moduleId": 126,
+      "name": "与MES集成",
+      "description": "通过标准中间表接口，实现与MES系统中的物料、BOM、图文档、工艺路线、工序、工艺资源的数据集成，以及变更数据的集成。\n注：Inforcenter开发下发数据到中间库的接口，MES方需开发读取中间库中数据的接口。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 129
+    },
+    {
+      "id": "FM-127",
+      "categoryId": 34,
+      "category": "OA集成",
+      "moduleId": 127,
+      "name": "OA集成",
+      "description": "OA办公系统的标准化内嵌整合集成，比如：钉钉、飞书、企微、泛微OA 集成。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 130
+    },
+    {
+      "id": "FM-128",
+      "categoryId": 35,
+      "category": "移动端",
+      "moduleId": 128,
+      "name": "PLM移动端",
+      "description": "通过移动端APP,可实现远程协同办公，支持图文档浏览、任务日志提报、工作流的审批、项目任务进度查看。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 131
+    },
+    {
+      "id": "FM-129",
+      "categoryId": 35,
+      "category": "移动端",
+      "moduleId": 129,
+      "name": "车间无纸化",
+      "description": "通过PAD移动端实现和PLM/ERP的数据查询，能够透过ERP的生产计划浏览零部件图纸及工艺文件，实现车间无纸化生产。并支持在生产过程中问题录入，快速反馈给研发人员，对生产问题进行快速响应。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 132
+    },
+    {
+      "id": "FM-130",
+      "categoryId": 36,
+      "category": "供应商协同",
+      "moduleId": 130,
+      "name": "供应商数据协同",
+      "description": "支持供应商数据发放系统独立部署，能够将图纸下发给供应商，供应商对下发的数据能够反馈问题。",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 133
+    },
+    {
+      "id": "FM-131",
+      "categoryId": 36,
+      "category": "供应商协同",
+      "moduleId": 131,
+      "name": "供应商设计协同",
+      "description": "可按照任务的方式，管理供应商设计任务，包括任务的下发、任务交付物上传和审批、任务的进度提报和审批等的管理",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 134
+    },
+    {
+      "id": "FM-132",
+      "categoryId": 37,
+      "category": "三维对比",
+      "moduleId": 132,
+      "name": "三维对比",
+      "description": "选择两个版本、版次的基线、零组件或图文档数据进行其主模型的三维比对，展示新增件、差异件",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 135
+    },
+    {
+      "id": "FM-133",
+      "categoryId": 38,
+      "category": "社区",
+      "moduleId": 133,
+      "name": "社区",
+      "description": "实现社区协同，可发帖、问答、发布任务，提供反馈和问卷调查等功能",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 136
+    },
+    {
+      "id": "FM-134",
+      "categoryId": 39,
+      "category": "结构化评审",
+      "moduleId": 134,
+      "name": "结构化评审",
+      "description": "结构化评审",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 137
+    },
+    {
+      "id": "FM-135",
+      "categoryId": 40,
+      "category": "PBI",
+      "moduleId": 135,
+      "name": "PBI",
+      "description": "PBI是产品分类、Offering及其版本、研发项目、重量级团队等产品基本信息的唯一、可信数据源。PBI 管理并向所有业务领域发布 ：产品目录、销售目录等信息；Offering型号、版本、编码、生命周期状态等Offering基本信息 ；IPMT / BMT / SPDT / LMT / PDT / TDT 等团队信息；研发项目信息 ；",
+      "in830Scope": "no",
+      "hasRequirementDoc": "unknown",
+      "owner": "",
+      "sourceRow": 138
+    }
+  ],
+  "featureCount": 404,
+  "featureStatusCounts": {
+    "混合": 93,
+    "未规划": 49,
+    "已实现": 175,
+    "未实现": 73,
+    "部分实现": 10,
+    "不涉及": 1,
+    "未知": 2,
+    "已实现+未知": 1,
+    "total": 404
+  },
+  "rawChildRowStatusCounts": {
+    "已实现": 1817,
+    "未规划": 319,
+    "未实现": 617,
+    "部分实现": 43,
+    "不涉及": 6,
+    "空": 13
+  },
+  "features": [
+    {
+      "id": "L2-1",
+      "moduleName": "用户登录",
+      "name": "账号密码",
+      "description": "通过账号、密码登录",
+      "statusCounts": {
+        "已实现": 3,
+        "未规划": 1
+      },
+      "sourceRow": 2,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-2",
+      "moduleName": "用户登录",
+      "name": "验证方式",
+      "description": "支持配置图形化验证码登录验证",
+      "statusCounts": {
+        "已实现": 4,
+        "未规划": 2
+      },
+      "sourceRow": 6,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-3",
+      "moduleName": "用户登录",
+      "name": "集成登录",
+      "description": "单点登录集成",
+      "statusCounts": {
+        "未规划": 6
+      },
+      "sourceRow": 12,
+      "childRowCount": 6,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-4",
+      "moduleName": "用户登录",
+      "name": "多站点登录",
+      "description": "当集团化部署多个公司时（分开部署，共用中间件），支持统一登录页跳转以及各部署站点单独登录页",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 18,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-5",
+      "moduleName": "用户登录",
+      "name": "免登录方式",
+      "description": "支持记录密码7天免登录",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 19,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-6",
+      "moduleName": "用户登录",
+      "name": "IP提示",
+      "description": "登录IP地址发生变化提示，如发生变化提供跳转连接查看个人登录历史",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 20,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-7",
+      "moduleName": "用户登录",
+      "name": "租户选择",
+      "description": "支持根据租户数量显示租户选择；单个租户不显示，大于1个租户显示租户选择；",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 21,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-8",
+      "moduleName": "用户登录",
+      "name": "用户注册",
+      "description": "用户注册",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 22,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-9",
+      "moduleName": "用户登录",
+      "name": "密码找回",
+      "description": "短信验证码找回",
+      "statusCounts": {
+        "未实现": 2,
+        "未规划": 1,
+        "已实现": 1
+      },
+      "sourceRow": 23,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-10",
+      "moduleName": "用户登录",
+      "name": "多语言",
+      "description": "支持基于登录设备自动选中登录页面显示语言",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 27,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-11",
+      "moduleName": "身份切换",
+      "name": "租户切换",
+      "description": "当用户属于多个租户时，可切换租户信息（支持根据租户数量显示租户选择；单个租户不显示，大于1个租户显示租户选择；）",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 29,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-12",
+      "moduleName": "身份切换",
+      "name": "任职切换",
+      "description": "当用户在租户内存在多个任职身份时，可切换当前任职身份信息",
+      "statusCounts": {
+        "已实现": 2,
+        "未规划": 1
+      },
+      "sourceRow": 31,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-13",
+      "moduleName": "身份切换",
+      "name": "我的企业",
+      "description": "新企业（租户）创建",
+      "statusCounts": {
+        "未实现": 2
+      },
+      "sourceRow": 34,
+      "childRowCount": 2,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-14",
+      "moduleName": "消息通知",
+      "name": "框架消息提醒弹窗",
+      "description": "消息摘要内容提醒",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 36,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-15",
+      "moduleName": "消息通知",
+      "name": "跨租户消息",
+      "description": "当用户其他租户有新未读消息时，租户切换图标显示红点提醒，下拉租户列表中显示未读消息数量提醒。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 38,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-16",
+      "moduleName": "消息通知",
+      "name": "消息列表",
+      "description": "未读消息数量角标提醒",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 39,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-17",
+      "moduleName": "消息通知",
+      "name": "消息详情",
+      "description": "详情信息展示",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 43,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-18",
+      "moduleName": "消息通知",
+      "name": "站内信",
+      "description": "用户主动发送消息",
+      "statusCounts": {
+        "未规划": 4
+      },
+      "sourceRow": 46,
+      "childRowCount": 4,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-19",
+      "moduleName": "消息通知",
+      "name": "系统公告",
+      "description": "推送系统公告弹窗",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 50,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-20",
+      "moduleName": "全局搜索",
+      "name": "搜索对象",
+      "description": "支持全部或选择导航、零组件、图文档等具体类型搜索",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 51,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-21",
+      "moduleName": "全局搜索",
+      "name": "搜索关键字",
+      "description": "支持名称和编码关键字模糊搜索",
+      "statusCounts": {
+        "已实现": 1,
+        "未实现": 5
+      },
+      "sourceRow": 52,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-22",
+      "moduleName": "全局搜索",
+      "name": "高级筛选",
+      "description": "基于数据所属产品容器、项目容器、知识库筛选",
+      "statusCounts": {
+        "未实现": 5,
+        "未规划": 1
+      },
+      "sourceRow": 58,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-23",
+      "moduleName": "全局搜索",
+      "name": "搜索结果扩展",
+      "description": "提供在全局搜索条件以外的查询过滤条件，例如查询最新发布版、最新版",
+      "statusCounts": {
+        "未实现": 2
+      },
+      "sourceRow": 64,
+      "childRowCount": 2,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-24",
+      "moduleName": "全局搜索",
+      "name": "搜索历史",
+      "description": "提供搜索历史记录，可查看和复用历史搜索",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 66,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-25",
+      "moduleName": "全局搜索",
+      "name": "保存的搜索",
+      "description": "提供搜索条件保存，支持命名，可快速基于已保存条件触发搜索",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 67,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-26",
+      "moduleName": "语言切换",
+      "name": "语言切换",
+      "description": "显示用户当前语言，支持切换到其他语言",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 68,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-27",
+      "moduleName": "帮助中心",
+      "name": "新手引导",
+      "description": "新手引导模式，指导新用户快速上手（支持框架级、页面级，支持二开扩展，支持多语言配置）-目前固定在罗盘模式下，在罗盘、首页、新手引导3步说明",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 70,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-28",
+      "moduleName": "帮助中心",
+      "name": "使用手册",
+      "description": "查看用户使用手册（支持在线浏览，支持多语言，支持二开修改）",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 71,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-29",
+      "moduleName": "帮助中心",
+      "name": "关于系统",
+      "description": "展示当前系统版本、license授权信息。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 72,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-30",
+      "moduleName": "个人设置",
+      "name": "修改密码",
+      "description": "修改用户密码；",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 73,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-31",
+      "moduleName": "个人设置",
+      "name": "主题配置",
+      "description": "导航模式切换：卡片导航、应用导航、手风琴导航",
+      "statusCounts": {
+        "已实现": 2,
+        "未实现": 3,
+        "未规划": 2
+      },
+      "sourceRow": 74,
+      "childRowCount": 7,
+      "status": "混合"
+    },
+    {
+      "id": "L2-32",
+      "moduleName": "个人设置",
+      "name": "默认项",
+      "description": "默认语言",
+      "statusCounts": {
+        "已实现": 1,
+        "部分实现": 1,
+        "未实现": 1
+      },
+      "sourceRow": 81,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-33",
+      "moduleName": "个人设置",
+      "name": "企业名片",
+      "description": "展示用户系统头像，支持修改用户头像",
+      "statusCounts": {
+        "已实现": 8
+      },
+      "sourceRow": 84,
+      "childRowCount": 8,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-34",
+      "moduleName": "个人设置",
+      "name": "用户首选项",
+      "description": "基于首选项预制中用户允许调整的配置项，放开用户维护能力",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 92,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-35",
+      "moduleName": "个人设置",
+      "name": "清空缓存",
+      "description": "清空缓存；",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 93,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-36",
+      "moduleName": "我的下载",
+      "name": "我的下载",
+      "description": "提供系统常用客户端插件下载；",
+      "statusCounts": {
+        "已实现": 1,
+        "未实现": 1
+      },
+      "sourceRow": 94,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-37",
+      "moduleName": "管理后台",
+      "name": "管理后台",
+      "description": "管理员进入管理后台入口",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 96,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-38",
+      "moduleName": "页面加载",
+      "name": "系统tab页签",
+      "description": "支持多tab页签打开",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 97,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-39",
+      "moduleName": "页面加载",
+      "name": "应用间功能菜单跳转",
+      "description": "支持跨应用打开功能菜单",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 103,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-40",
+      "moduleName": "页面加载",
+      "name": "第三方微应用接入",
+      "description": "支持第三方系统进行统一身份认证集成后，以微应用方式在框架内加载",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 104,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-41",
+      "moduleName": "退出登录",
+      "name": "退出登录",
+      "description": "用户 token 超时后，不再跳转登录页面，而是提供锁屏功能，用户输入密码后，解除锁定，可以和上次的工作保持连续。",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 105,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-42",
+      "moduleName": "组织机构",
+      "name": "组织机构树",
+      "description": "基于组织名称、编码搜索",
+      "statusCounts": {
+        "已实现": 15,
+        "未实现": 2
+      },
+      "sourceRow": 107,
+      "childRowCount": 17,
+      "status": "混合"
+    },
+    {
+      "id": "L2-43",
+      "moduleName": "组织机构",
+      "name": "组织单元",
+      "description": "组织单元多组织配置，支持多组织模式",
+      "statusCounts": {
+        "已实现": 12,
+        "未规划": 1,
+        "未实现": 1
+      },
+      "sourceRow": 124,
+      "childRowCount": 14,
+      "status": "混合"
+    },
+    {
+      "id": "L2-44",
+      "moduleName": "组织机构",
+      "name": "部门",
+      "description": "部门多层级配置，层级支持配置（配置文件），默认支持5级",
+      "statusCounts": {
+        "已实现": 10,
+        "未规划": 1,
+        "未实现": 1
+      },
+      "sourceRow": 138,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-45",
+      "moduleName": "组织机构",
+      "name": "岗位",
+      "description": "通用岗位维护，组织/部门下可关联通用岗位实现快速关联",
+      "statusCounts": {
+        "未规划": 3,
+        "已实现": 8,
+        "未实现": 1
+      },
+      "sourceRow": 150,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-46",
+      "moduleName": "组织机构",
+      "name": "成员",
+      "description": "成员基本信息配置：登录账号、姓名、头像等基本信息",
+      "statusCounts": {
+        "已实现": 18,
+        "未实现": 5,
+        "未规划": 4
+      },
+      "sourceRow": 162,
+      "childRowCount": 27,
+      "status": "混合"
+    },
+    {
+      "id": "L2-47",
+      "moduleName": "组织机构",
+      "name": "群组（用户组）",
+      "description": "根据组织权限，展示有权限组织下的组织",
+      "statusCounts": {
+        "未实现": 11,
+        "未规划": 3
+      },
+      "sourceRow": 189,
+      "childRowCount": 14,
+      "status": "混合"
+    },
+    {
+      "id": "L2-48",
+      "moduleName": "组织机构",
+      "name": "外部组织",
+      "description": "外部组织",
+      "statusCounts": {
+        "未规划": 3
+      },
+      "sourceRow": 203,
+      "childRowCount": 3,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-49",
+      "moduleName": "组织机构",
+      "name": "数据同步",
+      "description": "提供从主数据平台同步组织机构的标准接口或集成框架",
+      "statusCounts": {
+        "未规划": 1,
+        "已实现": 1
+      },
+      "sourceRow": 206,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-50",
+      "moduleName": "组织机构",
+      "name": "整体导入导出",
+      "description": "组织、部门、岗位、人员整体的导入导出",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 208,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-51",
+      "moduleName": "权限管理",
+      "name": "角色维护",
+      "description": "内置系统管理员拥有管理后台所有权限",
+      "statusCounts": {
+        "已实现": 18,
+        "未规划": 4,
+        "未实现": 1,
+        "部分实现": 1
+      },
+      "sourceRow": 209,
+      "childRowCount": 24,
+      "status": "混合"
+    },
+    {
+      "id": "L2-52",
+      "moduleName": "权限管理",
+      "name": "功能权限",
+      "description": "业务角色配置相关功能权限，通过角色分配组织/部门、成员完成功能权限分配",
+      "statusCounts": {
+        "已实现": 3,
+        "未规划": 4
+      },
+      "sourceRow": 233,
+      "childRowCount": 7,
+      "status": "混合"
+    },
+    {
+      "id": "L2-53",
+      "moduleName": "权限管理",
+      "name": "数据权限",
+      "description": "是否启用对象授权",
+      "statusCounts": {
+        "已实现": 45,
+        "未实现": 1,
+        "未规划": 1
+      },
+      "sourceRow": 240,
+      "childRowCount": 47,
+      "status": "混合"
+    },
+    {
+      "id": "L2-54",
+      "moduleName": "权限管理",
+      "name": "字段（列）权限",
+      "description": "集团化分级管控场景下的组织级模型列权限管控；",
+      "statusCounts": {
+        "未规划": 5
+      },
+      "sourceRow": 287,
+      "childRowCount": 5,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-55",
+      "moduleName": "权限管理",
+      "name": "接口权限",
+      "description": "接口权限授权管控",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 292,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-56",
+      "moduleName": "流程管理",
+      "name": "流程全局配置",
+      "description": "单节点参与人数量上限",
+      "statusCounts": {
+        "未规划": 15,
+        "已实现": 3,
+        "部分实现": 1,
+        "未实现": 1
+      },
+      "sourceRow": 293,
+      "childRowCount": 20,
+      "status": "混合"
+    },
+    {
+      "id": "L2-57",
+      "moduleName": "流程管理",
+      "name": "流程分类",
+      "description": "流程分类新建、编辑、删除",
+      "statusCounts": {
+        "已实现": 2,
+        "未实现": 1,
+        "未规划": 1
+      },
+      "sourceRow": 313,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-58",
+      "moduleName": "流程管理",
+      "name": "流程模板",
+      "description": "流程模板新建、编辑、删除",
+      "statusCounts": {
+        "已实现": 8,
+        "未实现": 2
+      },
+      "sourceRow": 317,
+      "childRowCount": 10,
+      "status": "混合"
+    },
+    {
+      "id": "L2-59",
+      "moduleName": "流程管理",
+      "name": "设计器",
+      "description": "提供可视化、拖拽的图形界面完成流程设计",
+      "statusCounts": {
+        "已实现": 112,
+        "未实现": 72,
+        "未规划": 28,
+        "部分实现": 3
+      },
+      "sourceRow": 327,
+      "childRowCount": 215,
+      "status": "混合"
+    },
+    {
+      "id": "L2-60",
+      "moduleName": "流程管理",
+      "name": "流程运行",
+      "description": "待办流程列表",
+      "statusCounts": {
+        "已实现": 43,
+        "未规划": 13,
+        "未实现": 13
+      },
+      "sourceRow": 542,
+      "childRowCount": 69,
+      "status": "混合"
+    },
+    {
+      "id": "L2-61",
+      "moduleName": "流程管理",
+      "name": "流程代理",
+      "description": "代理人",
+      "statusCounts": {
+        "已实现": 6,
+        "未实现": 2
+      },
+      "sourceRow": 611,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-62",
+      "moduleName": "流程管理",
+      "name": "流程交接",
+      "description": "流程交接，将自身流程交接给他人（组织机构-用户-工作交接）",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 619,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-63",
+      "moduleName": "流程管理",
+      "name": "流程消息",
+      "description": "流程消息推送支持用户自定义推送模板，并按照优先级设定取推送内容：节点>流程模板>默认模板",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 620,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-64",
+      "moduleName": "流程管理",
+      "name": "流程监控",
+      "description": "流程实例查看，可查看流程运转进度和审批信息",
+      "statusCounts": {
+        "已实现": 8,
+        "未规划": 2,
+        "未实现": 2
+      },
+      "sourceRow": 621,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-65",
+      "moduleName": "流程管理",
+      "name": "统计分析",
+      "description": "发起流程数、结束流程数、未结束流程、超期流程、异",
+      "statusCounts": {
+        "未规划": 8
+      },
+      "sourceRow": 633,
+      "childRowCount": 8,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-66",
+      "moduleName": "流程管理",
+      "name": "移动端",
+      "description": "流程任务/消息推送",
+      "statusCounts": {
+        "已实现": 2,
+        "未规划": 1
+      },
+      "sourceRow": 641,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-67",
+      "moduleName": "编码管理",
+      "name": "编码方案",
+      "description": "编码方案新建、编辑、删除",
+      "statusCounts": {
+        "已实现": 12
+      },
+      "sourceRow": 644,
+      "childRowCount": 12,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-68",
+      "moduleName": "编码管理",
+      "name": "编码方案：码段",
+      "description": "编码码段新建、编辑、删除",
+      "statusCounts": {
+        "已实现": 17,
+        "未实现": 4
+      },
+      "sourceRow": 656,
+      "childRowCount": 21,
+      "status": "混合"
+    },
+    {
+      "id": "L2-69",
+      "moduleName": "编码管理",
+      "name": "编码方案：码值",
+      "description": "码值新建、编辑、删除",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 677,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-70",
+      "moduleName": "编码管理",
+      "name": "编码申请器",
+      "description": "当分支上下文明确时，选择中间节点允许申请编码",
+      "statusCounts": {
+        "已实现": 11,
+        "未实现": 1
+      },
+      "sourceRow": 681,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-71",
+      "moduleName": "编码管理",
+      "name": "编码库",
+      "description": "根据输入的数量支持申请多个编码",
+      "statusCounts": {
+        "未规划": 4
+      },
+      "sourceRow": 693,
+      "childRowCount": 4,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-72",
+      "moduleName": "编码管理",
+      "name": "个人编码管理",
+      "description": "用户级编码管理，用户可管理本人申请的编码，包括查询、申请、废弃",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 697,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-73",
+      "moduleName": "编码管理",
+      "name": "分类关联",
+      "description": "编码结构与分类库关联创建：根据编码码段创建分类（允许选择），编码方案生成编码，编码解析出分类归到分类。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 698,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-74",
+      "moduleName": "生命周期",
+      "name": "生命周期状态",
+      "description": "新建状态：管理员进入【生命周期管理】模块，选择【状态列表】“新建“生命周期状态，填写基本信息后完成创建；",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 699,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-75",
+      "moduleName": "生命周期",
+      "name": "生命周期",
+      "description": "查看生命周期列表：包括：ID、名称、初始状态、启用/停用、创建者、更新时间；",
+      "statusCounts": {
+        "已实现": 18
+      },
+      "sourceRow": 704,
+      "childRowCount": 18,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-76",
+      "moduleName": "消息管理",
+      "name": "消息类型",
+      "description": "消息类型数据字典。系统预制通知、预警、报警，可扩展。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 722,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-77",
+      "moduleName": "消息管理",
+      "name": "消息渠道",
+      "description": "支持其他类型消息渠道的扩展",
+      "statusCounts": {
+        "已实现": 7,
+        "未实现": 1
+      },
+      "sourceRow": 723,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-78",
+      "moduleName": "消息管理",
+      "name": "消息模板",
+      "description": "消息标题设置，支持业务变量和系统变量配置",
+      "statusCounts": {
+        "已实现": 5,
+        "部分实现": 2
+      },
+      "sourceRow": 731,
+      "childRowCount": 7,
+      "status": "混合"
+    },
+    {
+      "id": "L2-79",
+      "moduleName": "消息管理",
+      "name": "业务分类配置",
+      "description": "树型结构维护消息分组信息",
+      "statusCounts": {
+        "已实现": 7
+      },
+      "sourceRow": 738,
+      "childRowCount": 7,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-80",
+      "moduleName": "消息管理",
+      "name": "消息元数据",
+      "description": "预制消息模板中需要的操作信息",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 745,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-81",
+      "moduleName": "消息管理",
+      "name": "消息监控",
+      "description": "明细到每个接收人未送达消息进行补发",
+      "statusCounts": {
+        "已实现": 8
+      },
+      "sourceRow": 749,
+      "childRowCount": 8,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-82",
+      "moduleName": "消息管理",
+      "name": "消息处理",
+      "description": "提供移动端接口",
+      "statusCounts": {
+        "已实现": 11,
+        "未实现": 1
+      },
+      "sourceRow": 757,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-83",
+      "moduleName": "查询配置",
+      "name": "通用查询配置",
+      "description": "通用查询配置列表：查询、通用查询配置列表展示；",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 769,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-84",
+      "moduleName": "查询配置",
+      "name": "全局搜索配置",
+      "description": "搜索模式：ES、数据库",
+      "statusCounts": {
+        "未实现": 5,
+        "未规划": 1
+      },
+      "sourceRow": 774,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-85",
+      "moduleName": "查询配置",
+      "name": "列表视图",
+      "description": "基于文本框的批量搜索，可批量粘贴execl多行信息",
+      "statusCounts": {
+        "未实现": 3,
+        "已实现": 3,
+        "未规划": 5,
+        "部分实现": 1
+      },
+      "sourceRow": 780,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-86",
+      "moduleName": "查询配置",
+      "name": "全局配置",
+      "description": "*",
+      "statusCounts": {
+        "未实现": 3,
+        "部分实现": 1
+      },
+      "sourceRow": 792,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-87",
+      "moduleName": "文件服务",
+      "name": "存储集群",
+      "description": "新建存储集群，存储集群对应业务上的工厂层级。\n设置集群名称、管理人、minio服务的访问地址、accessKey、securityKey等",
+      "statusCounts": {
+        "已实现": 24
+      },
+      "sourceRow": 796,
+      "childRowCount": 24,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-88",
+      "moduleName": "文件服务",
+      "name": "数据同步",
+      "description": "针对【存储集群】、【存储卷】、【资源树节点】、【资源文件】可以分别设置文件调度策略\n触发配置：\n-调度类型：\n无：该类型不会主动触发调度；\nCRON：该类型将会通过CRON，触发任务调度；\n固定速度：该类型将会以固定速度，触发任务调度；按照固定的间隔时间，周期性触发；\n固定延迟：该类型将会以固定延迟，触发任务调度；按照固定的延迟时间，从上次调度结束后开始计算延迟时间，到达延迟时间后触发下次调度；\n-CRON：触发任务执行的Cron表达式；\n-固定速度：固件速度的时间间隔，单位为秒；\n-固定延迟：固件延迟的时间间隔，单位为秒；\n-调度过期策略：\n-忽略：调度过期后，忽略过期的任务，从当前时间开始重新计算下次触发时间；\n-立即执行一次：调度过期后，立即执行一次，并从当前时间开始重新计算下次触发时间；\n-阻塞处理策略：调度过于密集执行器来不及处理时的处理策略；\n单机串行（默认）：调度请求进入单机执行器后，调度请求进入FIFO队列并以串行方式运行；\n丢弃后续调度：调度请求进入单机执行器后，发现执行器存在运行的调度任务，本次请求将会被丢弃并标记为失败；\n覆盖之前调度：调度请求进入单机执行器后，发现执行器存在运行的调度任务，将会终止运行中的调度任务并清空队列，然后运行本地调度任务；\n-任务超时时间：支持自定义任务超时时间，任务运行超时将会主动中断任务；\n-失败重试次数；支持自定义任务失败重试次数，当任务失败时将会按照预设的失败重试次数主动进行重试；任务超时时间\n失败重试次数\n-任务描述：任务的描述信息，便于任务管理；\n-负责人：任务的负责人；\n-报警邮件：任务调度失败时邮件通知的邮箱地址，支持配置多邮箱地址，配置多个邮箱地址时用逗号分隔；",
+      "statusCounts": {
+        "已实现": 17
+      },
+      "sourceRow": 820,
+      "childRowCount": 17,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-89",
+      "moduleName": "文件服务",
+      "name": "上传下载",
+      "description": "上传支持WSS协议",
+      "statusCounts": {
+        "已实现": 8
+      },
+      "sourceRow": 837,
+      "childRowCount": 8,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-90",
+      "moduleName": "文件服务",
+      "name": "轻量化",
+      "description": "提供命令构件机制，用于业务场景与文件转换的衔接和集成，例如轻量化转换、水印、反签等。",
+      "statusCounts": {
+        "已实现": 32
+      },
+      "sourceRow": 845,
+      "childRowCount": 32,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-91",
+      "moduleName": "导入导出",
+      "name": "导入配置",
+      "description": "支持Excel格式导入\n包含wps生成的Excel文件\n支持导入图片",
+      "statusCounts": {
+        "已实现": 20,
+        "未实现": 1
+      },
+      "sourceRow": 877,
+      "childRowCount": 21,
+      "status": "混合"
+    },
+    {
+      "id": "L2-92",
+      "moduleName": "导入导出",
+      "name": "导出配置",
+      "description": "Excel",
+      "statusCounts": {
+        "已实现": 22,
+        "未实现": 2
+      },
+      "sourceRow": 898,
+      "childRowCount": 24,
+      "status": "混合"
+    },
+    {
+      "id": "L2-93",
+      "moduleName": "导入导出",
+      "name": "异步处理",
+      "description": "导入结果列表，按照时间顺序展示导入任务",
+      "statusCounts": {
+        "未实现": 7,
+        "已实现": 1
+      },
+      "sourceRow": 922,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-94",
+      "moduleName": "导入导出",
+      "name": "集成扩展",
+      "description": "通过在studio中通过菜单配置导入操作与业务集成",
+      "statusCounts": {
+        "已实现": 7
+      },
+      "sourceRow": 930,
+      "childRowCount": 7,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-95",
+      "moduleName": "枚举字典",
+      "name": "枚举字典",
+      "description": "枚举字典，租户级隔离",
+      "statusCounts": {
+        "已实现": 10,
+        "未实现": 1,
+        "部分实现": 1
+      },
+      "sourceRow": 937,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-96",
+      "moduleName": "安全设置",
+      "name": "IP设置",
+      "description": "基于实际管控场景，支持不限制、黑名单、白名单模式",
+      "statusCounts": {
+        "未实现": 2
+      },
+      "sourceRow": 949,
+      "childRowCount": 2,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-97",
+      "moduleName": "安全设置",
+      "name": "登录限制",
+      "description": "基于实际管控场景，支持不限制、抢占模式、并发模式",
+      "statusCounts": {
+        "未实现": 3
+      },
+      "sourceRow": 951,
+      "childRowCount": 3,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-98",
+      "moduleName": "安全设置",
+      "name": "密码策略",
+      "description": "密码最大长度",
+      "statusCounts": {
+        "已实现": 13
+      },
+      "sourceRow": 954,
+      "childRowCount": 13,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-99",
+      "moduleName": "安全设置",
+      "name": "水印设置",
+      "description": "启用水印",
+      "statusCounts": {
+        "已实现": 12
+      },
+      "sourceRow": 967,
+      "childRowCount": 12,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-100",
+      "moduleName": "首选项",
+      "name": "首选项预制",
+      "description": "提供业务规则分类创建维护功能",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 979,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-101",
+      "moduleName": "首选项",
+      "name": "系统首选项",
+      "description": "系统级的业务规则设置",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 983,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-102",
+      "moduleName": "首选项",
+      "name": "业务首选项",
+      "description": "全局级的业务规则设置，由系统租户管理员维护系统级别的通用业务规则；",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 984,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-103",
+      "moduleName": "首选项",
+      "name": "优先级",
+      "description": "支持按照用户级、组织级、系统级、递归向上查找设置的规则值，如果都找不到设置的规则值，返回规则预制的默认值。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 987,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-104",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "默认语言",
+      "description": "默认语言",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 988,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-105",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "默认时区",
+      "description": "默认时区",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 989,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-106",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "默认皮肤",
+      "description": "默认皮肤",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 990,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-107",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "默认导航模式",
+      "description": "导航风格切换，手风琴、应用、卡片",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 991,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-108",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "表格模式",
+      "description": "默认、窄、宽",
+      "statusCounts": {
+        "未规划": 2
+      },
+      "sourceRow": 992,
+      "childRowCount": 2,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-109",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "登录页设置",
+      "description": "是否定制登录页",
+      "statusCounts": {
+        "已实现": 12
+      },
+      "sourceRow": 994,
+      "childRowCount": 12,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-110",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "浏览器页签",
+      "description": "浏览器页签图标及名称定义",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1006,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-111",
+      "moduleName": "企业风格\n（系统设置）",
+      "name": "主框架设置",
+      "description": "顶部LOGO",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1007,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-112",
+      "moduleName": "在线用户",
+      "name": "在线用户",
+      "description": "查看在线用户信息，支持查看机器名、浏览器和IP",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1008,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-113",
+      "moduleName": "日志管理",
+      "name": "运行日志",
+      "description": "单独记录系统中的异常信息，以快速判断系统是否出现了异常，直接异常信息是什么，并可以基于这些异常信息追溯完整的调用链路信息；",
+      "statusCounts": {
+        "部分实现": 3
+      },
+      "sourceRow": 1010,
+      "childRowCount": 3,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-114",
+      "moduleName": "日志管理",
+      "name": "业务审计",
+      "description": "用户操作信息，包括谁、何时、执行什么操作、是否成功、失败原因、客户端基本信息（ip、浏览器、版本）、操作执行耗时；",
+      "statusCounts": {
+        "已实现": 2,
+        "未实现": 1
+      },
+      "sourceRow": 1013,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-115",
+      "moduleName": "日志管理",
+      "name": "数据同步日志",
+      "description": "业务数据同步记录：记录跨站点的业务数据同步任务、任务明细的执行情况；",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1016,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-116",
+      "moduleName": "业务定制",
+      "name": "业务建模",
+      "description": "属性定义，支持属性分组管理，支持新建、编辑、删除属性",
+      "statusCounts": {
+        "已实现": 17,
+        "未实现": 5,
+        "未规划": 3
+      },
+      "sourceRow": 1018,
+      "childRowCount": 25,
+      "status": "混合"
+    },
+    {
+      "id": "L2-117",
+      "moduleName": "业务定制",
+      "name": "业务对象关联规则",
+      "description": "支持对象关联规则设置，用来限制业务对象关联时的范围",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1043,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-118",
+      "moduleName": "业务定制",
+      "name": "Dashboard",
+      "description": "提供看板、页签、widget应用三层交互框架",
+      "statusCounts": {
+        "未实现": 7
+      },
+      "sourceRow": 1044,
+      "childRowCount": 7,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-119",
+      "moduleName": "自定义表单",
+      "name": "业务建模",
+      "description": "前端配置，主表、明细表定义",
+      "statusCounts": {
+        "未规划": 5
+      },
+      "sourceRow": 1051,
+      "childRowCount": 5,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-120",
+      "moduleName": "自定义表单",
+      "name": "表单模板",
+      "description": "表单模板选择，一键调用、修改",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1056,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-121",
+      "moduleName": "自定义表单",
+      "name": "操作区",
+      "description": "表单暂存、恢复",
+      "statusCounts": {
+        "未规划": 7
+      },
+      "sourceRow": 1057,
+      "childRowCount": 7,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-122",
+      "moduleName": "自定义表单",
+      "name": "设计区",
+      "description": "拖拽式设计表单",
+      "statusCounts": {
+        "未规划": 5
+      },
+      "sourceRow": 1064,
+      "childRowCount": 5,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-123",
+      "moduleName": "自定义表单",
+      "name": "扩展能力",
+      "description": "支持js脚本扩展",
+      "statusCounts": {
+        "未规划": 14
+      },
+      "sourceRow": 1069,
+      "childRowCount": 14,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-124",
+      "moduleName": "自定义表单",
+      "name": "控件类型",
+      "description": "一行一列、一行两列、一行三列、一行四列、多行多列（可不用，没有布局控件时按照百分比拖拉）",
+      "statusCounts": {
+        "未规划": 35
+      },
+      "sourceRow": 1083,
+      "childRowCount": 35,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-125",
+      "moduleName": "自定义表单",
+      "name": "表单属性",
+      "description": "表单主题样式切换",
+      "statusCounts": {
+        "未规划": 13
+      },
+      "sourceRow": 1118,
+      "childRowCount": 13,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-126",
+      "moduleName": "自定义表单",
+      "name": "控件通用属性",
+      "description": "控件宽度切换（布局控件时，依赖表格合并/拆分；无布局控件时可以按照1/4、1/2、1等比例配置）",
+      "statusCounts": {
+        "未规划": 15
+      },
+      "sourceRow": 1131,
+      "childRowCount": 15,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-127",
+      "moduleName": "自定义表单",
+      "name": "应用集成",
+      "description": "应用集成",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1146,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-128",
+      "moduleName": "自定义表单",
+      "name": "流程集成",
+      "description": "流程集成",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1147,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-129",
+      "moduleName": "国际化",
+      "name": "工具/库",
+      "description": "支持按照当前主框架中用户选择的语言类型，显示对应语言元数据/业务数据；提供多语言数据的保存、读取通用接口、机制；",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 1148,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-130",
+      "moduleName": "国际化",
+      "name": "国际化配置",
+      "description": "多语言规则的启用、停用",
+      "statusCounts": {
+        "已实现": 8,
+        "未实现": 1
+      },
+      "sourceRow": 1152,
+      "childRowCount": 9,
+      "status": "混合"
+    },
+    {
+      "id": "L2-131",
+      "moduleName": "国际化",
+      "name": "首选项",
+      "description": "系统默认语言、时区、默认计量单位",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1161,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-132",
+      "moduleName": "国际化",
+      "name": "登录页",
+      "description": "多语言适配",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1163,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-133",
+      "moduleName": "国际化",
+      "name": "主框架",
+      "description": "多语言适配",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1164,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-134",
+      "moduleName": "国际化",
+      "name": "日志",
+      "description": "日志适配多语言",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1166,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-135",
+      "moduleName": "国际化",
+      "name": "元数据",
+      "description": "多语言相关配置： 1、多语言类型：定义系统支持的多语言，例如中文、英文、泰文，需要支持基准语言配置，及显示顺序 2、模型字段——是否启用多语言（多语言启用后，该规则生效） 启用：新增、编辑等录入模式下，显示基准语言，可查看和编辑其他语言内容； 停用：所有模式下，只显示基准语言内容；\n3、唯一性、字符长度、必填、正则等，开启多语言时的适配支持",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1167,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-136",
+      "moduleName": "国际化",
+      "name": "组件",
+      "description": "系统已开启多语言，组件多语言支持： 1、根据 studio 中定义启用多语言的字段属性，组件需要支持启用状态语言类型对应数据内容的录入、展示；包括但不限于文本框录入、可编辑表格录入，下拉、穿梭框、列表、树、选人组件等其他组件按照、当前语言展示对应信息；\n2、启用多语言时，组件支持当前语言下值为空时的显示处理方式（适用树、或者下拉选择时，当前语言还未定义值时的回显处理）显示为空显示基准语言或存在值的第一个语言类型对应内容；",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 1170,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-137",
+      "moduleName": "国际化",
+      "name": "移动端",
+      "description": "多语言适配",
+      "statusCounts": {
+        "未实现": 4
+      },
+      "sourceRow": 1174,
+      "childRowCount": 4,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-138",
+      "moduleName": "集团化",
+      "name": "分级管理",
+      "description": "管理员支持按照组织维度实现分级管理",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1178,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-139",
+      "moduleName": "集团化",
+      "name": "异地多厂区部署（建议数据集中存储、文档分布式部署）",
+      "description": "将业务服务、数据库部署在集团中，所有厂区都连接集团的主服务器，并且将数据实时存储到集团数据库中",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1181,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-140",
+      "moduleName": "集团化",
+      "name": "数据隔离与共享",
+      "description": "支持按照组织共享的方式，将系统基础模块中的数据做隔离与共享，如编码方案等（目前尚未全面适配）",
+      "statusCounts": {
+        "部分实现": 1,
+        "已实现": 7
+      },
+      "sourceRow": 1184,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-141",
+      "moduleName": "三员管理",
+      "name": "三员分立管理",
+      "description": "支持系统管理员、安全管理员、安全审计员的三员角色设置，以及三员角色相关功能及权限控制，加强涉密信息系统保密管理，减少泄密风险。",
+      "statusCounts": {
+        "已实现": 1,
+        "未规划": 1
+      },
+      "sourceRow": 1192,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-142",
+      "moduleName": "密级管控",
+      "name": "人员密级管控",
+      "description": "支持不同人员设置不同的密级，内置人员密级有非涉密人员、一般涉密人员、重要涉密人员、核心涉密人员。不同密级的人员可涉及的密级范围不一样。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1194,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-143",
+      "moduleName": "密级管控",
+      "name": "数据密级管控",
+      "description": "支持设置零组件、图文档的密级，内置密级有非密、秘密、机密、绝密。可控制不同密级的数据对象权限。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1195,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-144",
+      "moduleName": "密级管控",
+      "name": "单独开启",
+      "description": "支持未开启三员场景下单独开启密级",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1196,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-145",
+      "moduleName": "规则订阅",
+      "name": "规则订阅",
+      "description": "规则订阅",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1197,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-146",
+      "moduleName": "定时服务",
+      "name": "定时服务",
+      "description": "定时服务",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1198,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-147",
+      "moduleName": "消息队列",
+      "name": "消息队列",
+      "description": "消息队列",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1199,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-148",
+      "moduleName": "开放平台（openApi）",
+      "name": "API管理",
+      "description": "API基础信息",
+      "statusCounts": {
+        "已实现": 2,
+        "未规划": 8
+      },
+      "sourceRow": 1200,
+      "childRowCount": 10,
+      "status": "混合"
+    },
+    {
+      "id": "L2-149",
+      "moduleName": "开放平台（openApi）",
+      "name": "网关",
+      "description": "将API调用日志投递到日志服务（SLS）中，从而实现全量日志的查询分析",
+      "statusCounts": {
+        "已实现": 1,
+        "未规划": 10
+      },
+      "sourceRow": 1210,
+      "childRowCount": 11,
+      "status": "混合"
+    },
+    {
+      "id": "L2-150",
+      "moduleName": "集成平台",
+      "name": "应用管理",
+      "description": "配置应用的类型,对应用进行分组。",
+      "statusCounts": {
+        "未规划": 5
+      },
+      "sourceRow": 1221,
+      "childRowCount": 5,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-151",
+      "moduleName": "集成平台",
+      "name": "接口管理",
+      "description": "创建接口文件夹,对接口进行分组",
+      "statusCounts": {
+        "未规划": 4
+      },
+      "sourceRow": 1226,
+      "childRowCount": 4,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-152",
+      "moduleName": "集成平台",
+      "name": "数据源管理",
+      "description": "配置数据库链接信息,适配多种数据源，表结构与数据展示。",
+      "statusCounts": {
+        "未规划": 5
+      },
+      "sourceRow": 1230,
+      "childRowCount": 5,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-153",
+      "moduleName": "集成平台",
+      "name": "集成流",
+      "description": "集成流执行自动运行的触发条件，分为网页触发、定时触发、事件触发、子流程触发、数据源触发。",
+      "statusCounts": {
+        "未规划": 7
+      },
+      "sourceRow": 1235,
+      "childRowCount": 7,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-154",
+      "moduleName": "集成平台",
+      "name": "日志监控",
+      "description": "对集成流中的数据传递、处理做记录，包括时间、请求消息内容、响应消息内容、状态、错误与跟踪信息等。",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1242,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-155",
+      "moduleName": "集成平台",
+      "name": "方案中心",
+      "description": "将一类能够解决某个具体集成问题的集成流作为标准化集成方案发布到集成方案中心，作为企业资源的一种，开箱即用，也可在此基础上进行自定义修改。",
+      "statusCounts": {
+        "未规划": 2
+      },
+      "sourceRow": 1243,
+      "childRowCount": 2,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-156",
+      "moduleName": "报表集成",
+      "name": "报表集成",
+      "description": "积木报表集成",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1245,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-157",
+      "moduleName": "租户管理",
+      "name": "租户管理",
+      "description": "开通企业租户",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 1246,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-158",
+      "moduleName": "租户管理",
+      "name": "用户中心",
+      "description": "提供主框架用户注册服务",
+      "statusCounts": {
+        "未实现": 1,
+        "已实现": 2
+      },
+      "sourceRow": 1252,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-159",
+      "moduleName": "租户管理",
+      "name": "角色应用管理",
+      "description": "创建业务域",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 1255,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-160",
+      "moduleName": "租户管理",
+      "name": "技术服务",
+      "description": "用户帮助wiki",
+      "statusCounts": {
+        "未规划": 3
+      },
+      "sourceRow": 1260,
+      "childRowCount": 3,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-161",
+      "moduleName": "租户管理",
+      "name": "运营分析",
+      "description": "注册用户数、活跃用户数、活跃租户数、试用租户数",
+      "statusCounts": {
+        "未规划": 4
+      },
+      "sourceRow": 1263,
+      "childRowCount": 4,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-162",
+      "moduleName": "License",
+      "name": "节点授权文件",
+      "description": "节点授权文件-每个管理节点均通过读取授权文件实现授权",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1267,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-163",
+      "moduleName": "License",
+      "name": "授权管理能力",
+      "description": "整体控制登录点数、分模块控制license访问。",
+      "statusCounts": {
+        "未实现": 1,
+        "已实现": 2
+      },
+      "sourceRow": 1268,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-164",
+      "moduleName": "License",
+      "name": "在线授权",
+      "description": "部署在互联网的授权中心，可供所有客户共用",
+      "statusCounts": {
+        "未规划": 1,
+        "已实现": 1
+      },
+      "sourceRow": 1271,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-165",
+      "moduleName": "License",
+      "name": "裁剪部署方案",
+      "description": "支持私有化部署场景license控制。通过license完成租户授权",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 1273,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-166",
+      "moduleName": "首页工作台",
+      "name": "工作台配置",
+      "description": "用户可以从工作台小部件清单范围中选择添加或删除工作台内小部件",
+      "statusCounts": {
+        "已实现": 8,
+        "未实现": 1
+      },
+      "sourceRow": 1274,
+      "childRowCount": 9,
+      "status": "混合"
+    },
+    {
+      "id": "L2-167",
+      "moduleName": "首页工作台",
+      "name": "工作台卡片",
+      "description": "查看我收藏常用的导航，支持取消收藏",
+      "statusCounts": {
+        "已实现": 19,
+        "未实现": 3,
+        "未规划": 1
+      },
+      "sourceRow": 1283,
+      "childRowCount": 23,
+      "status": "混合"
+    },
+    {
+      "id": "L2-168",
+      "moduleName": "我的消息",
+      "name": "我的消息",
+      "description": "查看我收到的各类消息通知，支持跳转业务详情页面和快速办理，支持标记已读、未读。相关能力参见【序号3】-【消息通知】",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1306,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-169",
+      "moduleName": "我的流程",
+      "name": "我的流程",
+      "description": "待办流程列表，相关能力参见【序号14】-【流程管理】-【我的流程】",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 1307,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-170",
+      "moduleName": "我的项目",
+      "name": "我的项目",
+      "description": "我负责的项目，相关能力参见【序号51】-【我的项目】",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 1312,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-171",
+      "moduleName": "我的任务",
+      "name": "我的任务",
+      "description": "我的任务，相关能力参见【序号61】-【任务管理】",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1317,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-172",
+      "moduleName": "我的风险",
+      "name": "我的风险",
+      "description": "我的风险，相关能力参见【序号56】-【项目风险管理】",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1318,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-173",
+      "moduleName": "我的问题",
+      "name": "我的问题",
+      "description": "我的问题，相关能力参见【序号80】-【问题管理】",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1319,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-174",
+      "moduleName": "我的需求",
+      "name": "我的需求",
+      "description": "我创建或指派给我的需求",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1320,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-175",
+      "moduleName": "我的检出",
+      "name": "我的检出",
+      "description": "我的检出，相关能力同工作台卡片【我检出的对象】",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 1321,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-176",
+      "moduleName": "我的订阅",
+      "name": "我的订阅",
+      "description": "我的订阅",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1322,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-177",
+      "moduleName": "我的收藏",
+      "name": "我的收藏",
+      "description": "展示用户收藏的图文档、零组件等业务对象，支持自定义收藏夹",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1323,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-178",
+      "moduleName": "最近访问",
+      "name": "最近访问",
+      "description": "展示用户最近访问的图文档、零组件等业务对象，支持删除记录和快速查看。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1324,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-179",
+      "moduleName": "工作汇报",
+      "name": "工作汇报",
+      "description": "展示当前用户已提报未审核的日志和被退回的日志",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1325,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-180",
+      "moduleName": "工作汇报",
+      "name": "我的工作日志",
+      "description": "用户可基于左侧执行中的任务填报日志，也可以基于根节点建立临时日志，同时针对未填报日志的日期在日历上进行红色圆点提醒，用户可填写单天日志，也支持按照时间段进行日志填写，可以填写每天的工时，也可以按照总计进行填写然后按照天数取平均值",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1326,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-181",
+      "moduleName": "工作汇报",
+      "name": "待审核日志",
+      "description": "提供待审核日志的管理功能，支持待审核日志的审核、退回、批注操作。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1327,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-182",
+      "moduleName": "工作汇报",
+      "name": "抄送我的日志",
+      "description": "提供抄送人为当前用户的日志的管理功能，支持对抄送日志的批注操作。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1328,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-183",
+      "moduleName": "工作汇报",
+      "name": "日志查询",
+      "description": "提供日志的查询功能，支持对我新建日志的条件查询操作。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1329,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-184",
+      "moduleName": "工作汇报",
+      "name": "日程管理",
+      "description": "提供日历视图下未结束任务的查看功能，支持查看多用户、多任务状态的未结束任务。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1330,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-185",
+      "moduleName": "分类查询",
+      "name": "分类查询",
+      "description": "按照分类属性进行检索零组件",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1331,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-186",
+      "moduleName": "通用查询",
+      "name": "通用查询",
+      "description": "根据通用查询配置配置且当前用户具有权限的查询配置项目，用户在配置查询条件范围内自定义组织查询条件，查询对应业务数据",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1332,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-187",
+      "moduleName": "统计门户",
+      "name": "项目",
+      "description": "按照当前用户在EPS的权限统计出项目数量按照项目状态进行显示",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 1335,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-188",
+      "moduleName": "统计门户",
+      "name": "任务",
+      "description": "任务统计、任务进度总览-进行中、任务类型、用户执行任务情况-执行中、任务执行情况-已完成、用户任务执行情况-已完成、用户负荷",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1341,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-189",
+      "moduleName": "统计门户",
+      "name": "零组件",
+      "description": "新建零组件折线图、零组件类型、流程状态、生命周期饼状图",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1342,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-190",
+      "moduleName": "统计门户",
+      "name": "图文档",
+      "description": "新建零图文档折线图、图文档类型、分类、流程状态饼状图",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1343,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-191",
+      "moduleName": "统计门户",
+      "name": "变更",
+      "description": "创建的变更、变更申请类别、申请类型饼状图、变更通知类别、通知类型饼状图",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1344,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-192",
+      "moduleName": "统计门户",
+      "name": "问题",
+      "description": "问题状态、分类、处理进度统计",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1345,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-193",
+      "moduleName": "统计门户",
+      "name": "全部风险",
+      "description": "风险分类、风险状态统计、风险类型统计、风险临近度统计、风险矩阵看板、风险关闭率",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1346,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-194",
+      "moduleName": "流程代理",
+      "name": "流程代理",
+      "description": "待办流程列表，相关能力参见【序号14】-【流程管理】-【流程代理】",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1347,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-195",
+      "moduleName": "我的项目",
+      "name": "我负责的项目",
+      "description": "当前用户是项目经理的项目展示，列头有项目名称、项目编号、版本、项目经理、项目类别、项目级别、计划进度、实际进度、进度偏差、项目状态、流程状态、计划状态、计划开始日期、计划结束日期、EPS、责任部门、实际开始日期、实际结束日期。\n列表中的数据默认按照创建时间倒序排序，最新排在上面。\n列表中的数据支持多页展示，并且支持页数量设置。\n支持按照编码名称查询列表数据。\n支持列设置，冻结列、列顺序调整，并支持保存列设置\n暂不支持按照项目生命周期筛选列表中的项目，并且支持自定义筛选条件（项目属性）。\n支持直接导出列表中的项目数据，可按照页导出。\n未开启列表的列排序",
+      "statusCounts": {
+        "部分实现": 1,
+        "已实现": 11
+      },
+      "sourceRow": 1348,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-196",
+      "moduleName": "我的项目",
+      "name": "我创建的项目",
+      "description": "支持项目创建人是我的所有项目的展示，列头有项目名称、项目编号、版本、项目经理、项目类别、项目级别、计划进度、实际进度、进度偏差、项目状态、流程状态、计划状态、计划开始日期、计划结束日期、EPS、责任部门、实际开始日期、实际结束日期。\n列表中的数据默认按照创建时间倒序排序，最新排在上面。\n列表中的数据支持多页展示，并且支持页数量设置。\n支持按照编码名称查询列表数据。\n支持列设置，冻结列、列顺序调整，并支持保存列设置\n支持直接导出列表中的项目数据，可按照页导出。\n未开启列表的列排序\n暂不支持按照项目生命周期筛选列表中的项目，并且支持自定义筛选条件（项目属性）。",
+      "statusCounts": {
+        "部分实现": 1,
+        "已实现": 11
+      },
+      "sourceRow": 1360,
+      "childRowCount": 12,
+      "status": "混合"
+    },
+    {
+      "id": "L2-197",
+      "moduleName": "我的项目",
+      "name": "我参与的项目",
+      "description": "支持参与人是我的所有项目的展示，列头有项目名称、项目编号、版本、项目经理、项目类别、项目级别、计划进度、实际进度、进度偏差、项目状态、流程状态、计划状态、计划开始日期、计划结束日期、EPS、责任部门、实际开始日期、实际结束日期。\n列表中的数据默认按照创建时间倒序排序，最新排在上面。\n列表中的数据支持多页展示，并且支持页数量设置。\n支持按照编码名称查询列表数据。\n支持列设置，冻结列、列顺序调整，并支持保存列设置\n支持直接导出列表中的项目数据，可按照页导出。\n暂不支持按照项目生命周期筛选列表中的项目，并且支持自定义筛选条件（项目属性）。\n未开启列表的列排序",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 1372,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-198",
+      "moduleName": "我的项目",
+      "name": "我关注的项目",
+      "description": "支持关注人是我的所有项目的展示，列头有项目名称、项目编号、版本、项目经理、项目类别、项目级别、计划进度、实际进度、进度偏差、项目状态、流程状态、计划状态、计划开始日期、计划结束日期、EPS、责任部门、实际开始日期、实际结束日期。\n列表中的数据默认按照创建时间倒序排序，最新排在上面。\n列表中的数据支持多页展示，并且支持页数量设置。\n支持按照编码名称查询列表数据。\n支持列设置，冻结列、列顺序调整，并支持保存列设置\n支持直接导出列表中的项目数据，可按照页导出。\n暂不支持按照项目生命周期筛选列表中的项目，并且支持自定义筛选条件（项目属性）。\n未开启列表的列排序",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 1373,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-199",
+      "moduleName": "我的项目",
+      "name": "已结束的项目",
+      "description": "支持项目经理是我的所有已结项的、已终止的项目的展示，列头有项目名称、项目编号、版本、项目经理、项目类别、项目级别、计划进度、实际进度、进度偏差、项目状态、流程状态、计划状态、计划开始日期、计划结束日期、EPS、责任部门、实际开始日期、实际结束日期。\n列表中的数据默认按照创建时间倒序排序，最新排在上面。\n列表中的数据支持多页展示，并且支持页数量设置。\n支持按照编码名称查询列表数据。\n支持列设置，冻结列、列顺序调整，并支持保存列设置\n支持列设置，冻结列、列顺序调整，并支持保存列设置\n支持直接导出列表中的项目数据，可按照页导出。\n暂不支持按照项目生命周期筛选列表中的项目，并且支持自定义筛选条件（项目属性）。\n未开启列表的列排序",
+      "statusCounts": {
+        "部分实现": 1,
+        "已实现": 2
+      },
+      "sourceRow": 1374,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-200",
+      "moduleName": "我的项目",
+      "name": "项目对象查看器",
+      "description": "支持项目属性的查看，包括主属性和类型扩展属性",
+      "statusCounts": {
+        "已实现": 24,
+        "部分实现": 2,
+        "未实现": 1
+      },
+      "sourceRow": 1377,
+      "childRowCount": 27,
+      "status": "混合"
+    },
+    {
+      "id": "L2-201",
+      "moduleName": "项目中心",
+      "name": "EPS设置",
+      "description": "支持在已选EPS节点下新建子节点，定义EPS子节点的名称、责任用户、浏览用户",
+      "statusCounts": {
+        "已实现": 6,
+        "未实现": 2
+      },
+      "sourceRow": 1404,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-202",
+      "moduleName": "项目中心",
+      "name": "项目中心",
+      "description": "列表展示EPS各级节点及节点下的项目，列头有EPS节点/项目名称、项目编号、项目进度状态、项目类型、项目经理、项目级别、项目状态、实际进度、计划偏差率、计划开始日期、计划结束日期、项目发布日期、实际开始日期、实际结束日期",
+      "statusCounts": {
+        "已实现": 6,
+        "部分实现": 1
+      },
+      "sourceRow": 1412,
+      "childRowCount": 7,
+      "status": "混合"
+    },
+    {
+      "id": "L2-203",
+      "moduleName": "项目模板",
+      "name": "项目文件",
+      "description": "支持自定义多层级的项目文件夹模板",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1419,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-204",
+      "moduleName": "项目模板",
+      "name": "项目模板分类",
+      "description": "自动获取在业务建模-业务类型配置的项目类型",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1420,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-205",
+      "moduleName": "项目模板",
+      "name": "项目模板创建",
+      "description": "在项目类型下，支持新建项目模板，内置属性有名称、详细描述、项目级别、文件夹模板、责任部门",
+      "statusCounts": {
+        "部分实现": 1,
+        "已实现": 1
+      },
+      "sourceRow": 1421,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-206",
+      "moduleName": "项目模板",
+      "name": "项目模板维护",
+      "description": "支持项目计划模板属性的编辑，以及项目计划模板的启用、停用、删除",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1423,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-207",
+      "moduleName": "项目模板",
+      "name": "项目计划模板编制",
+      "description": "在项目计划模板中，点击图标进入项目计划模板对象查看器后，在计划页签中，点击编辑模板计划菜单，可进入到项目计划模板wbs编辑器中",
+      "statusCounts": {
+        "已实现": 15
+      },
+      "sourceRow": 1424,
+      "childRowCount": 15,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-208",
+      "moduleName": "项目模板",
+      "name": "项目模板对象查看器",
+      "description": "支持项目模板属性的查看",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 1439,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-209",
+      "moduleName": "项目模板",
+      "name": "项目模板另存为",
+      "description": "支持基于已有的项目模板快速另存出来一个新的项目模板，可以选择复用已有模板中的哪些信息",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1445,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-210",
+      "moduleName": "项目计划管理",
+      "name": "项目计划维护",
+      "description": "在我的项目列表中，选择一个项目，点击编辑计划菜单，进入项目计划编辑界面（wbs编辑器）",
+      "statusCounts": {
+        "已实现": 18,
+        "未实现": 1
+      },
+      "sourceRow": 1446,
+      "childRowCount": 19,
+      "status": "混合"
+    },
+    {
+      "id": "L2-211",
+      "moduleName": "项目计划管理",
+      "name": "项目计划生命周期管理",
+      "description": "在流程模板设计器中（系统中内置的，不能更改），支持项目计划生命周期流程模板的设计",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1465,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-212",
+      "moduleName": "项目计划管理",
+      "name": "项目计划变更",
+      "description": "对于发布的项目计划，支持微调项目计划，不能修改里程碑任务信息",
+      "statusCounts": {
+        "已实现": 3,
+        "不涉及": 1
+      },
+      "sourceRow": 1467,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-213",
+      "moduleName": "项目资源管理",
+      "name": "项目资源管理",
+      "description": "支持维护结构树状的项目资源类型",
+      "statusCounts": {
+        "已实现": 2,
+        "部分实现": 1
+      },
+      "sourceRow": 1471,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-214",
+      "moduleName": "项目资源管理",
+      "name": "项目模块中的资源管理",
+      "description": "支持本项目中人力资源、设备资源、材料资源的展示。\n支持从项目资源中添加设备资源和材料资源，自动获取项目团队中的人力资源。",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1474,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-215",
+      "moduleName": "项目资源管理",
+      "name": "资源负荷统计",
+      "description": "支持按照资源类型、部门、资源、任务类型、项目的角度，统计一段时间段内的人力资源、设备资源、材料资源的负荷，默认展示人力资源负荷；支持计划负荷、实际负荷、释放负荷的统计，并且以不同颜色的柱状图展示。点击柱状图直接查看负荷所属的任务/项目等。",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1476,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-216",
+      "moduleName": "项目资源管理",
+      "name": "项目资源对象查看器",
+      "description": "支持人力资源属性的查看；\n支持人力资源负荷图的查看，统计某一人力资源在一段时间的负荷\n支持所在项目的查看，展示参与的所有项目，包含已完成的项目\n支持操作日志的查看\n支持对象权限的查看",
+      "statusCounts": {
+        "未实现": 3
+      },
+      "sourceRow": 1478,
+      "childRowCount": 3,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-217",
+      "moduleName": "项目风险管理",
+      "name": "我的风险",
+      "description": "提供我新建风险的管理功能，支持新建、导入风险和调用风险库等多种方式创建风险，对新建风险查看、编辑、删除、复制粘贴（使用项目风险）、提交、关注操作；",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 1481,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-218",
+      "moduleName": "项目风险管理",
+      "name": "风险统计",
+      "description": "提供对于风险的多项目、多属性条件的查询和看板功能，看板包含多个部件/卡片，分别展示各生命周期状态的风险数量（以柱状图形式展示）、各风险类别的风险数量（以饼状图形式展示）、各项目的各生命周期状态的风险数量（以列表形式展示）、各性质风险的各水平规则（以矩阵形式展示）。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1486,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-219",
+      "moduleName": "项目风险管理",
+      "name": "风险库",
+      "description": "按业务需求提供风险模板的预制分类功能。",
+      "statusCounts": {
+        "不涉及": 2,
+        "已实现": 1
+      },
+      "sourceRow": 1487,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-220",
+      "moduleName": "项目风险管理",
+      "name": "风险评估维护",
+      "description": "提供对评估标准的标题的管理功能，支持对评估标准的标题新建、编辑、删除操作。",
+      "statusCounts": {
+        "不涉及": 3
+      },
+      "sourceRow": 1490,
+      "childRowCount": 3,
+      "status": "不涉及"
+    },
+    {
+      "id": "L2-221",
+      "moduleName": "项目问题管理",
+      "name": "项目问题管理",
+      "description": "项目问题相关能力参见【序号80】-【问题管理】",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1493,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-222",
+      "moduleName": "项目会议",
+      "name": "项目会议",
+      "description": "增加了项目会议对象，支持创建项目会议。进入【项目管理】-【项目会议】模块，可新建、复制项目会议，展示所有的项目会议列表，默认项目会议属性有会议主题、会议编号、会议地点、相关项目、会议方式、会议时间、参会人员、会议议程。也可自定义项目会议属性。",
+      "statusCounts": {
+        "未规划": 4
+      },
+      "sourceRow": 1494,
+      "childRowCount": 4,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-223",
+      "moduleName": "项目会议",
+      "name": "项目会议对象查看器",
+      "description": "展示项目会议的属性信息",
+      "statusCounts": {
+        "未规划": 9
+      },
+      "sourceRow": 1498,
+      "childRowCount": 9,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-224",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算模板",
+      "description": "预算模板：支持创建、编辑、删除预算模板，项目预算编制时调用预算模板；",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1507,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-225",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算科目",
+      "description": "预算科目：支持预设预算科目，新建，删除，编辑等功能，编制预算时调用预算科目；",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1508,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-226",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算编制",
+      "description": "预算制定-新建、编辑、删除预算",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1509,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-227",
+      "moduleName": "项目预算与成本管理",
+      "name": "编辑预算",
+      "description": "编辑预算明细-添加科目、从模板添加科目、移除科目、添加时段、删除时段、编辑金额、保存、取消、进入编辑、退出编辑",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1510,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-228",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算发布",
+      "description": "发布预算：对预算进行发布冻结，预算发布后，可以进行实际成本录入，不允许执行预算编辑修改，如果需要修改，则需要启动预算变更。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1511,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-229",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算关闭",
+      "description": "关闭预算：对预算进行关闭，预算关闭后，不允许执行实际成本录入和预算变更等操作。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1512,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-230",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算变更",
+      "description": "预算变更-启动预算变更、编辑变更明细、撤销变更、发布变更、关闭预算",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1513,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-231",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算查看",
+      "description": "预算对象查看器-查看预算详情、查看预算明细、查看预算历史、查看预算变更、查看预算流程、查看预算日志",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1514,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-232",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算执行",
+      "description": "预算执行-查看预算执行明细、更新预算执行明细、导出预算执行明细、保存预算执行基线、设置基准预算、设置实际成本范围规则、",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1515,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-233",
+      "moduleName": "项目预算与成本管理",
+      "name": "实际成本",
+      "description": "实际成本：新建、编辑、删除、导入、导出、提交、批准、退回、可筛选查询、关键字搜索、查看审批记录",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1516,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-234",
+      "moduleName": "项目预算与成本管理",
+      "name": "预算基线",
+      "description": "预算基线-查看、编辑、删除、对比、导出基线",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1517,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-235",
+      "moduleName": "项目预算与成本管理",
+      "name": "业务规则",
+      "description": "可设定是否允许周期与项目周期偏离，超支是否允许提报实际成本；预算变更是否需要申请；货币小数位数；货币种类；成本/预算达到比例推送预警；发布/关闭预算是否需要审批，是否判断成本/项目状态；预算模式设置；阶段来源方式；科目层级最大值；",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1518,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-236",
+      "moduleName": "任务模板管理",
+      "name": "项目任务模板管理",
+      "description": "支持新建、编辑、删除模板分类",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1519,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-237",
+      "moduleName": "任务模板管理",
+      "name": "其他类型任务模板管理",
+      "description": "支持对临时任务、问题任务两种类型任务的模板管理",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1521,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-238",
+      "moduleName": "任务模板管理",
+      "name": "任务模板对象查看器",
+      "description": "展示任务模板类型、名称、关注人、执行人、详细描述、计划工期工时、优先级等",
+      "statusCounts": {
+        "已实现": 5,
+        "部分实现": 3
+      },
+      "sourceRow": 1524,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-239",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "任务对象模型管理",
+      "description": "在业务建模中，支持任务类型的扩展，系统内置的任务类型有项目任务、临时任务、工装申请任务、变更任务、问题任务",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1532,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-240",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "待办任务",
+      "description": "1、定义是否使用任务模板、任务名称、编号、执行人、关注人、参与人、优先级、计划开始日期、计划完成日期、计划工时、详细描述等\n2、新建后的任务状态为新建",
+      "statusCounts": {
+        "已实现": 16
+      },
+      "sourceRow": 1534,
+      "childRowCount": 16,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-241",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "待审核任务",
+      "description": "对待审核任务执行通过处理",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1550,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-242",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "下发的任务",
+      "description": "1、定义是否使用任务模板、任务名称、编号、执行人、关注人、参与人、优先级、计划开始日期、计划完成日期、计划工时、详细描述等\n2、新建后的任务状态为新建",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1552,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-243",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "管理的任务",
+      "description": "支持对状态为执行中的任务转交给其他执行人，对执行人浏览、编辑、修订授权。\n转交后的任务状态为执行中，从我接收的任务列表中移除，在新执行人的我接收的任务列表中添加",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 1555,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-244",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "我关注的任务",
+      "description": "支持对任务相关执行人、审核人、关主人发送任务提醒",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1556,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-245",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "已结束的任务",
+      "description": "支持对已结束任务筛选、查看",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1557,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-246",
+      "moduleName": "任务管理（研发设计、研发工艺）",
+      "name": "任务对象查看器",
+      "description": "展示任务类型、名称、关注人、执行人、参与人、详细描述、计划开始/完成日期、实际开始/完成日期、计划工期工时、生命周期状态、计划进度、实际进度、计划偏差率、版本、是否有交付物等",
+      "statusCounts": {
+        "已实现": 13,
+        "部分实现": 1
+      },
+      "sourceRow": 1558,
+      "childRowCount": 14,
+      "status": "混合"
+    },
+    {
+      "id": "L2-247",
+      "moduleName": "产品工作区",
+      "name": "产品工作区",
+      "description": "产品库经理进入产品库列表创建产品库，填写产品库基本信息后完成创建",
+      "statusCounts": {
+        "已实现": 18,
+        "未规划": 1,
+        "部分实现": 1
+      },
+      "sourceRow": 1572,
+      "childRowCount": 20,
+      "status": "混合"
+    },
+    {
+      "id": "L2-248",
+      "moduleName": "知识库",
+      "name": "知识库",
+      "description": "功能同产品库，用于存储公司级公共研发数据。存储库经理进入存储库列表创建存储库，填写存储库基本信息后完成创建",
+      "statusCounts": {
+        "已实现": 19,
+        "未实现": 1
+      },
+      "sourceRow": 1592,
+      "childRowCount": 20,
+      "status": "混合"
+    },
+    {
+      "id": "L2-249",
+      "moduleName": "需求管理",
+      "name": "原始需求",
+      "description": "我创建的原始需求列表：\n1、选中“我创建的原始需求”的“新建”节点右边表格查询系统内所有创建者是当前登录用户；状态是新建的原始需求对象按行展示。\n2、选中“已提交”节点则筛选当前用户创建的原始需求且需求状态为“已提交”的原始需求数据展示展示。\n3、选中“已受理”节点则筛选当前用户创建的原始需求且需求状态为“已受理”的原始需求数据展示展示。\n4、选中“已拒绝”节点则筛选当前用户创建的原始需求且需求状态为“已拒绝”的原始需求数据展示展示。",
+      "statusCounts": {
+        "已实现": 14,
+        "未实现": 1
+      },
+      "sourceRow": 1612,
+      "childRowCount": 15,
+      "status": "混合"
+    },
+    {
+      "id": "L2-250",
+      "moduleName": "需求管理",
+      "name": "产品需求",
+      "description": "我的产品需求树分为“我创建的产品需求”，然后流程状态细分“新建”、“流程中”“已发布”\n1) 新建：查询系统内所有创建人是当前登录用户且需求流程状态为“新建”的产品需求。\n2) 流程中，查询系统内所有创建人是当前登录用户且需求流程状态为“流程中”的产品需求。\n3) 已发布，查询系统内所有创建人是当前登录用户且需求流程状态为“已发布”的产品需求。",
+      "statusCounts": {
+        "已实现": 15,
+        "未实现": 4
+      },
+      "sourceRow": 1627,
+      "childRowCount": 19,
+      "status": "混合"
+    },
+    {
+      "id": "L2-251",
+      "moduleName": "结构化需求",
+      "name": "原始需求",
+      "description": "原始需求列表：全部、我创建的、我负责的",
+      "statusCounts": {
+        "未实现": 22
+      },
+      "sourceRow": 1646,
+      "childRowCount": 22,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-252",
+      "moduleName": "结构化需求",
+      "name": "产品需求",
+      "description": "需求分组新建、编辑、删除",
+      "statusCounts": {
+        "已实现": 27,
+        "未实现": 17
+      },
+      "sourceRow": 1668,
+      "childRowCount": 44,
+      "status": "混合"
+    },
+    {
+      "id": "L2-253",
+      "moduleName": "结构化需求",
+      "name": "关联对象",
+      "description": "关联需求页签",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1712,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-254",
+      "moduleName": "结构化需求",
+      "name": "描述组件",
+      "description": "选择需求或注释中的所有文本。",
+      "statusCounts": {
+        "已实现": 28,
+        "未实现": 3
+      },
+      "sourceRow": 1713,
+      "childRowCount": 31,
+      "status": "混合"
+    },
+    {
+      "id": "L2-255",
+      "moduleName": "结构化需求",
+      "name": "需求配置",
+      "description": "需求子模型扩展",
+      "statusCounts": {
+        "已实现": 3,
+        "未实现": 5
+      },
+      "sourceRow": 1744,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-256",
+      "moduleName": "图文档模板",
+      "name": "图文档模板",
+      "description": "支持图文档模板的分类定义。根据图文档模板可快速创建图文档。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1752,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-257",
+      "moduleName": "图文档管理",
+      "name": "图文档上传",
+      "description": "在类型管理模块中，支持按照图文档后缀名设置能够上传到系统中的图文档类型，同时能够设置图文档的浏览器（autovue、轻量化浏览器）、图文档对象类型（普通文档/office文件、二维图纸、三维图纸）、图文档类型图标、下载关联文件",
+      "statusCounts": {
+        "已实现": 5,
+        "空": 2,
+        "未实现": 1
+      },
+      "sourceRow": 1753,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-258",
+      "moduleName": "图文档管理",
+      "name": "图文档下载",
+      "description": "1、在工作空间中，支持系统中已有图文档的源文件下载\n2、在工作空间中，支持批量下载，可基于文件夹批量下载，也可基于零组件BOM批量下载。",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1761,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-259",
+      "moduleName": "图文档管理",
+      "name": "图文档编辑",
+      "description": "检出图文档并将主文件下载至本机，用对应的编辑软件打开。",
+      "statusCounts": {
+        "空": 5
+      },
+      "sourceRow": 1763,
+      "childRowCount": 5,
+      "status": "未知"
+    },
+    {
+      "id": "L2-260",
+      "moduleName": "图文档管理",
+      "name": "图文档版本版次控制",
+      "description": "提供图文档的检出检入机制，支持自动和手动两种模式，确保同一时间只有一人能修改数据，保证图文档数据的一致性；支持检出检入自动保存新版次，支持历史版次保留数量的设置。",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1768,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-261",
+      "moduleName": "图文档管理",
+      "name": "图文档轻量化转换",
+      "description": "在XML中，可配置图文档轻量化的时机，可配置项有上传时轻量化、浏览时轻量化。对于一种后缀的文件，两个配置项只能选择一个，常见格式默认是浏览时轻量化，某些格式文件由于特殊要求默认是上传时轻量化。",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 1771,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-262",
+      "moduleName": "图文档管理",
+      "name": "图文档可视化",
+      "description": "支持对二维工程图、三维模型和Office文档的轻量化转换和在线可视化浏览。特别是三维装配图，能够根据该模型对应的零组件BOM结构浏览对应的三维装配体，保证浏览的图都是最新的。并支持零组件与装配体的交互（选择高亮）。（能够支持的CAD格式和版本详见CAD集成部分）",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 1775,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-263",
+      "moduleName": "图文档管理",
+      "name": "图文档审批",
+      "description": "支持在单个图文档、多个图文档批量发起流程",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 1780,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-264",
+      "moduleName": "图文档管理",
+      "name": "图文档与分类关联",
+      "description": "支持图文档归类到分类库中对应的分类下。从分类模块中可添加工作空间中的图文档到对应分类中。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1784,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-265",
+      "moduleName": "图文档管理",
+      "name": "图文档齐套性检查",
+      "description": "在产品工作区中，支持按照零组件的BOM检查是否有未关联图文档的零组件。",
+      "statusCounts": {
+        "已实现": 2,
+        "未规划": 2
+      },
+      "sourceRow": 1785,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-266",
+      "moduleName": "图文档管理",
+      "name": "图文档关联对象",
+      "description": "在文件夹下、零组件下、任务下、项目下，都可上传图文档。\n在上传图文档形成图文档对象时，也可关联上传附件，即上传的图文档为主对象，上传的附件为关联附件\n可和图文档关联的对象有零组件、任务、项目。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1789,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-267",
+      "moduleName": "图文档管理",
+      "name": "在线文档管理",
+      "description": "目前已支持onlyoffice在线文档管理，支持单机模式和协同模式",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1790,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-268",
+      "moduleName": "图文档管理",
+      "name": "图文档对象查看器",
+      "description": "支持查看图文档版本对象的基本属性、主文件属性、表单属性。",
+      "statusCounts": {
+        "已实现": 13,
+        "空": 3
+      },
+      "sourceRow": 1791,
+      "childRowCount": 16,
+      "status": "已实现+未知"
+    },
+    {
+      "id": "L2-269",
+      "moduleName": "图文档管理",
+      "name": "文件服务部署及相关功能",
+      "description": "1、支持多文档柜部署，可按照一定规则将图文档存储到不同的文档柜中。\n2、支持文档柜的扩展",
+      "statusCounts": {
+        "已实现": 4
+      },
+      "sourceRow": 1807,
+      "childRowCount": 4,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-270",
+      "moduleName": "物料管理",
+      "name": "零组件管理",
+      "description": "在系统中，支持用户通过多种方式快速创建新的零组件，如新建零组件、新建多个零组件、另存为已有零组件",
+      "statusCounts": {
+        "已实现": 20,
+        "未实现": 3,
+        "空": 1
+      },
+      "sourceRow": 1811,
+      "childRowCount": 24,
+      "status": "混合"
+    },
+    {
+      "id": "L2-271",
+      "moduleName": "物料管理",
+      "name": "零组件对象查看器",
+      "description": "支持查看零组件版本对象的基本属性、扩展属性、分类属性",
+      "statusCounts": {
+        "已实现": 26,
+        "未规划": 1
+      },
+      "sourceRow": 1835,
+      "childRowCount": 27,
+      "status": "混合"
+    },
+    {
+      "id": "L2-272",
+      "moduleName": "BOM管理",
+      "name": "视图管理",
+      "description": "支持视图的扩展，能够根据企业所需要的视图类型自定义视图类型。系统默认的视图类型有设计视图（design）、工艺视图（process）、工艺视图1（process1）、工艺视图2（process2）、工艺视图3（process3）",
+      "statusCounts": {
+        "已实现": 4,
+        "未实现": 1,
+        "空": 1
+      },
+      "sourceRow": 1862,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-273",
+      "moduleName": "BOM管理",
+      "name": "BOM管理-编辑模式",
+      "description": "能够自定义BOM结构属性，系统默认的结构属性有数量、位置（顺序号）。可扩展电子行业中的电子元器件位置号，管理元器件的位置",
+      "statusCounts": {
+        "已实现": 18,
+        "未实现": 2
+      },
+      "sourceRow": 1868,
+      "childRowCount": 20,
+      "status": "混合"
+    },
+    {
+      "id": "L2-274",
+      "moduleName": "BOM管理",
+      "name": "BOM管理-浏览模式",
+      "description": "进入BOM管理模块时，默认进入到浏览模式。浏览模式下只支持BOM数据的查看，不支持BOM的编辑。",
+      "statusCounts": {
+        "已实现": 4,
+        "未实现": 4
+      },
+      "sourceRow": 1888,
+      "childRowCount": 8,
+      "status": "混合"
+    },
+    {
+      "id": "L2-275",
+      "moduleName": "BOM管理",
+      "name": "基线对象查看器",
+      "description": "提供BOM统计汇总规则配置功能，在平台导入导出配置中，可按照企业实际需要配置BOM统计汇总规则。",
+      "statusCounts": {
+        "已实现": 3,
+        "部分实现": 1
+      },
+      "sourceRow": 1896,
+      "childRowCount": 4,
+      "status": "混合"
+    },
+    {
+      "id": "L2-276",
+      "moduleName": "电子元器件管理",
+      "name": "电子元器件管理",
+      "description": "支持电子元器件的管理，可以关联零组件。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1900,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-277",
+      "moduleName": "软件管理",
+      "name": "软件管理",
+      "description": "支持在零组件下上传、下载软件程序包（图文档对象）。在软件程序包中包含软件版本号，不同的软件版本号需要上传不同的软件程序包。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1901,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-278",
+      "moduleName": "机电软协同",
+      "name": "机械设计",
+      "description": "通过CAD软件开展零部件图纸设计工作。通过AutoCAD进行标题栏以及明细表数据的编制。\n对于新建的零部件可以通过编码器调用其编码，然后进行属性的维护。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1902,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-279",
+      "moduleName": "机电软协同",
+      "name": "电气设计",
+      "description": "通过EPLAN进行电气图的设计，设计完成后，可以将设计结果检入至PLM中",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1903,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-280",
+      "moduleName": "机电软协同",
+      "name": "软件设计",
+      "description": "软件的管理形式目前以打包程序软件包的形式进行管理，故以软件零组件+软件压缩包图文档关联来管理软件部分。\n手动创建软件零件，手动创建软件文件，并手动建立关联关系。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1904,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-281",
+      "moduleName": "机电软协同",
+      "name": "手工搭建BOM及图纸",
+      "description": "手工搭建BOM，进入设计任务，选择输入物进入对象查看器，点击结构页签，进行BOM结构设计环节。支持通过新建、添加、分类库添加、复制、粘贴等方式方便地搭建BOM结构树，支持快速编制BOM结构属性和BOM上零部件属性",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1905,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-282",
+      "moduleName": "基线管理",
+      "name": "产品设计数据基线",
+      "description": "对于设计视图中，基线包含的数据有产品、零部件、设计文档-规格文档，设计文档-参考文档",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1906,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-283",
+      "moduleName": "基线管理",
+      "name": "基线BOM管理",
+      "description": "在零组件对象查看器-基线管理页签中，点击基线名称进入基线BOM管理浏览器中",
+      "statusCounts": {
+        "已实现": 15
+      },
+      "sourceRow": 1907,
+      "childRowCount": 15,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-284",
+      "moduleName": "BOM有效性管理",
+      "name": "最新",
+      "description": "按照零组件的最新版本，展示BOM下的所有零部件",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1922,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-285",
+      "moduleName": "BOM有效性管理",
+      "name": "最新发布",
+      "description": "按照零组件的最新发布版本，展示BOM下的所有零部件。没有展示相应的发布版本时，不展示该零组件。如果顶级没有发布，则展示顶级零组件的编号/名称，版本展示问号。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1923,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-286",
+      "moduleName": "BOM有效性管理",
+      "name": "版本有效性规则-时间有效性",
+      "description": "可适用的场景：历史某一时刻的有效BOM。\n规则逻辑：\n①先给零组件的版本设定有效时间。\n②在BOM中展示BOM时，可查看某一时刻的有效版本零组件。",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 1924,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-287",
+      "moduleName": "BOM有效性管理",
+      "name": "版本有效性规则-单元号有效性",
+      "description": "可适用的场景有：架次、批次等\n规则逻辑：\n①先给产品设定有效的单元号范围。\n②然后再给零组件的版本设定有效的单元号。\n③在BOM中展示BOM时，可查看某一单元号展示的有效版本零组件。",
+      "statusCounts": {
+        "未实现": 7
+      },
+      "sourceRow": 1930,
+      "childRowCount": 7,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-288",
+      "moduleName": "产品成本管理",
+      "name": "产品成本管理",
+      "description": "支持对产品使用的物料成本进行统计，包括自制件预估成本和采购件采购成本。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1937,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-289",
+      "moduleName": "产品型谱管理",
+      "name": "型谱配置",
+      "description": "展示型谱模型关系和型谱模型配置",
+      "statusCounts": {
+        "已实现": 9
+      },
+      "sourceRow": 1938,
+      "childRowCount": 9,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-290",
+      "moduleName": "产品型谱管理",
+      "name": "型谱管理",
+      "description": "在产品型谱管理模块通过树列表的方式管理产品型谱",
+      "statusCounts": {
+        "已实现": 24,
+        "未实现": 2
+      },
+      "sourceRow": 1947,
+      "childRowCount": 26,
+      "status": "混合"
+    },
+    {
+      "id": "L2-291",
+      "moduleName": "产品型谱管理",
+      "name": "型谱查询配置",
+      "description": "在业务定制中，选择型谱模型根节点，维护对应的型谱查询结构、查询条件和列表显示列",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1973,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-292",
+      "moduleName": "产品型谱管理",
+      "name": "型谱查询",
+      "description": "1. 默认加载配置的一级目录，并展示所有的产品数据， \n2.基于配置查询结构进行型谱目录树的选择，数据跟随动态加载\n3.基于产品属性筛选产品数据",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1974,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-293",
+      "moduleName": "配置变量定义",
+      "name": "配置变量管理",
+      "description": "支持定义配置变量，可新建变量、编辑变量、删除变量、复制变量、粘贴变量。支持定义字符串、数值、逻辑类型的变量",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1977,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-294",
+      "moduleName": "配置变量定义",
+      "name": "配置面板-选配规则维护",
+      "description": "在BOM管理模块-配置面板中，支持从配置变量模块中添加已有配置变量，并与平台产品（超级BOM的顶级节点）关联。",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1979,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-295",
+      "moduleName": "产品配置管理",
+      "name": "产品选配",
+      "description": "1、在零组件对象查看器-产品选配页签中，支持产品选配，可新建、编辑、删除配置单\n2、在选配界面中，自动获取关联的配置变量，并展示默认的变量值。支持选择/更换变量的变量值。\n3、在选配界面中，根据预设的约束类型规则自动判断选择的变量值是否合法，并给出相应处理与提醒。\n4、在选配界面中，支持提前预览选配后的BOM。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1982,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-296",
+      "moduleName": "产品配置管理",
+      "name": "配置单管理",
+      "description": "在产品选配界面中，支持定义配置单的编码、名城管、视图、描述等信息。保存后自动挂接在零组件对象查看器-产品选配界面中。",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1983,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-297",
+      "moduleName": "产品配置管理",
+      "name": "配置零组件管理",
+      "description": "在零组件对象查看器-产品选配中，选中配置单可直接创建产品配置零组件，并与配置单对象关联",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 1985,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-298",
+      "moduleName": "分类设计",
+      "name": "特性字典维护",
+      "description": "支持所有特性统一管理，支持新建特性、编辑特性、删除特性操作。支持字符串、逻辑型、整型、日期等特性类型，支持默认值、最大值、最小值、单位、是否必填等的维护。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 1987,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-299",
+      "moduleName": "分类设计",
+      "name": "分类树维护",
+      "description": "1、支持分类的分组，可新建分组、编辑分组、删除分组、复制分组、剪切分组、粘贴分组等；\n2、支持的下挂对象有分组、抽象类、存储类，不支持分类实例（零组件、图文档等）的存放和展示\n3、支持分组的对象授权；\n4、支持分组的部门授权（集团化）",
+      "statusCounts": {
+        "部分实现": 3,
+        "未实现": 1,
+        "已实现": 1
+      },
+      "sourceRow": 1988,
+      "childRowCount": 5,
+      "status": "混合"
+    },
+    {
+      "id": "L2-300",
+      "moduleName": "分类设计",
+      "name": "分类与编码关联维护",
+      "description": "在维护存储类时，可维护对象类别（归类到此分类下的对象，选择零组件）、对象类型（根据对象类别自动生成，零组件，可多选）、关联编码（关联编码码段值，一个码段值只能关联一个分类），可将零组件和选择的编码关联。在新建零组件时根据编码（新建零组件的基本属性页）自动拆分编码码段后自动匹配分类（新建零组件的分类页）",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1993,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-301",
+      "moduleName": "分类设计",
+      "name": "分类特性维护",
+      "description": "1、支持为抽象类、存储类从特性字典中添加特性、移除特性、新建特性（新建的特性自动存储到特性字典中）\n2、在分类树中，下层分类自动继承上层分类的特性，支持多层继承",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 1996,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-302",
+      "moduleName": "分类设计",
+      "name": "分类视图管理",
+      "description": "1、支持新建视图、编辑视图、删除视图、复制视图、剪切视图、粘贴视图\n2、支持为不同的视图添加不同的特性\n3、支持视图的对象授权，控制不同人员看到不同的分类特性列。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 1999,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-303",
+      "moduleName": "分类设计",
+      "name": "分类特性权限",
+      "description": "基于分类节点，配置节点内关联的分类属性的隐藏、只读、编辑权限",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2000,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-304",
+      "moduleName": "分类应用",
+      "name": "分类结构树展示",
+      "description": "1、自动展示分类管理模块中设置的分类结构树。\n2、可实时获取分类管理中的分类树。",
+      "statusCounts": {
+        "已实现": 1,
+        "未实现": 1
+      },
+      "sourceRow": 2001,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-305",
+      "moduleName": "分类应用",
+      "name": "分类实例维护",
+      "description": "提供分类实例的管理功能，支持添加对象、编辑对象、移除对象、复制对象、粘贴对象、浏览图纸操作\n支持一个数据对象归类到不同的分类下，归类的数据是主对象/版本对象（根据首选项配置归类对象显示）",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 2003,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-306",
+      "moduleName": "分类应用",
+      "name": "分类特性展示",
+      "description": "根据分类管理中配置的属性权限，加载当前用户有权限的特性，并根据只读、编辑权限加载属性的可编辑状态",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2006,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-307",
+      "moduleName": "分类应用",
+      "name": "分类实例查询",
+      "description": "在分类实例库中，在列表右上方的查询框中输入对象的编码、名称能够查询分类实例列表中的实例数据（精确查询）",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 2007,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-308",
+      "moduleName": "分类应用",
+      "name": "归类",
+      "description": "在工作空间中，可将零组件、图文档归类到分类中",
+      "statusCounts": {
+        "已实现": 1,
+        "未实现": 1
+      },
+      "sourceRow": 2009,
+      "childRowCount": 2,
+      "status": "混合"
+    },
+    {
+      "id": "L2-309",
+      "moduleName": "分类应用",
+      "name": "分类数据统计",
+      "description": "按存储类统计分类实例的数量",
+      "statusCounts": {
+        "已实现": 5
+      },
+      "sourceRow": 2011,
+      "childRowCount": 5,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-310",
+      "moduleName": "问题管理",
+      "name": "我的问题管理",
+      "description": "提供我新建问题的管理功能，支持新建问题，对新建问题查看、编辑、删除、复制粘贴、提交、关注操作；",
+      "statusCounts": {
+        "部分实现": 2,
+        "已实现": 4
+      },
+      "sourceRow": 2016,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-311",
+      "moduleName": "问题管理",
+      "name": "问题统计",
+      "description": "提供对于问题的多项目、多属性条件的查询和看板功能，看板包含多个部件/卡片，分别展示各生命周期状态的问题数量（以柱状图形式展示）、各问题类别的问题数量（以饼状图形式展示）、各项目的各生命周期状态的问题数量（以列表形式展示）、各进度状态的问题数量（以饼状图形式展示）。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 2022,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-312",
+      "moduleName": "问题管理",
+      "name": "问题库管理",
+      "description": "按业务需求提供问题模板的预制分类功能。",
+      "statusCounts": {
+        "未实现": 2,
+        "已实现": 1
+      },
+      "sourceRow": 2023,
+      "childRowCount": 3,
+      "status": "混合"
+    },
+    {
+      "id": "L2-313",
+      "moduleName": "变更管理",
+      "name": "变更申请",
+      "description": "提供变更申请的管理功能，支持变更申请的新建、编辑、删除、复制、权限授权、发起流程、生成表单、收藏操作。",
+      "statusCounts": {
+        "已实现": 17
+      },
+      "sourceRow": 2026,
+      "childRowCount": 17,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-314",
+      "moduleName": "变更管理",
+      "name": "变更通知",
+      "description": "提供问题通知的管理功能，支持对问题通知新建、编辑、删除、复制、对象授权、发起流程、任务分配完整性检查、生成表单、收藏操作。",
+      "statusCounts": {
+        "已实现": 19
+      },
+      "sourceRow": 2043,
+      "childRowCount": 19,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-315",
+      "moduleName": "变更管理",
+      "name": "变更监控",
+      "description": "支持问题报告、变更申请、变更通知的查询统计功能，支持按照产品、工程师、问题报告/变更申请/变更通知的生命周期、创建时间范围，查询统计问题报告/变更申请/变更通知的数量（以柱状图和列表形式展示）。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2062,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-316",
+      "moduleName": "模板管理",
+      "name": "模板管理",
+      "description": "新建模板对象",
+      "statusCounts": {
+        "已实现": 43,
+        "未实现": 7
+      },
+      "sourceRow": 2063,
+      "childRowCount": 50,
+      "status": "混合"
+    },
+    {
+      "id": "L2-317",
+      "moduleName": "同步工程过程及数据管理",
+      "name": "同步工程过程及数据管理",
+      "description": "设计工艺审查过程的管理以及针对过程产生的对应审查数据及流程的闭环管理",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2113,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-318",
+      "moduleName": "工艺性审查规则管理及规则定义",
+      "name": "工艺性审查规则管理及规则定义",
+      "description": "能够定义和管理工艺审查规则并实现规则的应用分析",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2114,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-319",
+      "moduleName": "典型路线库管理",
+      "name": "典型路线库管理",
+      "description": "刷新典型路线库",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 2115,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-320",
+      "moduleName": "路线单元库",
+      "name": "路线单元库",
+      "description": "支持路线单元库数据导入，导入后默认是新建状态，A版本",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 2121,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-321",
+      "moduleName": "路线单元构成",
+      "name": "路线单元构成",
+      "description": "支持路线单元构成定义",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 2127,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-322",
+      "moduleName": "工艺路线管理",
+      "name": "工艺路线",
+      "description": "点击添加根节点，弹出零组件信息窗口，选择一个零组件，点击确定添加，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 16
+      },
+      "sourceRow": 2133,
+      "childRowCount": 16,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-323",
+      "moduleName": "工艺卡片模板定义",
+      "name": "工艺卡片模板定义",
+      "description": "提供可视化的工艺卡片模板定义工具，可自定义工艺卡片模板",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2149,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-324",
+      "moduleName": "典型卡片管理",
+      "name": "典型卡片管理",
+      "description": "支持典型工艺卡片的创建/维护，以便快速创建工艺卡片。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2150,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-325",
+      "moduleName": "工艺卡片编制与设计",
+      "name": "工艺卡片编制与设计",
+      "description": "提供所见即所得的工艺卡片编制工具，可在线编制工艺卡片，且可关联零组件、BOM、附图，包括自动继承零部件属性、调用工艺资源库、调用典型工艺、工序附图在线编制、装配点选、父子关联、质量策划（气泡图）、卡片打印的功能。\n支持结构化的工艺卡片数据存储，支持工艺卡片数据统计汇总及导出。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2151,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-326",
+      "moduleName": "工艺过程模型",
+      "name": "工艺过程模型",
+      "description": "选中工艺过程模型根节点，右键点击工艺流程图节点绑定工艺过程依据，弹出窗口，选择层级结构或属性配置\n流程图；点击确定进入对应的流程配置页面，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 13
+      },
+      "sourceRow": 2152,
+      "childRowCount": 13,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-327",
+      "moduleName": "材料定额模型",
+      "name": "材料定额模型",
+      "description": "右键点击新建，弹出新建窗口，填写名称、编码信息，点击确定进行创建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 7
+      },
+      "sourceRow": 2165,
+      "childRowCount": 7,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-328",
+      "moduleName": "工时定额模型",
+      "name": "工时定额模型",
+      "description": "右键点击新建，弹出新建窗口，填写名称、编码信息，点击确定进行创建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 7
+      },
+      "sourceRow": 2172,
+      "childRowCount": 7,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-329",
+      "moduleName": "质量策划模型",
+      "name": "质量策划模型",
+      "description": "右键点击新建，弹出新建窗口，填写名称、编码信息，点击确定进行创建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 7
+      },
+      "sourceRow": 2179,
+      "childRowCount": 7,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-330",
+      "moduleName": "工厂结构模型",
+      "name": "工厂结构模型",
+      "description": "右键点击新建，弹出新建窗口，填写名称、编码信息，点击确定进行创建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 8
+      },
+      "sourceRow": 2186,
+      "childRowCount": 8,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-331",
+      "moduleName": "变更通知/变更申请模型",
+      "name": "变更通知/变更申请模型",
+      "description": "右键点击新建，弹出新建窗口，填写名称、编码信息，点击确定进行创建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 9
+      },
+      "sourceRow": 2194,
+      "childRowCount": 9,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-332",
+      "moduleName": "典型工艺过程管理",
+      "name": "典型工艺过程管理",
+      "description": "支持新建特征属性（同系统工艺资源中的特征新建功能）",
+      "statusCounts": {
+        "已实现": 62
+      },
+      "sourceRow": 2203,
+      "childRowCount": 62,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-333",
+      "moduleName": "工艺过程管理",
+      "name": "工艺过程列表",
+      "description": "点击新增，在下拉选项中点击新建工艺过程，弹出新建页面，填写名称，选择编号、工艺过程模型、零组件等\n信息，点击确定创建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 64
+      },
+      "sourceRow": 2265,
+      "childRowCount": 64,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-334",
+      "moduleName": "知识工艺管理",
+      "name": "知识工艺管理",
+      "description": "知识工艺模型根节点右键新建，弹出新建知识工艺模型窗口，填写名称、编号、选择工艺过程模型，点击确定进\n行新建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 8
+      },
+      "sourceRow": 2329,
+      "childRowCount": 8,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-335",
+      "moduleName": "三维装配工艺工艺设计与集成管理",
+      "name": "三维装配工艺工艺设计与集成管理",
+      "description": "与三维装配工艺设计工具集成，实现双向的数据交互和管理，并能够实现典型工艺和工艺资源的调用。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 2337,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-336",
+      "moduleName": "三维机加工艺设计与集成管理",
+      "name": "三维机加工艺设计与集成管理",
+      "description": "与三维积极按工艺设计工具集成，实现双向的数据交互，并能够实现典型工艺和工艺资源的调用。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 2338,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-337",
+      "moduleName": "知识图谱集成",
+      "name": "知识图谱集成交互",
+      "description": "能够实现与知识管理系统的集成交互，工艺设计过程中可调用图谱",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 2339,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-338",
+      "moduleName": "工装管理",
+      "name": "工装管理",
+      "description": "点击新建按钮，弹出新建页面，填写名称，选择密级、编号、视图类型、位置、来源、基本单位、是否成品、\n通用化、描述、扩展属性等信息，点击确定完成新建，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 19
+      },
+      "sourceRow": 2340,
+      "childRowCount": 19,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-339",
+      "moduleName": "主材定额",
+      "name": "主材定额",
+      "description": "点击添加根节点，弹出零组件信息窗口，选择一个零组件，点击确定添加，点击取消关闭窗口",
+      "statusCounts": {
+        "已实现": 13
+      },
+      "sourceRow": 2359,
+      "childRowCount": 13,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-340",
+      "moduleName": "多维参数表管理",
+      "name": "多维参数表管理",
+      "description": "管理用户的多维参数表，产品默认最多支持6维参数表（可通过配置扩展）",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2372,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-341",
+      "moduleName": "公式管理",
+      "name": "公式管理",
+      "description": "支持公式管理分组管理",
+      "statusCounts": {
+        "已实现": 8
+      },
+      "sourceRow": 2373,
+      "childRowCount": 8,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-342",
+      "moduleName": "工艺资源",
+      "name": "工艺资源",
+      "description": "通过创建分组、分类，选择分类类型，进行管理",
+      "statusCounts": {
+        "已实现": 23
+      },
+      "sourceRow": 2381,
+      "childRowCount": 23,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-343",
+      "moduleName": "结构化质量体系文件模型定义",
+      "name": "结构化质量体系文件模型定义",
+      "description": "可以根据主机厂、工种搭建质量体系模型",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2404,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-344",
+      "moduleName": "质量体系知识库管理",
+      "name": "质量体系知识库管理",
+      "description": "维护各体系文件类型的知识库，比如过程流程图、过程FMEA、控制计划等",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2405,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-345",
+      "moduleName": "结构化质量体系文件编制",
+      "name": "结构化质量体系文件编制",
+      "description": "提供所见即所得的质量体系文件编制功能，可基于零部件、工艺过程在线编制质量体系文件。\n支持结构化的质量体系文件数据存储，支持质量体系文件数据统计汇总及导出。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2406,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-346",
+      "moduleName": "Sview轻量化（转换器、浏览器）",
+      "name": "Sview转换器",
+      "description": "通过sview转换器，PDM能够自动轻量化转换三维模型图，轻量化转换的内容主要有几何信息、BOM、属性、PMI等。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 2407,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-347",
+      "moduleName": "Sview轻量化（转换器、浏览器）",
+      "name": "Sview浏览器",
+      "description": "使用sview浏览器，能够直接浏览轻量化后的三维模型图，无需打开原始模型图。",
+      "statusCounts": {
+        "已实现": 2
+      },
+      "sourceRow": 2408,
+      "childRowCount": 2,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-348",
+      "moduleName": "二维CAD集成",
+      "name": "AutoCAD集成",
+      "description": "提供AutoCAD集成环境（空间），将AutoCAD连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "已实现": 13,
+        "未实现": 1
+      },
+      "sourceRow": 2410,
+      "childRowCount": 14,
+      "status": "混合"
+    },
+    {
+      "id": "L2-349",
+      "moduleName": "二维CAD集成",
+      "name": "中望二维CAD集成",
+      "description": "提供中望二维CAD集成环境（空间），将中望二维CAD连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "已实现": 11,
+        "未实现": 3
+      },
+      "sourceRow": 2424,
+      "childRowCount": 14,
+      "status": "混合"
+    },
+    {
+      "id": "L2-350",
+      "moduleName": "二维CAD集成",
+      "name": "PCCAD集成",
+      "description": "提供PCCAD集成环境（空间），将PCCAD连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 14
+      },
+      "sourceRow": 2438,
+      "childRowCount": 14,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-351",
+      "moduleName": "二维CAD集成",
+      "name": "CAXA（电子图板）集成",
+      "description": "提供CAXA（电子图板）集成环境（空间），将CAXA（电子图板）连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 14
+      },
+      "sourceRow": 2452,
+      "childRowCount": 14,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-352",
+      "moduleName": "二维CAD集成",
+      "name": "HcCAD集成",
+      "description": "提供HcCAD集成环境（空间），将HcCAD连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 14
+      },
+      "sourceRow": 2466,
+      "childRowCount": 14,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-353",
+      "moduleName": "二维CAD集成",
+      "name": "华天二维CAD集成",
+      "description": "提供华天二维CAD集成环境（空间），将华天二维CAD连接到PDM，与企业共享设计数据，并访问平台上的管理数据。（标准产品未实现）",
+      "statusCounts": {
+        "未实现": 14
+      },
+      "sourceRow": 2480,
+      "childRowCount": 14,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-354",
+      "moduleName": "三维CAD集成",
+      "name": "CrownCAD集成",
+      "description": "提供CrownCAD集成环境（空间），将CrownCAD连接到PDM，与企业共享设计数据，并访问PDM上的管理数据。",
+      "statusCounts": {
+        "未实现": 15
+      },
+      "sourceRow": 2494,
+      "childRowCount": 15,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-355",
+      "moduleName": "三维CAD集成",
+      "name": "SINOVATION（SV）集成",
+      "description": "提供SV集成环境（空间），将SV连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 15
+      },
+      "sourceRow": 2509,
+      "childRowCount": 15,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-356",
+      "moduleName": "三维CAD集成",
+      "name": "NX集成",
+      "description": "提供NX集成环境（空间），将NX连接到PDM，与企业共享设计数据，并访问PDM上的管理数据。",
+      "statusCounts": {
+        "已实现": 14,
+        "未实现": 1
+      },
+      "sourceRow": 2524,
+      "childRowCount": 15,
+      "status": "混合"
+    },
+    {
+      "id": "L2-357",
+      "moduleName": "三维CAD集成",
+      "name": "Catia集成",
+      "description": "提供Caita集成环境（空间），将Caita连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 15
+      },
+      "sourceRow": 2539,
+      "childRowCount": 15,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-358",
+      "moduleName": "三维CAD集成",
+      "name": "SolidWorks集成",
+      "description": "提供SolidWorks集成环境（空间），将SolidWorks连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "已实现": 14,
+        "未实现": 1
+      },
+      "sourceRow": 2554,
+      "childRowCount": 15,
+      "status": "混合"
+    },
+    {
+      "id": "L2-359",
+      "moduleName": "三维CAD集成",
+      "name": "ProE/Creo集成",
+      "description": "提供ProE/Creo集成环境（空间），将ProE/Creo连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "已实现": 13,
+        "未实现": 2
+      },
+      "sourceRow": 2569,
+      "childRowCount": 15,
+      "status": "混合"
+    },
+    {
+      "id": "L2-360",
+      "moduleName": "三维CAD集成",
+      "name": "SolidEdge集成",
+      "description": "提供SolidEdge集成环境（空间），将SolidEdge连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 15
+      },
+      "sourceRow": 2584,
+      "childRowCount": 15,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-361",
+      "moduleName": "三维CAD集成",
+      "name": "inventor集成",
+      "description": "提供inventor集成环境（空间），将inventor连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 15
+      },
+      "sourceRow": 2599,
+      "childRowCount": 15,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-362",
+      "moduleName": "三维CAD集成",
+      "name": "中望3D集成",
+      "description": "提供中望3D集成环境（空间），将中望3D连接到PDM，与企业共享设计数据，并访问平台上的管理数据。",
+      "statusCounts": {
+        "未实现": 15
+      },
+      "sourceRow": 2614,
+      "childRowCount": 15,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-363",
+      "moduleName": "ECAD集成",
+      "name": "Cadence",
+      "description": "支持提取原理图/layout图中的电子元器件数据，形成电子BOM结构。",
+      "statusCounts": {
+        "已实现": 6
+      },
+      "sourceRow": 2629,
+      "childRowCount": 6,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-364",
+      "moduleName": "ECAD集成",
+      "name": "AltiumDesigner",
+      "description": "支持提取原理图/layout图中的电子元器件数据，形成电子BOM结构。",
+      "statusCounts": {
+        "已实现": 3,
+        "未实现": 3
+      },
+      "sourceRow": 2635,
+      "childRowCount": 6,
+      "status": "混合"
+    },
+    {
+      "id": "L2-365",
+      "moduleName": "ECAD集成",
+      "name": "Mentor",
+      "description": "支持提取原理图/layout图中的电子元器件数据，形成电子BOM结构。",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2641,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-366",
+      "moduleName": "ECAD集成",
+      "name": "Protel",
+      "description": "支持提取原理图/layout图中的电子元器件数据，形成电子BOM结构。",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2647,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-367",
+      "moduleName": "ECAD集成",
+      "name": "EPALN",
+      "description": "支持提取电气原理图/接线图中的元器件数据，形成电气BOM结构。",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2653,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-368",
+      "moduleName": "与PDM集成",
+      "name": "与TC集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。（系统支持，未标准功能，二开配置即可）",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2659,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-369",
+      "moduleName": "与PDM集成",
+      "name": "与windchill集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。（系统支持，未标准功能，二开配置即可）",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2665,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-370",
+      "moduleName": "与PDM集成",
+      "name": "与ENOVIA集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。（系统支持，未标准功能，二开配置即可）",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2671,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-371",
+      "moduleName": "与ERP集成",
+      "name": "与SAP集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。",
+      "statusCounts": {
+        "未实现": 13
+      },
+      "sourceRow": 2677,
+      "childRowCount": 13,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-372",
+      "moduleName": "与ERP集成",
+      "name": "与用友集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。",
+      "statusCounts": {
+        "未实现": 13
+      },
+      "sourceRow": 2690,
+      "childRowCount": 13,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-373",
+      "moduleName": "与ERP集成",
+      "name": "与金蝶集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。",
+      "statusCounts": {
+        "未实现": 13
+      },
+      "sourceRow": 2703,
+      "childRowCount": 13,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-374",
+      "moduleName": "与ERP集成",
+      "name": "与CMMP集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。",
+      "statusCounts": {
+        "未实现": 13
+      },
+      "sourceRow": 2716,
+      "childRowCount": 13,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-375",
+      "moduleName": "与MES集成",
+      "name": "与MES集成",
+      "description": "支持中间库的集成方式，目前只支持一个中间数据库的配置，不支持多个。",
+      "statusCounts": {
+        "未实现": 9
+      },
+      "sourceRow": 2729,
+      "childRowCount": 9,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-376",
+      "moduleName": "OA集成",
+      "name": "钉钉",
+      "description": "钉钉标准化内嵌集成，实现组织机构同步，消息推送、跳转3DP审批、同步审批",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2738,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-377",
+      "moduleName": "OA集成",
+      "name": "飞书",
+      "description": "飞书标准化内嵌集成，实现组织机构同步，消息推送、跳转3DP审批、同步审批",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2739,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-378",
+      "moduleName": "OA集成",
+      "name": "企微",
+      "description": "企微标准化内嵌集成，实现组织机构同步，消息推送、跳转3DP审批、同步审批",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 2740,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-379",
+      "moduleName": "OA集成",
+      "name": "泛微",
+      "description": "泛微标准化内嵌集成，实现组织机构同步，消息推送、跳转3DP审批、同步审批",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2741,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-380",
+      "moduleName": "OA集成",
+      "name": "致远",
+      "description": "钉钉标准化内嵌集成，实现组织机构同步，消息推送、跳转3DP审批、同步审批",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2742,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-381",
+      "moduleName": "PLM移动端",
+      "name": "图文档浏览",
+      "description": "支持移动端查看二维图、三维模型、工艺文件以及零部件信息、BOM结构等数据。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2743,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-382",
+      "moduleName": "PLM移动端",
+      "name": "设计审批",
+      "description": "支持移动端审批图文档、工艺文件以及BOM等信息。",
+      "statusCounts": {
+        "已实现": 1
+      },
+      "sourceRow": 2744,
+      "childRowCount": 1,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-383",
+      "moduleName": "PLM移动端",
+      "name": "任务日志提报",
+      "description": "支持移动端设计任务日志提报，支持移动端设计任务审批。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2745,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-384",
+      "moduleName": "PLM移动端",
+      "name": "项目任务进度查看",
+      "description": "在移动端中，可查看项目任务进展情况，任务的进展情况，主要是进度的查看。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2746,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-385",
+      "moduleName": "车间无纸化",
+      "name": "车间无纸化应用",
+      "description": "通过终端设备、移动端APP能够直接浏览工位图纸及工艺文件，实现车间无纸化生产。在生产过程中也支持车间问题拍照录入，快速反馈给研发人员，对生产问题进行快速响应。",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2747,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-386",
+      "moduleName": "供应商数据协同",
+      "name": "供应商协同",
+      "description": "支持供应商用户和组织结构的维护（此模块不是Inforcenter中的组织结构，是单独的模块），以及维护好的组织结构同步到供应商系统中（在供应商系统中不支持维护供应商用户和组织结构）。",
+      "statusCounts": {
+        "未实现": 6
+      },
+      "sourceRow": 2748,
+      "childRowCount": 6,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-387",
+      "moduleName": "供应商数据协同",
+      "name": "供应商系统",
+      "description": "目前inforcenter系统只能支持一个供应商系统，不支持多个供应商系统。供应商系统的服务器、数据库、网段都可单独部署。",
+      "statusCounts": {
+        "未实现": 3
+      },
+      "sourceRow": 2754,
+      "childRowCount": 3,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-388",
+      "moduleName": "供应商设计协同",
+      "name": "供应商设计协同",
+      "description": "可按照任务的方式，管理供应商设计任务，包括任务的下发、任务交付物上传和审批、任务的进度提报和审批等的管理",
+      "statusCounts": {
+        "未实现": 1
+      },
+      "sourceRow": 2757,
+      "childRowCount": 1,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-389",
+      "moduleName": "三维比对",
+      "name": "三维比对",
+      "description": "选择两个版本、版次的基线、零组件或图文档数据进行其主模型的三维比对，展示新增件、差异件",
+      "statusCounts": {
+        "部分实现": 1
+      },
+      "sourceRow": 2758,
+      "childRowCount": 1,
+      "status": "部分实现"
+    },
+    {
+      "id": "L2-390",
+      "moduleName": "社区",
+      "name": "社交协同主框架",
+      "description": "提供社交协同主框架，打通用户、消息体系",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2759,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-391",
+      "moduleName": "社区",
+      "name": "发帖",
+      "description": "支持社区发布帖子",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2760,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-392",
+      "moduleName": "社区",
+      "name": "问答",
+      "description": "支持社区发布问答",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2761,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-393",
+      "moduleName": "社区",
+      "name": "视频、3D媒体",
+      "description": "支持社区发布视频、3D媒体",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2762,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-394",
+      "moduleName": "社区",
+      "name": "工作任务",
+      "description": "支持社区发布工作任务",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2763,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-395",
+      "moduleName": "社区",
+      "name": "建议反馈",
+      "description": "支持社区发布建议反馈",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2764,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-396",
+      "moduleName": "社区",
+      "name": "问卷调查",
+      "description": "支持社区发布问卷调查",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2765,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-397",
+      "moduleName": "社区",
+      "name": "私域社区、团队协作空间",
+      "description": "支持创建私有团队社区，共享团队协作空间",
+      "statusCounts": {
+        "未规划": 1
+      },
+      "sourceRow": 2766,
+      "childRowCount": 1,
+      "status": "未规划"
+    },
+    {
+      "id": "L2-398",
+      "moduleName": "结构化评审",
+      "name": "私域社区、团队协作空间",
+      "description": "",
+      "statusCounts": {
+        "空": 1
+      },
+      "sourceRow": 2767,
+      "childRowCount": 1,
+      "status": "未知"
+    },
+    {
+      "id": "L2-399",
+      "moduleName": "PBI",
+      "name": "重量级团队",
+      "description": "支持业务属性配置：顶级节点定义、下级节点类型、版本控制、关联产品目录等自定义业务配置；",
+      "statusCounts": {
+        "已实现": 21,
+        "未实现": 2
+      },
+      "sourceRow": 2768,
+      "childRowCount": 23,
+      "status": "混合"
+    },
+    {
+      "id": "L2-400",
+      "moduleName": "PBI",
+      "name": "产品目录",
+      "description": "基于现有型谱改造产品目录功能，修改相关文案，移除产品目录新建产品类型节点功能",
+      "statusCounts": {
+        "已实现": 3
+      },
+      "sourceRow": 2791,
+      "childRowCount": 3,
+      "status": "已实现"
+    },
+    {
+      "id": "L2-401",
+      "moduleName": "PBI",
+      "name": "销售目录",
+      "description": "基于现有型谱改造销售目录功能，修改相关文案，移除销售目录新建产品类型节点功能",
+      "statusCounts": {
+        "未实现": 3
+      },
+      "sourceRow": 2794,
+      "childRowCount": 3,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-402",
+      "moduleName": "PBI",
+      "name": "产品包管理",
+      "description": "产品信息列表展示，支持查询筛选、新建",
+      "statusCounts": {
+        "未实现": 14
+      },
+      "sourceRow": 2797,
+      "childRowCount": 14,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-403",
+      "moduleName": "PBI",
+      "name": "流程插件",
+      "description": "对象关联重量级团队：基于对象匹配关联的重量级团队内全部成员",
+      "statusCounts": {
+        "未实现": 3
+      },
+      "sourceRow": 2811,
+      "childRowCount": 3,
+      "status": "未实现"
+    },
+    {
+      "id": "L2-404",
+      "moduleName": "PBI",
+      "name": "数据权限插件",
+      "description": "对象关联重量级团队：基于对象匹配关联的重量级团队内全部成员",
+      "statusCounts": {
+        "未实现": 3
+      },
+      "sourceRow": 2814,
+      "childRowCount": 3,
+      "status": "未实现"
+    }
+  ]
+}

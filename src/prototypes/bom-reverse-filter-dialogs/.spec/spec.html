@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOM 反向查询工作台主规格</title>
+  <style>
+    :root{font-family:SourceHanSansSC,"Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#333;background:#f4f6f9}*{box-sizing:border-box}body{margin:0;padding:28px 20px 56px}.shell{width:min(1180px,100%);margin:0 auto;padding:32px 40px;background:#fff;border:1px solid #e1e5eb;border-radius:4px;box-shadow:0 4px 18px rgb(31 42 68 / 6%)}h1{margin:0;font-size:28px;line-height:1.3}h2{margin:36px 0 14px;padding-bottom:8px;border-bottom:1px solid #e9e9e9;font-size:19px}h3{margin:22px 0 8px;font-size:15px}p,li,td,th{font-size:14px;line-height:1.7}.definition{margin:18px 0;padding:12px 14px;border-left:3px solid #135ae8;background:#f3f7ff;color:#555}.warning{margin:14px 0;padding:12px 14px;border-left:3px solid #d99000;background:#fff8e8;color:#6f5622}ul,ol{margin:8px 0 18px;padding-left:22px}table{width:100%;border-collapse:collapse;margin:10px 0 18px}th,td{padding:9px 10px;border:1px solid #e1e5eb;text-align:left;vertical-align:top}th{background:#f5f5f7}code{padding:2px 5px;border-radius:3px;background:#eef2f7;color:#135ae8}.note{color:#777;font-size:12px}.source-list{margin-bottom:20px}.source-list li{margin:5px 0}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <h1>BOM 反向查询工作台</h1>
+    <p class="definition">本规格保留方案一两套扁表弹窗作为对照，将原方案二整体替换为单页面反向 BOM 查询工作台。新版围绕“物料 + 版本 + BOM 视图”查询直接引用与上游链路，本轮只优化查询过程，不处理变更相关内容。</p>
+
+    <h2>事实、输入与边界</h2>
+    <h3>当前需求依据</h3>
+    <ul class="source-list">
+      <li>用户于 2026-08-19 确认的“1030 BOM 反向查询方案二重构计划”及后续选择。</li>
+      <li>现有方案一代码、现有方案二引用树代码和已有合成 BOM 样例，用于保持字段、检出状态和位号信息连续。</li>
+      <li>附件截图只作为信息布局与密度参考，不据此推断真实字段、视图类型、状态、权限或产品实现程度。</li>
+      <li>设计基底固定为 <code>src/themes/3dplaza-plm/DESIGN.md</code>。</li>
+    </ul>
+    <h3>已确认决策</h3>
+    <ul>
+      <li>方案一保留且仍为默认入口；方案二改为唯一工作台路由 <code>#page=where-used-workbench</code>。</li>
+      <li>旧方案二链接 <code>#page=where-used-summary</code> 和 <code>#page=where-used-batch</code> 自动迁移至新版工作台。</li>
+      <li>工作台标题为“反向BOM查询”，严格沿用 3DP 正式业务页的 48px 渐变顶栏、224px 全局侧栏和 40px 工作台页签；页面内部采用连续白色工作区、紧凑查询区、树形宽表和约 320px 右侧详情区。</li>
+      <li>查询起点必须由物料、版本和单一 BOM 视图共同标识；示例视图仅使用 Design 与 Process。</li>
+      <li>结果页签合并为一个“引用结果”；通过引用范围切换直接引用、全部上游或向上 N 层，影响分析整体暂缓。</li>
+      <li>直接引用行可选择并联动详情，完整上游节点只读；本轮不提供变更清单或 BOM 修改操作。</li>
+      <li>Excel 导出采用异步任务模拟，不生成实际文件，不新增 XLSX 依赖。</li>
+    </ul>
+
+    <h2>原型范围</h2>
+    <h3>本次呈现</h3>
+    <ul>
+      <li><code>#page=summary</code>：方案一综合 BOM 汇总弹窗，行为不改。</li>
+      <li><code>#page=batch-edit</code>：方案一批量修改 BOM 弹窗，行为不改。</li>
+      <li><code>#page=where-used-workbench</code>：方案二单页面反向查询工作台。</li>
+      <li>本地合成的查询、引用范围筛选、树表、详情联动、引用行选择和异步导出状态。</li>
+    </ul>
+    <h3>本次不呈现</h3>
+    <ul>
+      <li>影响分析页签、影响对象指标、关联图纸/工艺/文档统计和“变更影响对象”导出 Sheet。</li>
+      <li>真实接口、权限、文件下载、持久化、审批、发布和审计写入。</li>
+      <li>正向 BOM 展开、多起点视图查询、真实选件，以及未经确认的 Manufacturing / Service 视图。</li>
+    </ul>
+    <h2>方案一 · 保持不变</h2>
+    <table><thead><tr><th>页面</th><th>查询与过滤</th><th>结果</th><th>保留动作</th></tr></thead><tbody>
+      <tr><td>综合 BOM 汇总</td><td>编号、方向、规则；层次和 Design/Process 二次过滤</td><td>现有扁表、实时过滤和空状态</td><td>查询、重置、取消、导出反馈</td></tr>
+      <tr><td>批量修改 BOM</td><td>编号、名称；视图和层次二次过滤</td><td>现有 BOM 行、检出状态、位号、位置号、数量和关联变更</td><td>查询、重置、取消、关联变更选择</td></tr>
+    </tbody></table>
+
+    <h2>方案二 · 单页面工作台</h2>
+    <h3>页面分区</h3>
+    <table><thead><tr><th>区域</th><th>内容</th><th>关键行为</th></tr></thead><tbody>
+      <tr><td>页面头部</td><td>面包屑、标题“反向BOM查询”、导出</td><td>导出打开异步任务配置</td></tr>
+      <tr><td>查询条件</td><td>子件编码/名称、版本、起点 BOM 视图、有效状态、查询/重置；引用范围：直接引用、全部上游、向上 N 层</td><td>查询键为物料 + 版本 + BOM 视图；查询后重置选中、详情和任务状态</td></tr>
+      <tr><td>子件摘要</td><td>编码/名称、版本、状态、直接父级数量、上游路径数量、涉及视图数量</td><td>固定在查询区下方，清楚表达当前查询上下文</td></tr>
+      <tr><td>结果页签</td><td>一个合并结果页签</td><td>切换时保留查询上下文和已选引用行</td></tr>
+      <tr><td>中央结果</td><td>树形宽表、视图过滤、展开/收起、选择计数</td><td>同一父件不同视图为不同记录；横向滚动限制在表格内容区</td></tr>
+      <tr><td>右侧详情</td><td>父件身份、版本/视图、引用行、链路预览、直接引用行数、顶层产品数</td><td>点击表格行联动；只有直接引用行可“纳入变更范围”</td></tr>
+    </tbody></table>
+
+    <h3>结果字段与身份</h3>
+    <ul>
+      <li>表格字段：父件编码/名称、层级、父件版本、BOM 视图、用量、位号/查找号、生命周期与检出状态、生效范围、所在链路。</li>
+      <li>Design 与 Process 使用带文字标签区分，颜色只作辅助；同一父件在不同视图下不得合并。</li>
+      <li>BOM 引用行使用稳定 <code>usageId</code>，并保存父件身份、子件身份、视图、位号和查找号。</li>
+      <li>完整上游路径使用独立 <code>pathId</code> 与有序节点序列；页面可做物料汇总，但路径明细与导出始终一条路径一行。</li>
+      <li>跨视图上溯只在存在显式只读视图映射时发生；缺少映射必须显示异常，不得自行推断。</li>
+    </ul>
+
+    <h2>异步导出任务</h2>
+    <ul>
+      <li>默认 Sheet：查询摘要、直接父级、完整上游链路、去重物料汇总、多视图对比、异常清单。</li>
+      <li>用户可查看并选择 Sheet，提交后展示“等待中 → 处理中 → 已完成”的本地任务状态。</li>
+      <li>完成状态保留任务编号、提交时间、Sheet 数量和“原型不生成实际文件”的说明。</li>
+      <li>“完整上游链路”严格一条路径一行；“去重物料汇总”按物料 + 版本 + BOM 视图去重。</li>
+    </ul>
+
+    <h2>数据结构与本地状态</h2>
+    <ul>
+      <li><code>BomIdentity</code>：物料编码、名称、版本、BOM 视图。</li>
+      <li><code>BomUsageRow</code>：稳定引用行 ID、父件/子件身份、用量、位号、查找号、状态、生效范围、路径关联。</li>
+      <li><code>UpstreamPath</code>：路径 ID、直接引用行 ID、有序父件节点和顶层产品。</li>
+      <li><code>ViewMapping</code>：源视图、目标视图、映射对象和映射状态。</li>
+      <li><code>ExportTask</code>：承载导出任务编号、Sheet 数量和等待中/处理中/已完成状态。</li>
+      <li>所有数据均为脱敏合成示例，只存在 React 本地状态；刷新页面恢复初始状态。</li>
+    </ul>
+
+    <h2>设计基底与校准</h2>
+    <ul>
+      <li>设计基底：<code>src/themes/3dplaza-plm/DESIGN.md</code>；主色 <code>#135AE8</code>，正文 14px/22px，控件 32px，表头/数据行约 40px，圆角 4px。</li>
+      <li>方案二为页面级工作台而非弹窗：置于 3DP 应用壳与工作台页签内，使用连续白色表面，不增加营销卡片、24px 大标题或装饰性大留白。</li>
+      <li>桌面主区采用 <code>minmax(0, 1fr) + 320px</code> 分栏；右侧详情有明确业务规格依据，不扩展为全局页面模式。</li>
+      <li>1440×900 与 1280×800 保持桌面布局；宽表、工具栏和页签自行滚动，页面根节点不产生非预期横向滚动。</li>
+      <li>393×852 仅做无崩溃检查，不作为移动端业务适配目标。</li>
+    </ul>
+
+    <h2>验收标准</h2>
+    <ol>
+      <li>方案一两个弹窗的字段、过滤、选择、关闭和标注无回归；默认仍进入 <code>#page=summary</code>。</li>
+      <li>方案二只出现一个工作台入口；两个旧方案二 hash 自动迁移到 <code>#page=where-used-workbench</code>。</li>
+      <li>查询起点由物料 + 版本 + BOM 视图唯一标识；同父件不同视图分行展示，Design/Process 过滤可验证。</li>
+      <li>合并结果页签只有一个；直接引用行可选择并联动右侧详情，全部上游与向上 N 层保持树形上下文但不可选择上层节点。</li>
+      <li>完整链路一条路径一行；表格列、视图标签、检出状态、位号/查找号、生效范围和所在链路完整可见。</li>
+      <li>异步导出可选择六个 Sheet，并完成等待、处理、完成状态；不触发实际文件下载。</li>
+      <li>影响分析相关页签、指标和导出 Sheet 不出现。</li>
+      <li>通过 TypeScript、生产构建与 <code>check-app-ready</code>；1440×900、1280×800 无页面级横向溢出，393×852 无运行时崩溃。</li>
+    </ol>
+
+    <p class="note">规格版本：v2.1 · 2026-08-19 · 方案二由双弹窗引用树重构为单页面反向查询工作台，结果页签合并并增加三种引用范围。</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,273 @@
+{
+  "documentVersion": 1,
+  "format": "axhub-annotation-source",
+  "data": {
+    "version": 2,
+    "prototypeName": "1030-requirement-statistics-copy",
+    "pageId": "home",
+    "nodes": [
+      {
+        "id": "requirements-home-page-overview",
+        "index": 1,
+        "title": "首页需求看板",
+        "pageId": "home",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"requirements-home-page\"]"
+          ],
+          "fingerprint": "main|data-annotation-id=requirements-home-page",
+          "path": []
+        },
+        "aiPrompt": "说明首页新增两张需求卡片、排序与加载参考、显隐复用和生命周期配置联动。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#D97706",
+        "images": [],
+        "controls": [
+          {
+            "type": "segmented",
+            "attributeId": "prototype_raw_requirements_data_state",
+            "displayName": "原始需求数据状态",
+            "info": "切换我的原始需求卡片的有数据与空数据展示。",
+            "initialValue": "data",
+            "options": [
+              {
+                "label": "有数据",
+                "value": "data"
+              },
+              {
+                "label": "空数据",
+                "value": "empty"
+              }
+            ]
+          },
+          {
+            "type": "segmented",
+            "attributeId": "prototype_product_requirements_data_state",
+            "displayName": "产品需求数据状态",
+            "info": "切换我的产品需求卡片的有数据与空数据展示。",
+            "initialValue": "data",
+            "options": [
+              {
+                "label": "有数据",
+                "value": "data"
+              },
+              {
+                "label": "空数据",
+                "value": "empty"
+              }
+            ]
+          }
+        ],
+        "createdAt": 1786701600000,
+        "updatedAt": 1787287526861
+      },
+      {
+        "id": "product-requirement-pending-category",
+        "index": 2,
+        "title": "待受理（二次分类）",
+        "pageId": "home",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"product-requirement-pending-category\"]"
+          ],
+          "fingerprint": "button|data-annotation-id=product-requirement-pending-category",
+          "path": []
+        },
+        "aiPrompt": "说明待受理是需求状态驱动的二次分类、映射待确认及需求来源。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#2563EB",
+        "images": [],
+        "createdAt": 1787328000000,
+        "updatedAt": 1787287656960
+      },
+      {
+        "id": "product-requirement-status-filter",
+        "index": 4,
+        "title": "产品需求状态筛选",
+        "pageId": "home",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"product-requirement-status-filter\"]"
+          ],
+          "fingerprint": "div|data-annotation-id=product-requirement-status-filter",
+          "path": []
+        },
+        "aiPrompt": "说明产品需求生命周期与页面需求状态命名的差异，以及配置自动联动。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1787328000000,
+        "updatedAt": 1787328000000
+      },
+      {
+        "id": "requirements-statistics-page-overview",
+        "index": 5,
+        "title": "统计门户需求统计",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"requirements-statistics-page\"]"
+          ],
+          "fingerprint": "main|data-annotation-id=requirements-statistics-page",
+          "path": []
+        },
+        "aiPrompt": "说明统计门户新增需求统计及对现有钻取、列表、样式和图表交互的复用。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1786701600000,
+        "updatedAt": 1787328000000
+      },
+      {
+        "id": "statistics-requirement-type-filter",
+        "index": 6,
+        "title": "需求对象与需求类型联动",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"statistics-requirement-type-filter\"]"
+          ],
+          "fingerprint": "div|data-annotation-id=statistics-requirement-type-filter",
+          "path": []
+        },
+        "aiPrompt": "说明需求类型选项随需求对象选择及子对象配置变化。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#7C3AED",
+        "images": [],
+        "createdAt": 1787328000000,
+        "updatedAt": 1787328000000
+      },
+      {
+        "id": "statistics-configuration-sync-note",
+        "index": 7,
+        "title": "配置同步",
+        "pageId": "statistics",
+        "locator": {
+          "selectors": [
+            "[data-annotation-id=\"statistics-configuration-sync-note\"]"
+          ],
+          "fingerprint": "section|data-annotation-id=statistics-configuration-sync-note",
+          "path": []
+        },
+        "aiPrompt": "说明生命周期、子对象和查询条件配置同步的能力边界。",
+        "annotationText": "",
+        "hasMarkdown": true,
+        "color": "#2563EB",
+        "images": [],
+        "createdAt": 1786622855763,
+        "updatedAt": 1787328000000
+      }
+    ],
+    "updatedAt": 1787287656960
+  },
+  "markdownMap": {
+    "requirements-home-page-overview": "# 首页需求看板\n\n- 在现有首页看板卡片基础上新增**我的原始需求**和**我的产品需求**两张卡片，展示内容与交互以当前原型为准。\n- **排序**：两张卡片中的需求均按**更新时间倒序**排列，最近更新的数据优先展示。\n- **性能**：加载数据量以**单次 20 条**作为性能参考；关系或分类数量显示全量结果，列表按分页或继续加载获取后续数据。切换分类或筛选条件后回到第一页。\n- **配置**：两类需求对象的生命周期配置调整后，首页对应卡片的需求状态名称、启停和顺序自动联动，不因配置变化再次开发页面。\n- **显隐**：卡片显隐复用首页现有设置能力；原型中的设置界面只作示意。卡片关联能力不在本次范围。\n\n下方两个数据状态控件用于分别验收两张卡片的有数据与空数据展示。",
+    "product-requirement-pending-category": "# 待受理/已受理（二次分类）\n\n- ** 待受理/已受理**是“我的产品需求”中由需求状态驱动的二次分类，不是产品需求自身的状态值。\n- 该分类需通过“分类项—需求状态集合”配置关系确定数据范围；具体状态归属、配置入口和配置模型待确认。\n- 当前原型分组仅作交互示意，确认前不作为正式规则或验收口径。\n\n**需求来源：** [禅道需求 7795](http://ipd.hoteamsoft.com/story-view-7795-0--story.html#app=product)",
+    "product-requirement-status-filter": "# 产品需求状态筛选\n\n- 产品需求生命周期以需求场景手册为准，状态为**新建、已受理、已实现**。\n- 生命周期仍是后台配置机制；该下拉框及产品需求的用户可见属性名、筛选字段名和列表列名统一显示为**需求状态**，不显示为“生命周期”。\n- 下拉选项随产品需求生命周期配置自动联动，状态新增、停用、删除、改名或排序调整后，无需再次开发页面。\n- 原型中的选项名称、颜色和顺序仅作当前配置示意，不固化为页面枚举。",
+    "requirements-statistics-page-overview": "# 统计门户需求统计\n\n- 在现有统计门户中增加需求统计。查询条件、数据卡片、图表内容和布局以当前原型为准。\n- 图表钻取数据明细时，继续跳转到现有数据列表标签；跳转方式不变。\n- 统计门户统一样式和图表交互逻辑不变，本次不重新定义公共能力。\n- 原型中的示例数据、名称、颜色和数量仅用于表达设计结果，不固化为生产数据或不可配置枚举。",
+    "statistics-requirement-type-filter": "# 需求对象与需求类型联动\n\n- **需求类型**受**需求对象**选择联动。\n- 选择“全部需求”时，原始需求与产品需求使用各自独立的类型体系，需求类型不可选。\n- 选择“原始需求”或“产品需求”后，仅展示对应基础业务对象下已启用的子对象选项。\n- 切换需求对象后，不适用于新对象的已选需求类型需清空并恢复为“全部需求类型”。\n- 对应子对象新增、停用或删除后，下拉选项自动同步变化。",
+    "statistics-configuration-sync-note": "# 配置同步\n\n- 原始需求、产品需求两个核心基础业务对象的生命周期配置发生变化后，首页对应看板和统计门户对应统计内容自动同步。\n- 基础业务对象的子对象新增、停用或删除后，对应查询与筛选范围自动变化。\n- 内置基本属性变化本次不强制自动同步，但系统需提供需求统计查询条件配置能力，支持按基础业务对象配置启用字段；具体入口、存储模型和 API Schema 由研发设计。\n- 首页产品需求二次分类需支持建立“分类项—需求状态集合”的配置关系；映射内容、配置入口和配置模型是本轮唯一开放问题，确认前不预设具体状态归属。"
+  },
+  "assetMap": {},
+  "directory": {
+    "nodes": [
+      {
+        "type": "folder",
+        "id": "directory-pages",
+        "title": "页面",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "type": "route",
+            "id": "route-home",
+            "title": "首页｜需求工作台",
+            "route": "home"
+          },
+          {
+            "type": "route",
+            "id": "route-statistics",
+            "title": "统计门户｜需求统计",
+            "route": "statistics"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-documents",
+        "title": "需求文档",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "type": "markdown",
+            "id": "requirement-prd",
+            "title": "【3DPlaza】需求看板和统计需求规格说明书",
+            "markdownPath": "docs/【3DPlaza】需求看板和统计需求规格说明书.md"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-test-cases",
+        "title": "测试用例",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "type": "link",
+            "id": "requirement-test-cases-xlsx",
+            "title": "【3DPlaza】需求看板和统计测试用例",
+            "href": "{{REQUIREMENT_TEST_CASES_XLSX_URL}}",
+            "target": "blank"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-reference-links",
+        "title": "资料链接",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "type": "link",
+            "id": "link-current-main-spec",
+            "title": "当前原型主规格",
+            "href": "/?projectId=3dplaza&p=1030-requirement-statistics-copy&spec=1",
+            "target": "blank"
+          },
+          {
+            "type": "link",
+            "id": "link-ipd-story-7795",
+            "title": "需求来源｜禅道需求 7795",
+            "href": "http://ipd.hoteamsoft.com/story-view-7795-0--story.html#app=product",
+            "target": "blank"
+          },
+          {
+            "type": "link",
+            "id": "link-1030-version-scope",
+            "title": "1030 版本范围",
+            "href": "https://www.feishu.cn/sheets/ZMMJsv12chvLv3ttOhZcL1sunbb",
+            "target": "blank"
+          },
+          {
+            "type": "link",
+            "id": "link-requirement-spec",
+            "title": "云PLM 需求管理功能规格",
+            "href": "https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif",
+            "target": "blank"
+          },
+          {
+            "type": "link",
+            "id": "link-requirement-scenarios",
+            "title": "需求管理业务场景",
+            "href": "https://www.feishu.cn/docx/RAF1dnLmLoTXnCx5bivcyl3Unsg",
+            "target": "blank"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "status": "v5-entry-routing-implemented-and-verified",
+  "prototype": "1030-requirement-statistics",
+  "runtime": {
+    "framework": "Vue 3.5",
+    "componentLibrary": "Ant Design Vue 4.2",
+    "axhubEntry": "React wrapper dynamically mounting a compiled Vue ES module",
+    "routing": [
+      "#page=home",
+      "#page=statistics"
+    ]
+  },
+  "architectureDecision": {
+    "decision": "复用 foundation 的共享壳层组件、视觉结构与 tokens；需求页面继续使用独立页面宿主，不扩展 FoundationPageId 四页契约。",
+    "reason": "首页和统计门户不属于基座四类示例页，但页面类型差异不应导致全局头部、导航和工作台页签分叉。V4 将壳层能力与页面宿主解耦；V5 只向页面目录暴露统计门户，首页作为默认第一个工作台页签，不注入独立导航。",
+    "sharedReadOnlyDependencies": [
+      "apps/vue-showroom/src/generated/tokens.css",
+      "apps/vue-showroom/src/foundation/foundation.css",
+      "apps/vue-showroom/src/foundation/components/FoundationShell.vue",
+      "apps/vue-showroom/src/foundation/components/FoundationNavigation.vue",
+      "apps/vue-showroom/src/foundation/components/FoundationWorkbenchTabs.vue",
+      "apps/vue-showroom/src/foundation/assets/dplaza-logo-90x20.png",
+      "apps/vue-showroom/src/foundation/navigation.json"
+    ]
+  },
+  "plannedFiles": [
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/RequirementsPortalApp.vue",
+      "responsibility": "向共享 foundation 壳层注入真实菜单、首页默认页签、统计门户导航与两个业务页面路由"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/pages/RequirementHomePage.vue",
+      "responsibility": "首页现有卡片与需求待办组合卡"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/pages/RequirementStatisticsPage.vue",
+      "responsibility": "全部需求入口、筛选、指标、图表和产品线明细"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/components/PortalCard.vue",
+      "responsibility": "复用首页门户卡片头部、工具动作和最大化状态"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/components/RequirementDonut.vue",
+      "responsibility": "SVG 环图、图例切换和钻取"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/fixtures.ts",
+      "responsibility": "脱敏本地夹具与筛选后的派生统计"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/styles.css",
+      "responsibility": "仅维护首页和统计门户业务内容布局；全局头部、导航和页签不再重复声明"
+    },
+    {
+      "path": "apps/vue-showroom/src/requirements-statistics/embed.ts",
+      "responsibility": "导出 mountRequirementsPortal/unmount"
+    },
+    {
+      "path": "src/prototypes/1030-requirement-statistics/index.tsx",
+      "responsibility": "Axhub Make 原型入口和 Vue 动态挂载桥"
+    },
+    {
+      "path": "src/prototypes/1030-requirement-statistics/assets/requirements-portal.js",
+      "responsibility": "构建后的 Vue ES module"
+    },
+    {
+      "path": "src/prototypes/1030-requirement-statistics/assets/requirements-portal.css",
+      "responsibility": "构建后的 tokens、Ant reset 与门户样式"
+    }
+  ],
+  "state": {
+    "global": [
+      "page",
+      "sidebarCollapsed",
+      "openTabs",
+      "activeTab"
+    ],
+    "home": [
+      "requirementTab",
+      "requirementKeyword",
+      "requirementBucket",
+      "maximizedCard",
+      "toast"
+    ],
+    "statistics": [
+      "requirementObject",
+      "category",
+      "dateRange",
+      "expandedFilters",
+      "hiddenSeries",
+      "maximizedChart",
+      "drilldown"
+    ]
+  },
+  "interactionContract": [
+    {
+      "event": "home.bucket.select",
+      "result": "切换待办集合并更新列表，不修改后端数据"
+    },
+    {
+      "event": "home.row.action",
+      "result": "显示目标页面和携带条件的导航提示"
+    },
+    {
+      "event": "statistics.query",
+      "result": "根据本地夹具更新全部指标、图表和表格"
+    },
+    {
+      "event": "statistics.legend.toggle",
+      "result": "隐藏或恢复单个图表系列，保留总量口径"
+    },
+    {
+      "event": "statistics.drilldown",
+      "result": "显示原始需求库或产品需求库的目标与筛选条件"
+    }
+  ],
+  "qualityGates": [
+    "Vue typecheck",
+    "embed build",
+    "Axhub entry build",
+    "2550x1435 visual comparison",
+    "1920x1080 interaction verification",
+    "1440x900 overflow verification",
+    "console error check",
+    "main spec runtime synchronization"
+  ],
+  "verification": {
+    "typecheck": "passed",
+    "requirementsBuild": "passed",
+    "foundationBuild": "passed",
+    "axhubReadiness": "passed for 1030-requirement-statistics and 3dplaza-prototype-foundation",
+    "sharedShellMetrics": {
+      "globalHeader": "48px",
+      "sidebarExpanded": "224px",
+      "sidebarCollapsed": "60px",
+      "navigationRow": "40px",
+      "logo": "90x20"
+    },
+    "navigation": "prototype title and first tab return home; statistics is the only exposed navigation page; hash synchronization passed",
+    "console": "0 errors and 0 warnings"
+  },
+  "gate": "张航本尊于 2026-08-12 纠正首页入口关系；V5 已实现、构建并在 Chrome 的 Axhub Make 运行态完成标题、标签、菜单和页面同步验收。"
+}

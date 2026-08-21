@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "sourcePath": "E:/需求规划/20260830/云PLM功能基线.xlsx",
+  "sourceHash": "B523EF32BAF135847B915103BBBBD8783A3AE13B4F9976017F4579B145F1EC43",
+  "outputPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM功能基线-补充功能同步.xlsx",
+  "backupPath": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/云PLM功能基线-补充同步前备份.xlsx",
+  "targetSheet": "2026年新增部分",
+  "addedRange": "A283:H288",
+  "addedCount": 6,
+  "addedIds": [
+    "DF-PRD-000136",
+    "DF-PRD-000137",
+    "DF-PRD-000138",
+    "DF-PRD-000140",
+    "DF-PRD-000148",
+    "DF-PRD-000149"
+  ],
+  "status": "待核对",
+  "mainBaselineChanged": false,
+  "keyInspection": "{\"kind\":\"table\",\"sheet\":\"2026年新增部分\",\"address\":\"A283:H288\",\"rows\":6,\"cols\":8,\"values\":[[135,\"需求管理\",\"产品需求\",\"需求排期\",\"产品需求排期\",\"为产品需求维护计划安排并用于需求排程。\",\"待核对\",\"补充ID：DF-PRD-000136；来源PRD原子功能：AF-REQ-000136；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#WlFDdm43Xo8D3SxktnzcPe66nWg；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。\"],[null,null,null,\"问题转需求\",\"问题转产品需求\",\"从问题对象生成产品需求并保留来源关联。\",\"待核对\",\"补充ID：DF-PRD-000137；来源PRD原子功能：AF-REQ-000137；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#T8SGdiH3JooWo3xUOLBcGlbJn2f；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。\"],[null,null,null,\"需求统计\",\"产品需求统计\",\"按PRD定义的维度统计产品需求数据。\",\"待核对\",\"补充ID：DF-PRD-000138；来源PRD原子功能：AF-REQ-000138；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#R5K6dKdrrofvKgxlzBKc1xfFntb；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。\"],[null,null,\"原始需求\",\"消息通知\",\"原始需求评审消息通知\",\"在原始需求提交、撤回、接受和拒绝时向对应评审人或提交人发送消息通知。\",\"待核对\",\"补充ID：DF-PRD-000140；来源PRD原子功能：AF-REQ-000140、AF-REQ-000141、AF-REQ-000142、AF-REQ-000143；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#OBrFdYn2RoETBLxsQ7RcrtMpnwc；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。\"],[null,null,\"产品需求\",\"交付物\",\"产品需求任务交付物查看\",\"在产品需求中只读查看由关联任务带回的交付物。\",\"待核对\",\"补充ID：DF-PRD-000148；来源PRD原子功能：AF-REQ-000148；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#I5ANd2qGoo97bDxZiHDcvJAgnzd；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。\"],[null,null,null,\"任务关联\",\"任务关联需求反向查看\",\"在任务对象查看器中反向查看与任务关联的需求。\",\"待核对\",\"补充ID：DF-PRD-000149；来源PRD原子功能：AF-REQ-000149；飞书直达：https://www.feishu.cn/docx/U6DtdEBXcobzPMxB0dVclMgfnif#Mw7MdC5jboQuTSx7TSPccfIQn1D；本条为已确认的功能基线补充，实施/UAT状态待核对，不代表当前已实现。\"]]}",
+  "finalRenderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/requirement-management/baseline-supplement-final-renders"
+}

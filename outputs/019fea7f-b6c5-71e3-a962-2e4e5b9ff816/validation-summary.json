@@ -1,0 +1,36 @@
+{
+  "valid": true,
+  "outputPath": "E:\\Axhub_Projects\\3dplaza\\outputs\\019fea7f-b6c5-71e3-a962-2e4e5b9ff816\\云PLM原子功能-模板管理口径确认临时成品.xlsx",
+  "statusCounts": {
+    "明确对应": 0,
+    "跨模块对应": 2,
+    "部分对应": 18,
+    "待确认": 0,
+    "无对应": 6
+  },
+  "totals": {
+    "atoms": 173,
+    "queue": 105,
+    "unresolved": 42,
+    "index": 106,
+    "mappings": 175,
+    "nfr": 68
+  },
+  "newRecords": {
+    "atoms": 26,
+    "queue": 24,
+    "index": 15,
+    "mappings": 24,
+    "baselineRowsAdded": 0,
+    "nfr": 0
+  },
+  "changedSheets": [
+    "README",
+    "模块清单",
+    "原子功能",
+    "映射待确认",
+    "细分功能索引",
+    "原子细分映射"
+  ],
+  "renderDir": "E:/Axhub_Projects/3dplaza/outputs/019fea7f-b6c5-71e3-a962-2e4e5b9ff816/after-renders"
+}
