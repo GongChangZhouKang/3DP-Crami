@@ -52,6 +52,7 @@ const devServerWatchIgnored = [
   '**/*.assets/**',
   '**/.spec/**',
   '**/*.excalidraw',
+  '**/src/prototypes/**/vue-app/**',
 ];
 
 export default defineConfig(({ command }) => {

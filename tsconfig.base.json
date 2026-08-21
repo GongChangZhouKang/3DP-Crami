@@ -18,5 +18,8 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src", "scripts", "tests/test-ai-cli.mjs"]
+  "include": ["src", "scripts", "tests/test-ai-cli.mjs"],
+  "exclude": [
+    "src/prototypes/**/vue-app"
+  ]
 }

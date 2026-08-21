@@ -7,7 +7,7 @@
 ## 1. 迁移单元与工程边界
 
 - 迁移单元是完整原型 `src/prototypes/1030-requirement-statistics-copy-copy2`，包含 `#page=home` 与 `#page=statistics`。
-- 两页进入同一个隔离工程 `apps/crami-requirements`（Vue 3.2.37 + `@crami/ui`），由一份 embed 发布。
+- 两页进入同一个隔离工程 `vue-app/`（Vue 3.2.37 + `@crami/ui`），由一份 embed 发布。该目录随原型进入 Make 含源码导出的 `source/vue-app/`。
 - **禁止**双运行时：不再让任一 Page 继续依赖 `apps/vue-showroom`。
 - React `index.tsx` 仍只做 AnnotationViewer + `mountRequirementsPortal`。
 
@@ -111,11 +111,11 @@ pnpm why ant-design-vue
 ## 8. 构建与发布
 
 ```bash
-cd apps/crami-requirements
+cd src/prototypes/1030-requirement-statistics-copy-copy2/vue-app
 pnpm install
 pnpm build:embed
-# 同步 dist/embed/requirements-portal.{js,css}
-# -> src/prototypes/1030-requirement-statistics-copy-copy2/assets/
+pnpm sync:prototype
+# 同步 dist/embed/requirements-portal.{js,css} -> ../assets/
 ```
 
 预览：
@@ -123,6 +123,8 @@ pnpm build:embed
 - Make：`http://localhost:53817/?projectId=3dplaza&p=1030-requirement-statistics-copy-copy2`
 - 运行时：`http://localhost:51720/prototypes/1030-requirement-statistics-copy-copy2/`
 - 统计页：同 URL + `#page=statistics`
+
+含源码导出依赖 `@axhub/make` 排除 `node_modules` / `dist` / `.vite` / `coverage`。本仓库最小补丁见 `patches/axhub-make-exportHtmlArchive-source-excludes.patch`（可 `git apply`）与配套测试补丁 `patches/axhub-make-exportHtmlArchive-source-excludes.test.patch`；说明见 `patches/README-axhub-make-source-excludes.md`。HTML 导出与云发布共用 `collectSourceStaticFiles`。不要用导出前手工删依赖目录代替该补丁。
 
 ## 9. 技术 Gate 验收摘录
 
@@ -138,7 +140,7 @@ pnpm build:embed
 
 ## 10. 研发评审问题（请开发确认）
 
-1. 隔离工程 `apps/crami-requirements` 作为交棒源码根是否可接受？
+1. 隔离工程 `vue-app/`（随原型含源码导出）作为交棒源码根是否可接受？
 2. 产品正式栈若已是 Vue 3.5，如何与本样板锁定的 Vue 3.2.37 对齐？
 3. 全量 `CramiUI.css` 体积是否可接受，还是要改为按组件 CSS？
 4. `HModal` 的 `isFull` / 自定义全屏按钮，哪种是研发标准写法？
